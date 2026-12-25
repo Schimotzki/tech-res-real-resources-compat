@@ -1,0 +1,626 @@
+{
+  "building_advancedores_mine": {
+    "trigger_mode": "on_acquired_technology_deposits",
+    "trigger_techs": [
+      "quartz_glass"
+    ],
+    "tiers": [
+      {
+        "effect": "advancedores_nano_add_deposits",
+        "amount_per_state": 20,
+        "state_count": 60,
+        "unique_state_count": 60,
+        "subtotal": 1200,
+        "added_traits": []
+      },
+      {
+        "effect": "advancedores_small_add_deposits",
+        "amount_per_state": 40,
+        "state_count": 75,
+        "unique_state_count": 75,
+        "subtotal": 3000,
+        "added_traits": []
+      },
+      {
+        "effect": "advancedores_medium_add_deposits",
+        "amount_per_state": 80,
+        "state_count": 52,
+        "unique_state_count": 52,
+        "subtotal": 4160,
+        "added_traits": [
+          "state_trait_medium_advancedores_mine"
+        ]
+      },
+      {
+        "effect": "advancedores_big_add_deposits",
+        "amount_per_state": 200,
+        "state_count": 16,
+        "unique_state_count": 16,
+        "subtotal": 3200,
+        "added_traits": [
+          "state_trait_big_advancedores_mine"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 203,
+      "total": 11560,
+      "mean": 56.95,
+      "median": 40.0,
+      "min": 20,
+      "max": 200,
+      "max_state": "STATE_ANNAM",
+      "top_5_states": [
+        {
+          "state": "STATE_ANNAM",
+          "amount": 200
+        },
+        {
+          "state": "STATE_BENIN",
+          "amount": 200
+        },
+        {
+          "state": "STATE_CHONGQING",
+          "amount": 200
+        },
+        {
+          "state": "STATE_CIRCARS",
+          "amount": 200
+        },
+        {
+          "state": "STATE_FORMOSA",
+          "amount": 200
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_bauxite_mine": {
+    "trigger_mode": "on_acquired_technology_deposits",
+    "trigger_techs": [
+      "bauxite_processing"
+    ],
+    "tiers": [
+      {
+        "effect": "bauxite_nano_add_deposits",
+        "amount_per_state": 10,
+        "state_count": 53,
+        "unique_state_count": 53,
+        "subtotal": 530,
+        "added_traits": []
+      },
+      {
+        "effect": "bauxite_small_add_deposits",
+        "amount_per_state": 25,
+        "state_count": 72,
+        "unique_state_count": 72,
+        "subtotal": 1800,
+        "added_traits": []
+      },
+      {
+        "effect": "bauxite_medium_add_deposits",
+        "amount_per_state": 50,
+        "state_count": 24,
+        "unique_state_count": 24,
+        "subtotal": 1200,
+        "added_traits": [
+          "state_trait_medium_bauxite_mine"
+        ]
+      },
+      {
+        "effect": "bauxite_big_add_deposits",
+        "amount_per_state": 120,
+        "state_count": 9,
+        "unique_state_count": 9,
+        "subtotal": 1080,
+        "added_traits": [
+          "state_trait_big_bauxite_mine"
+        ]
+      },
+      {
+        "effect": "bauxite_huge_add_deposits",
+        "amount_per_state": 200,
+        "state_count": 3,
+        "unique_state_count": 3,
+        "subtotal": 600,
+        "added_traits": [
+          "state_trait_huge_bauxite_mine"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 161,
+      "total": 5210,
+      "mean": 32.36,
+      "median": 25.0,
+      "min": 10,
+      "max": 200,
+      "max_state": "STATE_GUINEA",
+      "top_5_states": [
+        {
+          "state": "STATE_GUINEA",
+          "amount": 200
+        },
+        {
+          "state": "STATE_PARA",
+          "amount": 200
+        },
+        {
+          "state": "STATE_SICHUAN",
+          "amount": 200
+        },
+        {
+          "state": "STATE_BOLIVAR",
+          "amount": 120
+        },
+        {
+          "state": "STATE_CHONGQING",
+          "amount": 120
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_commonores_mine": {
+    "trigger_mode": "history_global_init (create_tech_and_res_resource_deposits)",
+    "trigger_techs": [],
+    "tiers": [
+      {
+        "effect": "commonores_nano_add_deposits",
+        "amount_per_state": 10,
+        "state_count": 77,
+        "unique_state_count": 77,
+        "subtotal": 770,
+        "added_traits": []
+      },
+      {
+        "effect": "commonores_small_add_deposits",
+        "amount_per_state": 25,
+        "state_count": 121,
+        "unique_state_count": 121,
+        "subtotal": 3025,
+        "added_traits": []
+      },
+      {
+        "effect": "commonores_medium_add_deposits",
+        "amount_per_state": 50,
+        "state_count": 53,
+        "unique_state_count": 53,
+        "subtotal": 2650,
+        "added_traits": [
+          "state_trait_medium_commonores_mine"
+        ]
+      },
+      {
+        "effect": "commonores_big_add_deposits",
+        "amount_per_state": 120,
+        "state_count": 7,
+        "unique_state_count": 7,
+        "subtotal": 840,
+        "added_traits": [
+          "state_trait_big_commonores_mine"
+        ]
+      },
+      {
+        "effect": "commonores_huge_add_deposits",
+        "amount_per_state": 200,
+        "state_count": 4,
+        "unique_state_count": 4,
+        "subtotal": 800,
+        "added_traits": [
+          "state_trait_huge_commonores_mine"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 262,
+      "total": 8085,
+      "mean": 30.86,
+      "median": 25.0,
+      "min": 10,
+      "max": 200,
+      "max_state": "STATE_CHONGQING",
+      "top_5_states": [
+        {
+          "state": "STATE_CHONGQING",
+          "amount": 200
+        },
+        {
+          "state": "STATE_GABON",
+          "amount": 200
+        },
+        {
+          "state": "STATE_SICHUAN",
+          "amount": 200
+        },
+        {
+          "state": "STATE_VRYSTAAT",
+          "amount": 200
+        },
+        {
+          "state": "STATE_BEIJING",
+          "amount": 120
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_copper_mine": {
+    "trigger_mode": "history_global_init (create_tech_and_res_resource_deposits)",
+    "trigger_techs": [],
+    "tiers": [
+      {
+        "effect": "copper_nano_add_deposits",
+        "amount_per_state": 8,
+        "state_count": 34,
+        "unique_state_count": 34,
+        "subtotal": 272,
+        "added_traits": []
+      },
+      {
+        "effect": "copper_small_add_deposits",
+        "amount_per_state": 15,
+        "state_count": 108,
+        "unique_state_count": 108,
+        "subtotal": 1620,
+        "added_traits": []
+      },
+      {
+        "effect": "copper_medium_add_deposits",
+        "amount_per_state": 30,
+        "state_count": 62,
+        "unique_state_count": 62,
+        "subtotal": 1860,
+        "added_traits": [
+          "state_trait_medium_copper_mine"
+        ]
+      },
+      {
+        "effect": "copper_big_add_deposits",
+        "amount_per_state": 75,
+        "state_count": 20,
+        "unique_state_count": 20,
+        "subtotal": 1500,
+        "added_traits": [
+          "state_trait_big_copper_mine"
+        ]
+      },
+      {
+        "effect": "copper_huge_add_deposits",
+        "amount_per_state": 125,
+        "state_count": 5,
+        "unique_state_count": 5,
+        "subtotal": 625,
+        "added_traits": [
+          "state_trait_huge_copper_mine"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 229,
+      "total": 5877,
+      "mean": 25.66,
+      "median": 15.0,
+      "min": 8,
+      "max": 125,
+      "max_state": "STATE_HUNAN",
+      "top_5_states": [
+        {
+          "state": "STATE_HUNAN",
+          "amount": 125
+        },
+        {
+          "state": "STATE_LIMA",
+          "amount": 125
+        },
+        {
+          "state": "STATE_SANTIAGO",
+          "amount": 125
+        },
+        {
+          "state": "STATE_SICHUAN",
+          "amount": 125
+        },
+        {
+          "state": "STATE_SYRDARYA",
+          "amount": 125
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_natural_gas_rig": {
+    "trigger_mode": "on_acquired_technology_deposits",
+    "trigger_techs": [
+      "natural_gas_extraction"
+    ],
+    "tiers": [
+      {
+        "effect": "gas_small_add_deposits",
+        "amount_per_state": 25,
+        "state_count": 59,
+        "unique_state_count": 59,
+        "subtotal": 1475,
+        "added_traits": []
+      },
+      {
+        "effect": "gas_medium_add_deposits",
+        "amount_per_state": 50,
+        "state_count": 64,
+        "unique_state_count": 64,
+        "subtotal": 3200,
+        "added_traits": [
+          "state_trait_medium_natural_gas_rig"
+        ]
+      },
+      {
+        "effect": "gas_big_add_deposits",
+        "amount_per_state": 120,
+        "state_count": 32,
+        "unique_state_count": 32,
+        "subtotal": 3840,
+        "added_traits": [
+          "state_trait_big_natural_gas_rig"
+        ]
+      },
+      {
+        "effect": "gas_huge_add_deposits",
+        "amount_per_state": 200,
+        "state_count": 9,
+        "unique_state_count": 9,
+        "subtotal": 1800,
+        "added_traits": [
+          "state_trait_huge_natural_gas_rig"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 164,
+      "total": 10315,
+      "mean": 62.9,
+      "median": 50.0,
+      "min": 25,
+      "max": 200,
+      "max_state": "STATE_ABU_DHABI",
+      "top_5_states": [
+        {
+          "state": "STATE_ABU_DHABI",
+          "amount": 200
+        },
+        {
+          "state": "STATE_AZERBAIJAN",
+          "amount": 200
+        },
+        {
+          "state": "STATE_BASRA",
+          "amount": 200
+        },
+        {
+          "state": "STATE_IRKUTSK",
+          "amount": 200
+        },
+        {
+          "state": "STATE_KHUZESTAN",
+          "amount": 200
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_rare_earths_mine": {
+    "trigger_mode": "on_acquired_technology_deposits",
+    "trigger_techs": [
+      "rare_earths"
+    ],
+    "tiers": [
+      {
+        "effect": "rare_earths_small_add_deposits",
+        "amount_per_state": 15,
+        "state_count": 74,
+        "unique_state_count": 74,
+        "subtotal": 1110,
+        "added_traits": []
+      },
+      {
+        "effect": "rare_earths_medium_add_deposits",
+        "amount_per_state": 55,
+        "state_count": 35,
+        "unique_state_count": 35,
+        "subtotal": 1925,
+        "added_traits": [
+          "state_trait_medium_rare_earths_mine"
+        ]
+      },
+      {
+        "effect": "rare_earths_big_add_deposits",
+        "amount_per_state": 180,
+        "state_count": 18,
+        "unique_state_count": 18,
+        "subtotal": 3240,
+        "added_traits": [
+          "state_trait_big_rare_earths_mine"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 127,
+      "total": 6275,
+      "mean": 49.41,
+      "median": 15.0,
+      "min": 15,
+      "max": 180,
+      "max_state": "STATE_ANNAM",
+      "top_5_states": [
+        {
+          "state": "STATE_ANNAM",
+          "amount": 180
+        },
+        {
+          "state": "STATE_BUSAN",
+          "amount": 180
+        },
+        {
+          "state": "STATE_CEYLON",
+          "amount": 180
+        },
+        {
+          "state": "STATE_FUJIAN",
+          "amount": 180
+        },
+        {
+          "state": "STATE_GUANGDONG",
+          "amount": 180
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_uranium_mine": {
+    "trigger_mode": "on_acquired_technology_deposits",
+    "trigger_techs": [
+      "verrier_modern_physics_tech"
+    ],
+    "tiers": [
+      {
+        "effect": "good_uranium_small_add_deposits",
+        "amount_per_state": 15,
+        "state_count": 34,
+        "unique_state_count": 34,
+        "subtotal": 510,
+        "added_traits": []
+      },
+      {
+        "effect": "good_uranium_medium_add_deposits",
+        "amount_per_state": 45,
+        "state_count": 14,
+        "unique_state_count": 14,
+        "subtotal": 630,
+        "added_traits": [
+          "state_trait_medium_uranium_mine"
+        ]
+      },
+      {
+        "effect": "good_uranium_big_add_deposits",
+        "amount_per_state": 120,
+        "state_count": 5,
+        "unique_state_count": 5,
+        "subtotal": 600,
+        "added_traits": [
+          "state_trait_big_uranium_mine"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 53,
+      "total": 1740,
+      "mean": 32.83,
+      "median": 15.0,
+      "min": 15,
+      "max": 120,
+      "max_state": "STATE_KATANGA",
+      "top_5_states": [
+        {
+          "state": "STATE_KATANGA",
+          "amount": 120
+        },
+        {
+          "state": "STATE_NEW_SOUTH_WALES",
+          "amount": 120
+        },
+        {
+          "state": "STATE_NIGER",
+          "amount": 120
+        },
+        {
+          "state": "STATE_ONTARIO",
+          "amount": 120
+        },
+        {
+          "state": "STATE_VICTORIA",
+          "amount": 120
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  },
+  "building_water_plant": {
+    "trigger_mode": "history_global_init (create_tech_and_res_resource_deposits)",
+    "trigger_techs": [],
+    "tiers": [
+      {
+        "effect": "add_arid_water_deposits",
+        "amount_per_state": 4,
+        "state_count": 138,
+        "unique_state_count": 138,
+        "subtotal": 552,
+        "added_traits": []
+      },
+      {
+        "effect": "add_normal_water_deposits",
+        "amount_per_state": 10,
+        "state_count": 220,
+        "unique_state_count": 220,
+        "subtotal": 2200,
+        "added_traits": []
+      },
+      {
+        "effect": "add_humid_water_deposits",
+        "amount_per_state": 20,
+        "state_count": 158,
+        "unique_state_count": 158,
+        "subtotal": 3160,
+        "added_traits": []
+      },
+      {
+        "effect": "add_very_humid_water_deposits",
+        "amount_per_state": 40,
+        "state_count": 44,
+        "unique_state_count": 44,
+        "subtotal": 1760,
+        "added_traits": []
+      },
+      {
+        "effect": "add_hydroelectric_water_deposits",
+        "amount_per_state": 30,
+        "state_count": 116,
+        "unique_state_count": 116,
+        "subtotal": 3480,
+        "added_traits": [
+          "state_trait_hydroelectric_water_deposits"
+        ]
+      }
+    ],
+    "stats": {
+      "state_count": 676,
+      "total": 11152,
+      "mean": 16.5,
+      "median": 10.0,
+      "min": 4,
+      "max": 40,
+      "max_state": "STATE_ACEH",
+      "top_5_states": [
+        {
+          "state": "STATE_ACEH",
+          "amount": 40
+        },
+        {
+          "state": "STATE_ACRE",
+          "amount": 40
+        },
+        {
+          "state": "STATE_AMAZONAS",
+          "amount": 40
+        },
+        {
+          "state": "STATE_ARAKAN",
+          "amount": 40
+        },
+        {
+          "state": "STATE_BOLIVAR",
+          "amount": 40
+        }
+      ]
+    },
+    "duplicate_or_multi_tier_states": {}
+  }
+}

@@ -1,0 +1,281 @@
+﻿# Tech & Res x 真实资源储量&耕地 兼容补丁（v2.4.1）：游戏规则动态效果脚本
+
+# ===========================================================================
+# 规则 2 选项 B：欧美及主要工业核心区保底矿床（state_region 作用域）
+# ===========================================================================
+ztr_rr_apply_industrial_floor_commonores = {
+	s:STATE_PENNSYLVANIA = { change_resource_potential = { type = building_commonores_mine amount = 50 } }
+	s:STATE_MICHIGAN = { change_resource_potential = { type = building_commonores_mine amount = 50 } }
+	s:STATE_MINNESOTA = { change_resource_potential = { type = building_commonores_mine amount = 50 } }
+	s:STATE_MISSOURI = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+	s:STATE_TENNESSEE = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+	s:STATE_YORKSHIRE = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+	s:STATE_RUHR = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+	s:STATE_SAXONY = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+	s:STATE_ALSACE_LORRAINE = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+	s:STATE_TOHOKU = { change_resource_potential = { type = building_commonores_mine amount = 45 } }
+}
+
+ztr_rr_apply_industrial_floor_bauxite = {
+	s:STATE_ARKANSAS = { change_resource_potential = { type = building_bauxite_mine amount = 60 } }
+	s:STATE_ALABAMA = { change_resource_potential = { type = building_bauxite_mine amount = 45 } }
+	s:STATE_GEORGIA = { change_resource_potential = { type = building_bauxite_mine amount = 45 } }
+	s:STATE_TEXAS = { change_resource_potential = { type = building_bauxite_mine amount = 30 } }
+	s:STATE_PROVENCE = { change_resource_potential = { type = building_bauxite_mine amount = 50 } }
+	s:STATE_LANGUEDOC = { change_resource_potential = { type = building_bauxite_mine amount = 40 } }
+	s:STATE_RHINELAND = { change_resource_potential = { type = building_bauxite_mine amount = 40 } }
+	s:STATE_RUHR = { change_resource_potential = { type = building_bauxite_mine amount = 40 } }
+	s:STATE_LANCASHIRE = { change_resource_potential = { type = building_bauxite_mine amount = 40 } }
+	s:STATE_KYUSHU = { change_resource_potential = { type = building_bauxite_mine amount = 40 } }
+}
+
+ztr_rr_apply_industrial_floor_rare_earths = {
+	s:STATE_CALIFORNIA = { change_resource_potential = { type = building_rare_earths_mine amount = 120 } }
+	s:STATE_WYOMING = { change_resource_potential = { type = building_rare_earths_mine amount = 60 } }
+	s:STATE_TEXAS = { change_resource_potential = { type = building_rare_earths_mine amount = 60 } }
+	s:STATE_SVEALAND = { change_resource_potential = { type = building_rare_earths_mine amount = 60 } }
+	s:STATE_SAXONY = { change_resource_potential = { type = building_rare_earths_mine amount = 50 } }
+}
+
+# ===========================================================================
+# 规则 1：单矿种即时全图发现 / 扩散推进辅助效果（全局作用域）
+# ===========================================================================
+ztr_rr_instant_discover_bauxite = {
+	every_state = {
+		limit = { has_potential_resource = building_bauxite_mine }
+		while = {
+			count = 8
+			force_resource_discovery = building_bauxite_mine
+		}
+	}
+}
+
+ztr_rr_instant_discover_commonores = {
+	every_state = {
+		limit = { has_potential_resource = building_commonores_mine }
+		while = {
+			count = 8
+			force_resource_discovery = building_commonores_mine
+		}
+	}
+}
+
+ztr_rr_instant_discover_advancedores = {
+	every_state = {
+		limit = { has_potential_resource = building_advancedores_mine }
+		while = {
+			count = 8
+			force_resource_discovery = building_advancedores_mine
+		}
+	}
+}
+
+ztr_rr_instant_discover_uranium = {
+	every_state = {
+		limit = { has_potential_resource = building_uranium_mine }
+		while = {
+			count = 8
+			force_resource_discovery = building_uranium_mine
+		}
+	}
+}
+
+ztr_rr_instant_discover_rare_earths = {
+	every_state = {
+		limit = { has_potential_resource = building_rare_earths_mine }
+		while = {
+			count = 8
+			force_resource_discovery = building_rare_earths_mine
+		}
+	}
+}
+
+ztr_rr_instant_discover_natural_gas = {
+	every_state = {
+		limit = { has_potential_resource = building_natural_gas_rig }
+		while = {
+			count = 8
+			force_resource_discovery = building_natural_gas_rig
+		}
+	}
+}
+
+# 年度脉冲：全球技术扩散勘探（解决落后 AI 长期不开矿导致的国际市场断供）
+ztr_rr_yearly_discovery_diffusion = {
+	if = {
+		limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+		if = {
+			limit = { has_global_variable = ztr_rr_bauxite_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_bauxite_mine }
+				random = {
+					chance = 35
+					force_resource_discovery = building_bauxite_mine
+				}
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_commonores_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_commonores_mine }
+				random = {
+					chance = 35
+					force_resource_discovery = building_commonores_mine
+				}
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_advancedores_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_advancedores_mine }
+				random = {
+					chance = 35
+					force_resource_discovery = building_advancedores_mine
+				}
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_uranium_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_uranium_mine }
+				random = {
+					chance = 35
+					force_resource_discovery = building_uranium_mine
+				}
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_rare_earths_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_rare_earths_mine }
+				random = {
+					chance = 35
+					force_resource_discovery = building_rare_earths_mine
+				}
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_natural_gas_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_natural_gas_rig }
+				random = {
+					chance = 35
+					force_resource_discovery = building_natural_gas_rig
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { has_game_rule = ztr_rr_discovery_instant_global }
+		if = {
+			limit = { has_global_variable = ztr_rr_bauxite_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_bauxite_mine }
+				force_resource_discovery = building_bauxite_mine
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_commonores_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_commonores_mine }
+				force_resource_discovery = building_commonores_mine
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_advancedores_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_advancedores_mine }
+				force_resource_discovery = building_advancedores_mine
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_uranium_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_uranium_mine }
+				force_resource_discovery = building_uranium_mine
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_rare_earths_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_rare_earths_mine }
+				force_resource_discovery = building_rare_earths_mine
+			}
+		}
+		if = {
+			limit = { has_global_variable = ztr_rr_natural_gas_unlocked }
+			every_state = {
+				limit = { has_potential_resource = building_natural_gas_rig }
+				force_resource_discovery = building_natural_gas_rig
+			}
+		}
+	}
+}
+
+# ===========================================================================
+# 规则 3：矿产飞地移民倾斜（低人口矿区州自动获得移民吸引，人口 >= 150 万时自动移除）
+# ===========================================================================
+ztr_rr_yearly_enclave_migration_refresh = {
+	if = {
+		limit = { has_game_rule = ztr_rr_enclave_migration_on }
+		every_state = {
+			# 人口已达 150 万的州移除飞地移民补助，防止大州无限虹吸
+			if = {
+				limit = {
+					has_modifier = ztr_rr_mineral_enclave_migration_mod
+					state_population >= 1500000
+				}
+				remove_modifier = ztr_rr_mineral_enclave_migration_mod
+			}
+			# 人口低于 100 万且蕴含已解锁时代新矿产的州获得移民倾斜
+			else_if = {
+				limit = {
+					NOT = { has_modifier = ztr_rr_mineral_enclave_migration_mod }
+					state_population < 1000000
+					OR = {
+						AND = {
+							has_global_variable = ztr_rr_bauxite_unlocked
+							has_potential_resource = building_bauxite_mine
+						}
+						AND = {
+							has_global_variable = ztr_rr_commonores_unlocked
+							has_potential_resource = building_commonores_mine
+						}
+						AND = {
+							has_global_variable = ztr_rr_advancedores_unlocked
+							has_potential_resource = building_advancedores_mine
+						}
+						AND = {
+							has_global_variable = ztr_rr_uranium_unlocked
+							has_potential_resource = building_uranium_mine
+						}
+						AND = {
+							has_global_variable = ztr_rr_rare_earths_unlocked
+							has_potential_resource = building_rare_earths_mine
+						}
+						AND = {
+							has_global_variable = ztr_rr_natural_gas_unlocked
+							has_potential_resource = building_natural_gas_rig
+						}
+						has_building = building_bauxite_mine
+						has_building = building_commonores_mine
+						has_building = building_advancedores_mine
+						has_building = building_uranium_mine
+						has_building = building_rare_earths_mine
+						has_building = building_natural_gas_rig
+					}
+				}
+				add_modifier = {
+					name = ztr_rr_mineral_enclave_migration_mod
+				}
+			}
+		}
+	}
+	else = {
+		# 若玩家关闭飞地移民倾斜规则，兜底清理任何残留修正
+		every_state = {
+			limit = { has_modifier = ztr_rr_mineral_enclave_migration_mod }
+			remove_modifier = ztr_rr_mineral_enclave_migration_mod
+		}
+	}
+}

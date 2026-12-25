@@ -1,0 +1,200 @@
+﻿# Tech & Res x 真实资源储量&耕地 兼容补丁：可再生能源州特质修复
+# 保证以下在《真实资源》中使用 REPLACE_OR_CREATE 重建的特质仍保留 Tech & Res 的可再生能源加成。
+
+INJECT:state_trait_sahara_desert = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.33
+    }
+}
+
+INJECT:state_trait_gobi_desert = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.33
+    }
+}
+
+INJECT:state_trait_arabian_desert = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_australian_desert = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_taklamakan_desert = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_the_great_basin_desert = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_the_great_plains = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_sahel = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_canales_patagonicos = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.25
+    }
+}
+
+INJECT:state_trait_western_steppe = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_eastern_steppe = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_pampas = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_canadian_prairies = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_anatolia_plateau = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_atlas_mountains = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_scottish_highlands = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.15
+    }
+}
+
+INJECT:state_trait_pannonian_plain = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.1
+    }
+}
+
+INJECT:state_trait_great_dividing_range = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.1
+    }
+}
+
+INJECT:state_trait_oresund = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.1
+    }
+}
+
+INJECT:state_trait_mesopotamian_floodplain = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = 0.1
+    }
+}
+
+INJECT:state_trait_black_forest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.1
+    }
+}
+
+INJECT:state_trait_northern_california_coastal_forests = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.1
+    }
+}
+
+INJECT:state_trait_tasmanian_rainforest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.1
+    }
+}
+
+INJECT:state_trait_indochinese_forest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.1
+    }
+}
+
+INJECT:state_trait_amazon_rainforest_level_2 = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.1
+    }
+}
+
+INJECT:state_trait_scandinavian_forests = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.25
+    }
+}
+
+INJECT:state_trait_russian_forest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.25
+    }
+}
+
+INJECT:state_trait_siberian_terrain = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.25
+    }
+}
+
+INJECT:state_trait_northern_canadian_terrain = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.25
+    }
+}
+
+INJECT:state_trait_amazon_rainforest_level_1 = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.25
+    }
+}
+
+INJECT:state_trait_congo_forest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.5
+    }
+}
+
+INJECT:state_trait_amazon_rainforest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.5
+    }
+}
+
+INJECT:state_trait_borneo_rainforest = {
+	modifier = {
+		building_renewable_energy_power_plant_throughput_add = -0.5
+    }
+}

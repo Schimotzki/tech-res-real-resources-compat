@@ -1,0 +1,208 @@
+﻿# Tech & Res x 真实资源储量&耕地 兼容补丁（v2.4.1）：游戏规则触发钩子
+
+on_game_started_after_lobby = {
+	on_actions = {
+		ztr_rr_on_game_started
+	}
+}
+
+on_acquired_technology = {
+	on_actions = {
+		ztr_rr_on_acquired_technology
+	}
+}
+
+on_yearly_pulse = {
+	on_actions = {
+		ztr_rr_on_yearly_pulse
+	}
+}
+
+# 开局初始化（玩家离开选国大厅并锁定最终 Game Rules 后执行，全局无作用域）
+ztr_rr_on_game_started = {
+	effect = {
+		# 规则 2 选项 B：开局为欧美/工业核心区补充普通矿石保底
+		if = {
+			limit = { has_game_rule = ztr_rr_balance_industrial_floor }
+			ztr_rr_apply_industrial_floor_commonores = yes
+		}
+		# 若 1836 开局已有国家拥有竖井采矿，立刻记录普通矿石全局解锁标志并同步触发对应勘探规则
+		if = {
+			limit = {
+				any_country = {
+					has_technology_researched = shaft_mining
+				}
+			}
+			set_global_variable = ztr_rr_commonores_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_commonores = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_commonores_mine }
+					random = {
+						chance = 30
+						force_resource_discovery = building_commonores_mine
+					}
+				}
+			}
+		}
+		ztr_rr_yearly_enclave_migration_refresh = yes
+	}
+}
+
+# 任意国家解锁对应采矿科技时触发（country 作用域）
+ztr_rr_on_acquired_technology = {
+	effect = {
+		# 1. 铝土矿 (bauxite_processing)
+		if = {
+			limit = {
+				NOT = { has_global_variable = ztr_rr_bauxite_unlocked }
+				has_technology_researched = bauxite_processing
+			}
+			set_global_variable = ztr_rr_bauxite_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_balance_industrial_floor }
+				ztr_rr_apply_industrial_floor_bauxite = yes
+			}
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_bauxite = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_bauxite_mine }
+					random = {
+						chance = 30
+						force_resource_discovery = building_bauxite_mine
+					}
+				}
+			}
+		}
+		# 2. 普通矿石 (shaft_mining)
+		if = {
+			limit = {
+				NOT = { has_global_variable = ztr_rr_commonores_unlocked }
+				has_technology_researched = shaft_mining
+			}
+			set_global_variable = ztr_rr_commonores_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_commonores = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_commonores_mine }
+					random = {
+						chance = 30
+						force_resource_discovery = building_commonores_mine
+					}
+				}
+			}
+		}
+		# 3. 高级矿石 (quartz_glass)
+		if = {
+			limit = {
+				NOT = { has_global_variable = ztr_rr_advancedores_unlocked }
+				has_technology_researched = quartz_glass
+			}
+			set_global_variable = ztr_rr_advancedores_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_advancedores = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_advancedores_mine }
+					random = {
+						chance = 30
+						force_resource_discovery = building_advancedores_mine
+					}
+				}
+			}
+		}
+		# 4. 铀矿 (verrier_modern_physics_tech)
+		if = {
+			limit = {
+				NOT = { has_global_variable = ztr_rr_uranium_unlocked }
+				has_technology_researched = verrier_modern_physics_tech
+			}
+			set_global_variable = ztr_rr_uranium_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_uranium = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_uranium_mine }
+					random = {
+						chance = 30
+						force_resource_discovery = building_uranium_mine
+					}
+				}
+			}
+		}
+		# 5. 稀土矿 (rare_earths)
+		if = {
+			limit = {
+				NOT = { has_global_variable = ztr_rr_rare_earths_unlocked }
+				has_technology_researched = rare_earths
+			}
+			set_global_variable = ztr_rr_rare_earths_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_balance_industrial_floor }
+				ztr_rr_apply_industrial_floor_rare_earths = yes
+			}
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_rare_earths = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_rare_earths_mine }
+					random = {
+						chance = 30
+						force_resource_discovery = building_rare_earths_mine
+					}
+				}
+			}
+		}
+		# 6. 天然气井 (natural_gas_extraction)
+		if = {
+			limit = {
+				NOT = { has_global_variable = ztr_rr_natural_gas_unlocked }
+				has_technology_researched = natural_gas_extraction
+			}
+			set_global_variable = ztr_rr_natural_gas_unlocked
+			if = {
+				limit = { has_game_rule = ztr_rr_discovery_instant_global }
+				ztr_rr_instant_discover_natural_gas = yes
+			}
+			else_if = {
+				limit = { has_game_rule = ztr_rr_discovery_global_diffusion }
+				every_state = {
+					limit = { has_potential_resource = building_natural_gas_rig }
+					random = {
+						chance = 30
+						force_resource_discovery = building_natural_gas_rig
+					}
+				}
+			}
+		}
+	}
+}
+
+# 年度脉冲（全局无作用域）
+ztr_rr_on_yearly_pulse = {
+	effect = {
+		ztr_rr_yearly_discovery_diffusion = yes
+		ztr_rr_yearly_enclave_migration_refresh = yes
+	}
+}

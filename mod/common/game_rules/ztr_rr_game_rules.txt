@@ -1,0 +1,37 @@
+﻿# Tech & Res x 真实资源储量&耕地 兼容补丁（v2.4.1）：游戏规则
+
+# 规则 1：新矿产勘探与 AI 供应链模式
+ztr_rr_discovery_mode = {
+	default = ztr_rr_discovery_global_diffusion
+
+	ztr_rr_discovery_global_diffusion = {
+	}
+
+	ztr_rr_discovery_instant_global = {
+	}
+
+	ztr_rr_discovery_strict_vanilla = {
+	}
+}
+
+# 规则 2：矿产分布与游戏性保底
+ztr_rr_resource_balance = {
+	default = ztr_rr_balance_realistic
+
+	ztr_rr_balance_realistic = {
+	}
+
+	ztr_rr_balance_industrial_floor = {
+	}
+}
+
+# 规则 3：矿产飞地移民倾斜
+ztr_rr_enclave_migration = {
+	default = ztr_rr_enclave_migration_on
+
+	ztr_rr_enclave_migration_on = {
+	}
+
+	ztr_rr_enclave_migration_off = {
+	}
+}

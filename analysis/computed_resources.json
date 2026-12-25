@@ -1,0 +1,5521 @@
+{
+  "minerals": {
+    "building_bauxite_mine": {
+      "building": "building_bauxite_mine",
+      "unlocking_tech": "bauxite_processing",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.61",
+      "K": 16500.0,
+      "alpha": 0.61,
+      "state_count": 112,
+      "country_count": 53,
+      "total_levels": 16501,
+      "total_discovered": 0,
+      "total_undiscovered": 16501,
+      "top_10_countries": [
+        {
+          "country": "几内亚",
+          "levels": 2080
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 2028
+        },
+        {
+          "country": "巴西",
+          "levels": 1530
+        },
+        {
+          "country": "越南",
+          "levels": 1328
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 1247
+        },
+        {
+          "country": "印度",
+          "levels": 1239
+        },
+        {
+          "country": "牙买加",
+          "levels": 926
+        },
+        {
+          "country": "印度尼西亚",
+          "levels": 739
+        },
+        {
+          "country": "圭亚那",
+          "levels": 627
+        },
+        {
+          "country": "喀麦隆",
+          "levels": 522
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_GUINEA",
+          "name_zh": "几内亚",
+          "country": "几内亚",
+          "levels": 2080,
+          "q_eff": 7800.0
+        },
+        {
+          "state": "STATE_JAMAICA",
+          "name_zh": "牙买加",
+          "country": "牙买加",
+          "levels": 926,
+          "q_eff": 2046.0
+        },
+        {
+          "state": "STATE_QUEENSLAND",
+          "name_zh": "昆士兰",
+          "country": "澳大利亚",
+          "levels": 890,
+          "q_eff": 3100.0
+        },
+        {
+          "state": "STATE_PARA",
+          "name_zh": "帕拉",
+          "country": "巴西",
+          "levels": 856,
+          "q_eff": 3200.0
+        },
+        {
+          "state": "STATE_ANNAM",
+          "name_zh": "安南",
+          "country": "越南",
+          "levels": 851,
+          "q_eff": 2646.0
+        },
+        {
+          "state": "STATE_WESTERN_AUSTRALIA",
+          "name_zh": "西澳大利亚",
+          "country": "澳大利亚",
+          "levels": 651,
+          "q_eff": 1980.0
+        },
+        {
+          "state": "STATE_GUAYANA",
+          "name_zh": "圭亚那",
+          "country": "圭亚那",
+          "levels": 627,
+          "q_eff": 1150.0
+        },
+        {
+          "state": "STATE_ORISSA",
+          "name_zh": "奥里萨",
+          "country": "印度",
+          "levels": 472,
+          "q_eff": 1421.0
+        },
+        {
+          "state": "STATE_NORTHERN_TERRITORY",
+          "name_zh": "北领地",
+          "country": "澳大利亚",
+          "levels": 434,
+          "q_eff": 950.0
+        },
+        {
+          "state": "STATE_WEST_BORNEO",
+          "name_zh": "西婆罗洲",
+          "country": "印度尼西亚",
+          "levels": 410,
+          "q_eff": 931.0
+        }
+      ],
+      "trait_states": {},
+      "state_values": {
+        "STATE_GUINEA": {
+          "discovered": 0,
+          "undiscovered": 2080,
+          "total": 2080
+        },
+        "STATE_JAMAICA": {
+          "discovered": 0,
+          "undiscovered": 926,
+          "total": 926
+        },
+        "STATE_QUEENSLAND": {
+          "discovered": 0,
+          "undiscovered": 890,
+          "total": 890
+        },
+        "STATE_PARA": {
+          "discovered": 0,
+          "undiscovered": 856,
+          "total": 856
+        },
+        "STATE_ANNAM": {
+          "discovered": 0,
+          "undiscovered": 851,
+          "total": 851
+        },
+        "STATE_WESTERN_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 651,
+          "total": 651
+        },
+        "STATE_GUAYANA": {
+          "discovered": 0,
+          "undiscovered": 627,
+          "total": 627
+        },
+        "STATE_ORISSA": {
+          "discovered": 0,
+          "undiscovered": 472,
+          "total": 472
+        },
+        "STATE_NORTHERN_TERRITORY": {
+          "discovered": 0,
+          "undiscovered": 434,
+          "total": 434
+        },
+        "STATE_WEST_BORNEO": {
+          "discovered": 0,
+          "undiscovered": 410,
+          "total": 410
+        },
+        "STATE_SOUTH_CAMEROON": {
+          "discovered": 0,
+          "undiscovered": 400,
+          "total": 400
+        },
+        "STATE_GOLD_COAST": {
+          "discovered": 0,
+          "undiscovered": 382,
+          "total": 382
+        },
+        "STATE_TONKIN": {
+          "discovered": 0,
+          "undiscovered": 376,
+          "total": 376
+        },
+        "STATE_MINAS_GERAIS": {
+          "discovered": 0,
+          "undiscovered": 324,
+          "total": 324
+        },
+        "STATE_GUANGXI": {
+          "discovered": 0,
+          "undiscovered": 279,
+          "total": 279
+        },
+        "STATE_CIRCARS": {
+          "discovered": 0,
+          "undiscovered": 266,
+          "total": 266
+        },
+        "STATE_BOLIVAR": {
+          "discovered": 0,
+          "undiscovered": 245,
+          "total": 245
+        },
+        "STATE_SHANXI": {
+          "discovered": 0,
+          "undiscovered": 241,
+          "total": 241
+        },
+        "STATE_HENAN": {
+          "discovered": 0,
+          "undiscovered": 221,
+          "total": 221
+        },
+        "STATE_GUIZHOU": {
+          "discovered": 0,
+          "undiscovered": 204,
+          "total": 204
+        },
+        "STATE_LAOS": {
+          "discovered": 0,
+          "undiscovered": 193,
+          "total": 193
+        },
+        "STATE_WESTERN_MALI": {
+          "discovered": 0,
+          "undiscovered": 184,
+          "total": 184
+        },
+        "STATE_SIERRA_LEONE": {
+          "discovered": 0,
+          "undiscovered": 177,
+          "total": 177
+        },
+        "STATE_SOUTH_SUMATRA": {
+          "discovered": 0,
+          "undiscovered": 165,
+          "total": 165
+        },
+        "STATE_MARANHAO": {
+          "discovered": 0,
+          "undiscovered": 152,
+          "total": 152
+        },
+        "STATE_HAIL": {
+          "discovered": 0,
+          "undiscovered": 143,
+          "total": 143
+        },
+        "STATE_ATTICA": {
+          "discovered": 0,
+          "undiscovered": 142,
+          "total": 142
+        },
+        "STATE_TRANSDANUBIA": {
+          "discovered": 0,
+          "undiscovered": 140,
+          "total": 140
+        },
+        "STATE_MALAYA": {
+          "discovered": 0,
+          "undiscovered": 139,
+          "total": 139
+        },
+        "STATE_AKMOLINSK": {
+          "discovered": 0,
+          "undiscovered": 134,
+          "total": 134
+        },
+        "STATE_SENEGAL": {
+          "discovered": 0,
+          "undiscovered": 124,
+          "total": 124
+        },
+        "STATE_EAST_BORNEO": {
+          "discovered": 0,
+          "undiscovered": 123,
+          "total": 123
+        },
+        "STATE_AMAZONAS": {
+          "discovered": 0,
+          "undiscovered": 122,
+          "total": 122
+        },
+        "STATE_NORTH_CAMEROON": {
+          "discovered": 0,
+          "undiscovered": 122,
+          "total": 122
+        },
+        "STATE_IVORY_COAST": {
+          "discovered": 0,
+          "undiscovered": 115,
+          "total": 115
+        },
+        "STATE_CENTRAL_PROVINCES": {
+          "discovered": 0,
+          "undiscovered": 109,
+          "total": 109
+        },
+        "STATE_ARKHANGELSK": {
+          "discovered": 0,
+          "undiscovered": 107,
+          "total": 107
+        },
+        "STATE_MEKONG": {
+          "discovered": 0,
+          "undiscovered": 101,
+          "total": 101
+        },
+        "STATE_URAL": {
+          "discovered": 0,
+          "undiscovered": 100,
+          "total": 100
+        },
+        "STATE_NORTH_BORNEO": {
+          "discovered": 0,
+          "undiscovered": 100,
+          "total": 100
+        },
+        "STATE_BIHAR": {
+          "discovered": 0,
+          "undiscovered": 97,
+          "total": 97
+        },
+        "STATE_NENETSIA": {
+          "discovered": 0,
+          "undiscovered": 95,
+          "total": 95
+        },
+        "STATE_KONYA": {
+          "discovered": 0,
+          "undiscovered": 94,
+          "total": 94
+        },
+        "STATE_BOMBAY": {
+          "discovered": 0,
+          "undiscovered": 91,
+          "total": 91
+        },
+        "STATE_GUJARAT": {
+          "discovered": 0,
+          "undiscovered": 89,
+          "total": 89
+        },
+        "STATE_CHONGQING": {
+          "discovered": 0,
+          "undiscovered": 75,
+          "total": 75
+        },
+        "STATE_YUNNAN": {
+          "discovered": 0,
+          "undiscovered": 69,
+          "total": 69
+        },
+        "STATE_CAMBODIA": {
+          "discovered": 0,
+          "undiscovered": 56,
+          "total": 56
+        },
+        "STATE_SANTO_DOMINGO": {
+          "discovered": 0,
+          "undiscovered": 53,
+          "total": 53
+        },
+        "STATE_BOSNIA": {
+          "discovered": 0,
+          "undiscovered": 53,
+          "total": 53
+        },
+        "STATE_COSTA_RICA": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_HAITI": {
+          "discovered": 0,
+          "undiscovered": 48,
+          "total": 48
+        },
+        "STATE_PROVENCE": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_MONTENEGRO": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_WINDWARD_COAST": {
+          "discovered": 0,
+          "undiscovered": 46,
+          "total": 46
+        },
+        "STATE_VISAYAS": {
+          "discovered": 0,
+          "undiscovered": 43,
+          "total": 43
+        },
+        "STATE_ARKANSAS": {
+          "discovered": 0,
+          "undiscovered": 42,
+          "total": 42
+        },
+        "STATE_BAHIA": {
+          "discovered": 0,
+          "undiscovered": 42,
+          "total": 42
+        },
+        "STATE_SOUTH_MADAGASCAR": {
+          "discovered": 0,
+          "undiscovered": 42,
+          "total": 42
+        },
+        "STATE_GUAVIARE": {
+          "discovered": 0,
+          "undiscovered": 42,
+          "total": 42
+        },
+        "STATE_NORTH_SUMATRA": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_VOLTA": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_NIGERIA": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_MINDANAO": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_NORTH_MADAGASCAR": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_LIBERIA": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_EASTERN_CUBA": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_TAURIDA": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_SAO_PAULO": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_GABON": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_SHAN_STATES": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_NORTHERN_TRANSYLVANIA": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_NEW_SOUTH_WALES": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_ZAMBEZIA": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_THESSALIA": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_DALMATIA": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_LANGUEDOC": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_NORTH_ANGOLA": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_AKTOBE": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_IRAKAJEMI": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_SHANDONG": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_PUNJAB": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_TANGANYIKA": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_KURSK": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_WEST_AEGEAN_ISLANDS": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_MYSORE": {
+          "discovered": 0,
+          "undiscovered": 28,
+          "total": 28
+        },
+        "STATE_PANAMA": {
+          "discovered": 0,
+          "undiscovered": 28,
+          "total": 28
+        },
+        "STATE_ADANA": {
+          "discovered": 0,
+          "undiscovered": 27,
+          "total": 27
+        },
+        "STATE_CHELYABINSK": {
+          "discovered": 0,
+          "undiscovered": 26,
+          "total": 26
+        },
+        "STATE_MOCAMBIQUE": {
+          "discovered": 0,
+          "undiscovered": 26,
+          "total": 26
+        },
+        "STATE_TOGO": {
+          "discovered": 0,
+          "undiscovered": 26,
+          "total": 26
+        },
+        "STATE_ALBANIA": {
+          "discovered": 0,
+          "undiscovered": 25,
+          "total": 25
+        },
+        "STATE_AYDIN": {
+          "discovered": 0,
+          "undiscovered": 24,
+          "total": 24
+        },
+        "STATE_ISTRIA": {
+          "discovered": 0,
+          "undiscovered": 24,
+          "total": 24
+        },
+        "STATE_XIAN": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_KRASNOYARSK": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_MADRAS": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_ALABAMA": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_APULIA": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_KASHMIR": {
+          "discovered": 0,
+          "undiscovered": 22,
+          "total": 22
+        },
+        "STATE_BUNDELKHAND": {
+          "discovered": 0,
+          "undiscovered": 22,
+          "total": 22
+        },
+        "STATE_SARDINIA": {
+          "discovered": 0,
+          "undiscovered": 22,
+          "total": 22
+        },
+        "STATE_GEORGIA": {
+          "discovered": 0,
+          "undiscovered": 22,
+          "total": 22
+        },
+        "STATE_TRAVANCORE": {
+          "discovered": 0,
+          "undiscovered": 20,
+          "total": 20
+        },
+        "STATE_TASMANIA": {
+          "discovered": 0,
+          "undiscovered": 20,
+          "total": 20
+        },
+        "STATE_SICHUAN": {
+          "discovered": 0,
+          "undiscovered": 19,
+          "total": 19
+        },
+        "STATE_HUNAN": {
+          "discovered": 0,
+          "undiscovered": 19,
+          "total": 19
+        },
+        "STATE_CAMPANIA": {
+          "discovered": 0,
+          "undiscovered": 19,
+          "total": 19
+        },
+        "STATE_FUJIAN": {
+          "discovered": 0,
+          "undiscovered": 18,
+          "total": 18
+        },
+        "STATE_ZHILI": {
+          "discovered": 0,
+          "undiscovered": 18,
+          "total": 18
+        },
+        "STATE_WESTERN_HUBEI": {
+          "discovered": 0,
+          "undiscovered": 16,
+          "total": 16
+        },
+        "STATE_SHENGJING": {
+          "discovered": 0,
+          "undiscovered": 15,
+          "total": 15
+        }
+      },
+      "csv_file": "datasets/01_bauxite_real_data.csv"
+    },
+    "building_uranium_mine": {
+      "building": "building_uranium_mine",
+      "unlocking_tech": "verrier_modern_physics_tech",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.64",
+      "K": 6000.0,
+      "alpha": 0.64,
+      "state_count": 70,
+      "country_count": 36,
+      "total_levels": 6000,
+      "total_discovered": 0,
+      "total_undiscovered": 6000,
+      "top_10_countries": [
+        {
+          "country": "澳大利亚",
+          "levels": 778
+        },
+        {
+          "country": "加拿大",
+          "levels": 673
+        },
+        {
+          "country": "哈萨克斯坦",
+          "levels": 611
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 471
+        },
+        {
+          "country": "尼日尔",
+          "levels": 324
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 317
+        },
+        {
+          "country": "美国",
+          "levels": 316
+        },
+        {
+          "country": "纳米比亚",
+          "levels": 293
+        },
+        {
+          "country": "南非",
+          "levels": 239
+        },
+        {
+          "country": "乌兹别克斯坦",
+          "levels": 237
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_SYRDARYA",
+          "name_zh": "锡尔河",
+          "country": "哈萨克斯坦",
+          "levels": 378,
+          "q_eff": 874.0
+        },
+        {
+          "state": "STATE_SASKATCHEWAN",
+          "name_zh": "萨斯喀彻温",
+          "country": "加拿大",
+          "levels": 377,
+          "q_eff": 760.0
+        },
+        {
+          "state": "STATE_SOUTH_AUSTRALIA",
+          "name_zh": "南澳大利亚",
+          "country": "澳大利亚",
+          "levels": 347,
+          "q_eff": 962.0
+        },
+        {
+          "state": "STATE_NIGER",
+          "name_zh": "尼日尔",
+          "country": "尼日尔",
+          "levels": 324,
+          "q_eff": 437.0
+        },
+        {
+          "state": "STATE_HEREROLAND",
+          "name_zh": "赫雷罗兰",
+          "country": "纳米比亚",
+          "levels": 225,
+          "q_eff": 352.8
+        },
+        {
+          "state": "STATE_NORTHERN_TERRITORY",
+          "name_zh": "北领地",
+          "country": "澳大利亚",
+          "levels": 221,
+          "q_eff": 340.0
+        },
+        {
+          "state": "STATE_UZBEKIA",
+          "name_zh": "乌兹别克",
+          "country": "乌兹别克斯坦",
+          "levels": 215,
+          "q_eff": 247.0
+        },
+        {
+          "state": "STATE_SAXONY",
+          "name_zh": "萨克森",
+          "country": "德国",
+          "levels": 215,
+          "q_eff": 211.2
+        },
+        {
+          "state": "STATE_CHERSON",
+          "name_zh": "敖德萨",
+          "country": "乌克兰",
+          "levels": 180,
+          "q_eff": 171.6
+        },
+        {
+          "state": "STATE_TRANS_BAIKAL",
+          "name_zh": "赤塔",
+          "country": "俄罗斯",
+          "levels": 177,
+          "q_eff": 306.0
+        }
+      ],
+      "trait_states": {},
+      "state_values": {
+        "STATE_SYRDARYA": {
+          "discovered": 0,
+          "undiscovered": 378,
+          "total": 378
+        },
+        "STATE_SASKATCHEWAN": {
+          "discovered": 0,
+          "undiscovered": 377,
+          "total": 377
+        },
+        "STATE_SOUTH_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 347,
+          "total": 347
+        },
+        "STATE_NIGER": {
+          "discovered": 0,
+          "undiscovered": 324,
+          "total": 324
+        },
+        "STATE_HEREROLAND": {
+          "discovered": 0,
+          "undiscovered": 225,
+          "total": 225
+        },
+        "STATE_NORTHERN_TERRITORY": {
+          "discovered": 0,
+          "undiscovered": 221,
+          "total": 221
+        },
+        "STATE_UZBEKIA": {
+          "discovered": 0,
+          "undiscovered": 215,
+          "total": 215
+        },
+        "STATE_SAXONY": {
+          "discovered": 0,
+          "undiscovered": 215,
+          "total": 215
+        },
+        "STATE_CHERSON": {
+          "discovered": 0,
+          "undiscovered": 180,
+          "total": 180
+        },
+        "STATE_TRANS_BAIKAL": {
+          "discovered": 0,
+          "undiscovered": 177,
+          "total": 177
+        },
+        "STATE_TRANSVAAL": {
+          "discovered": 0,
+          "undiscovered": 164,
+          "total": 164
+        },
+        "STATE_ONTARIO": {
+          "discovered": 0,
+          "undiscovered": 164,
+          "total": 164
+        },
+        "STATE_AKMOLINSK": {
+          "discovered": 0,
+          "undiscovered": 147,
+          "total": 147
+        },
+        "STATE_WESTERN_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 146,
+          "total": 146
+        },
+        "STATE_GREENLAND": {
+          "discovered": 0,
+          "undiscovered": 138,
+          "total": 138
+        },
+        "STATE_WYOMING": {
+          "discovered": 0,
+          "undiscovered": 132,
+          "total": 132
+        },
+        "STATE_YAKUTSK": {
+          "discovered": 0,
+          "undiscovered": 131,
+          "total": 131
+        },
+        "STATE_SVEALAND": {
+          "discovered": 0,
+          "undiscovered": 131,
+          "total": 131
+        },
+        "STATE_DZUNGARIA": {
+          "discovered": 0,
+          "undiscovered": 113,
+          "total": 113
+        },
+        "STATE_BOHEMIA": {
+          "discovered": 0,
+          "undiscovered": 108,
+          "total": 108
+        },
+        "STATE_URGA": {
+          "discovered": 0,
+          "undiscovered": 99,
+          "total": 99
+        },
+        "STATE_KATANGA": {
+          "discovered": 0,
+          "undiscovered": 97,
+          "total": 97
+        },
+        "STATE_BAHIA": {
+          "discovered": 0,
+          "undiscovered": 89,
+          "total": 89
+        },
+        "STATE_AUVERGNE_LIMOUSIN": {
+          "discovered": 0,
+          "undiscovered": 82,
+          "total": 82
+        },
+        "STATE_NEW_MEXICO": {
+          "discovered": 0,
+          "undiscovered": 74,
+          "total": 74
+        },
+        "STATE_CHELYABINSK": {
+          "discovered": 0,
+          "undiscovered": 71,
+          "total": 71
+        },
+        "STATE_NAMAQUALAND": {
+          "discovered": 0,
+          "undiscovered": 68,
+          "total": 68
+        },
+        "STATE_JETISY": {
+          "discovered": 0,
+          "undiscovered": 67,
+          "total": 67
+        },
+        "STATE_KURNOOL": {
+          "discovered": 0,
+          "undiscovered": 65,
+          "total": 65
+        },
+        "STATE_HINGGAN": {
+          "discovered": 0,
+          "undiscovered": 64,
+          "total": 64
+        },
+        "STATE_QUEENSLAND": {
+          "discovered": 0,
+          "undiscovered": 64,
+          "total": 64
+        },
+        "STATE_BIHAR": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_BOTSWANA": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_BURYATIA": {
+          "discovered": 0,
+          "undiscovered": 60,
+          "total": 60
+        },
+        "STATE_VRYSTAAT": {
+          "discovered": 0,
+          "undiscovered": 59,
+          "total": 59
+        },
+        "STATE_LINDI": {
+          "discovered": 0,
+          "undiscovered": 57,
+          "total": 57
+        },
+        "STATE_JIANGXI": {
+          "discovered": 0,
+          "undiscovered": 56,
+          "total": 56
+        },
+        "STATE_NORTHWEST_TERRITORIES": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_CEARA": {
+          "discovered": 0,
+          "undiscovered": 50,
+          "total": 50
+        },
+        "STATE_NUNAVUT": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_UTAH": {
+          "discovered": 0,
+          "undiscovered": 43,
+          "total": 43
+        },
+        "STATE_GUANGDONG": {
+          "discovered": 0,
+          "undiscovered": 42,
+          "total": 42
+        },
+        "STATE_GABON": {
+          "discovered": 0,
+          "undiscovered": 31,
+          "total": 31
+        },
+        "STATE_PATAGONIA": {
+          "discovered": 0,
+          "undiscovered": 26,
+          "total": 26
+        },
+        "STATE_TRANSJORDAN": {
+          "discovered": 0,
+          "undiscovered": 25,
+          "total": 25
+        },
+        "STATE_EXTREMADURA": {
+          "discovered": 0,
+          "undiscovered": 24,
+          "total": 24
+        },
+        "STATE_ZAMBIA": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_FERGANA": {
+          "discovered": 0,
+          "undiscovered": 22,
+          "total": 22
+        },
+        "STATE_SAHARA": {
+          "discovered": 0,
+          "undiscovered": 21,
+          "total": 21
+        },
+        "STATE_UBANGI_SHARI": {
+          "discovered": 0,
+          "undiscovered": 21,
+          "total": 21
+        },
+        "STATE_ZAMBEZIA": {
+          "discovered": 0,
+          "undiscovered": 21,
+          "total": 21
+        },
+        "STATE_KIRGHIZIA": {
+          "discovered": 0,
+          "undiscovered": 21,
+          "total": 21
+        },
+        "STATE_TEXAS": {
+          "discovered": 0,
+          "undiscovered": 20,
+          "total": 20
+        },
+        "STATE_OULU": {
+          "discovered": 0,
+          "undiscovered": 20,
+          "total": 20
+        },
+        "STATE_TAJIKISTAN": {
+          "discovered": 0,
+          "undiscovered": 20,
+          "total": 20
+        },
+        "STATE_URALSK": {
+          "discovered": 0,
+          "undiscovered": 19,
+          "total": 19
+        },
+        "STATE_MAURITANIA": {
+          "discovered": 0,
+          "undiscovered": 19,
+          "total": 19
+        },
+        "STATE_COLORADO": {
+          "discovered": 0,
+          "undiscovered": 17,
+          "total": 17
+        },
+        "STATE_NEWFOUNDLAND": {
+          "discovered": 0,
+          "undiscovered": 17,
+          "total": 17
+        },
+        "STATE_STAVROPOL": {
+          "discovered": 0,
+          "undiscovered": 17,
+          "total": 17
+        },
+        "STATE_ARIZONA": {
+          "discovered": 0,
+          "undiscovered": 17,
+          "total": 17
+        },
+        "STATE_EASTERN_MALI": {
+          "discovered": 0,
+          "undiscovered": 17,
+          "total": 17
+        },
+        "STATE_BEIRA": {
+          "discovered": 0,
+          "undiscovered": 17,
+          "total": 17
+        },
+        "STATE_XIAN": {
+          "discovered": 0,
+          "undiscovered": 16,
+          "total": 16
+        },
+        "STATE_CAPE_COLONY": {
+          "discovered": 0,
+          "undiscovered": 16,
+          "total": 16
+        },
+        "STATE_HUNAN": {
+          "discovered": 0,
+          "undiscovered": 15,
+          "total": 15
+        },
+        "STATE_EAST_KARELIA": {
+          "discovered": 0,
+          "undiscovered": 15,
+          "total": 15
+        },
+        "STATE_QUEBEC": {
+          "discovered": 0,
+          "undiscovered": 14,
+          "total": 14
+        },
+        "STATE_NEBRASKA": {
+          "discovered": 0,
+          "undiscovered": 13,
+          "total": 13
+        },
+        "STATE_SHENGJING": {
+          "discovered": 0,
+          "undiscovered": 11,
+          "total": 11
+        }
+      },
+      "csv_file": "datasets/02_uranium_real_data.csv"
+    },
+    "building_rare_earths_mine": {
+      "building": "building_rare_earths_mine",
+      "unlocking_tech": "rare_earths",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.57",
+      "K": 20000.0,
+      "alpha": 0.57,
+      "state_count": 85,
+      "country_count": 32,
+      "total_levels": 20003,
+      "total_discovered": 0,
+      "total_undiscovered": 20003,
+      "top_10_countries": [
+        {
+          "country": "中华人民共和国",
+          "levels": 6602
+        },
+        {
+          "country": "巴西",
+          "levels": 3216
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 1835
+        },
+        {
+          "country": "印度",
+          "levels": 1763
+        },
+        {
+          "country": "越南",
+          "levels": 1348
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 1087
+        },
+        {
+          "country": "美国",
+          "levels": 638
+        },
+        {
+          "country": "缅甸",
+          "levels": 464
+        },
+        {
+          "country": "格陵兰",
+          "levels": 388
+        },
+        {
+          "country": "马来西亚",
+          "levels": 379
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_HINGGAN",
+          "name_zh": "内蒙古",
+          "country": "中华人民共和国",
+          "levels": 2373,
+          "q_eff": 26.6
+        },
+        {
+          "state": "STATE_TONKIN",
+          "name_zh": "东京",
+          "country": "越南",
+          "levels": 1292,
+          "q_eff": 3.26
+        },
+        {
+          "state": "STATE_MINAS_GERAIS",
+          "name_zh": "米纳斯吉拉斯",
+          "country": "巴西",
+          "levels": 1202,
+          "q_eff": 6.17
+        },
+        {
+          "state": "STATE_WESTERN_AUSTRALIA",
+          "name_zh": "西澳大利亚",
+          "country": "澳大利亚",
+          "levels": 1045,
+          "q_eff": 3.8
+        },
+        {
+          "state": "STATE_GOIAS",
+          "name_zh": "戈亚斯",
+          "country": "巴西",
+          "levels": 932,
+          "q_eff": 4.27
+        },
+        {
+          "state": "STATE_SICHUAN",
+          "name_zh": "四川",
+          "country": "中华人民共和国",
+          "levels": 815,
+          "q_eff": 4.56
+        },
+        {
+          "state": "STATE_JIANGXI",
+          "name_zh": "江西",
+          "country": "中华人民共和国",
+          "levels": 714,
+          "q_eff": 3.12
+        },
+        {
+          "state": "STATE_ALXA",
+          "name_zh": "阿拉善",
+          "country": "中华人民共和国",
+          "levels": 670,
+          "q_eff": 2.94
+        },
+        {
+          "state": "STATE_ORISSA",
+          "name_zh": "奥里萨",
+          "country": "印度",
+          "levels": 649,
+          "q_eff": 2.26
+        },
+        {
+          "state": "STATE_KOLA",
+          "name_zh": "科拉",
+          "country": "俄罗斯",
+          "levels": 627,
+          "q_eff": 1.78
+        }
+      ],
+      "trait_states": {},
+      "state_values": {
+        "STATE_HINGGAN": {
+          "discovered": 0,
+          "undiscovered": 2373,
+          "total": 2373
+        },
+        "STATE_TONKIN": {
+          "discovered": 0,
+          "undiscovered": 1292,
+          "total": 1292
+        },
+        "STATE_MINAS_GERAIS": {
+          "discovered": 0,
+          "undiscovered": 1202,
+          "total": 1202
+        },
+        "STATE_WESTERN_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 1045,
+          "total": 1045
+        },
+        "STATE_GOIAS": {
+          "discovered": 0,
+          "undiscovered": 932,
+          "total": 932
+        },
+        "STATE_SICHUAN": {
+          "discovered": 0,
+          "undiscovered": 815,
+          "total": 815
+        },
+        "STATE_JIANGXI": {
+          "discovered": 0,
+          "undiscovered": 714,
+          "total": 714
+        },
+        "STATE_ALXA": {
+          "discovered": 0,
+          "undiscovered": 670,
+          "total": 670
+        },
+        "STATE_ORISSA": {
+          "discovered": 0,
+          "undiscovered": 649,
+          "total": 649
+        },
+        "STATE_KOLA": {
+          "discovered": 0,
+          "undiscovered": 627,
+          "total": 627
+        },
+        "STATE_AMAZONAS": {
+          "discovered": 0,
+          "undiscovered": 560,
+          "total": 560
+        },
+        "STATE_TRAVANCORE": {
+          "discovered": 0,
+          "undiscovered": 546,
+          "total": 546
+        },
+        "STATE_SHANDONG": {
+          "discovered": 0,
+          "undiscovered": 524,
+          "total": 524
+        },
+        "STATE_KACHIN": {
+          "discovered": 0,
+          "undiscovered": 401,
+          "total": 401
+        },
+        "STATE_CALIFORNIA": {
+          "discovered": 0,
+          "undiscovered": 395,
+          "total": 395
+        },
+        "STATE_GREENLAND": {
+          "discovered": 0,
+          "undiscovered": 388,
+          "total": 388
+        },
+        "STATE_MALAYA": {
+          "discovered": 0,
+          "undiscovered": 379,
+          "total": 379
+        },
+        "STATE_TANGANYIKA": {
+          "discovered": 0,
+          "undiscovered": 367,
+          "total": 367
+        },
+        "STATE_EASTERN_NORWAY": {
+          "discovered": 0,
+          "undiscovered": 338,
+          "total": 338
+        },
+        "STATE_YAKUTSK": {
+          "discovered": 0,
+          "undiscovered": 314,
+          "total": 314
+        },
+        "STATE_BAHIA": {
+          "discovered": 0,
+          "undiscovered": 288,
+          "total": 288
+        },
+        "STATE_NORTHERN_TERRITORY": {
+          "discovered": 0,
+          "undiscovered": 281,
+          "total": 281
+        },
+        "STATE_MADRAS": {
+          "discovered": 0,
+          "undiscovered": 279,
+          "total": 279
+        },
+        "STATE_GUANGDONG": {
+          "discovered": 0,
+          "undiscovered": 254,
+          "total": 254
+        },
+        "STATE_GUANGXI": {
+          "discovered": 0,
+          "undiscovered": 250,
+          "total": 250
+        },
+        "STATE_VICTORIA": {
+          "discovered": 0,
+          "undiscovered": 241,
+          "total": 241
+        },
+        "STATE_NORRLAND": {
+          "discovered": 0,
+          "undiscovered": 240,
+          "total": 240
+        },
+        "STATE_YUNNAN": {
+          "discovered": 0,
+          "undiscovered": 232,
+          "total": 232
+        },
+        "STATE_FUJIAN": {
+          "discovered": 0,
+          "undiscovered": 211,
+          "total": 211
+        },
+        "STATE_SHAOZHOU": {
+          "discovered": 0,
+          "undiscovered": 208,
+          "total": 208
+        },
+        "STATE_CIRCARS": {
+          "discovered": 0,
+          "undiscovered": 206,
+          "total": 206
+        },
+        "STATE_HUNAN": {
+          "discovered": 0,
+          "undiscovered": 198,
+          "total": 198
+        },
+        "STATE_SAO_PAULO": {
+          "discovered": 0,
+          "undiscovered": 193,
+          "total": 193
+        },
+        "STATE_NEW_SOUTH_WALES": {
+          "discovered": 0,
+          "undiscovered": 181,
+          "total": 181
+        },
+        "STATE_PYONGYANG": {
+          "discovered": 0,
+          "undiscovered": 74,
+          "total": 74
+        },
+        "STATE_SANTIAGO": {
+          "discovered": 0,
+          "undiscovered": 65,
+          "total": 65
+        },
+        "STATE_SHAN_STATES": {
+          "discovered": 0,
+          "undiscovered": 63,
+          "total": 63
+        },
+        "STATE_SOUTH_ANGOLA": {
+          "discovered": 0,
+          "undiscovered": 61,
+          "total": 61
+        },
+        "STATE_CHIANG_MAI": {
+          "discovered": 0,
+          "undiscovered": 58,
+          "total": 58
+        },
+        "STATE_LAOS": {
+          "discovered": 0,
+          "undiscovered": 57,
+          "total": 57
+        },
+        "STATE_KIRGHIZIA": {
+          "discovered": 0,
+          "undiscovered": 57,
+          "total": 57
+        },
+        "STATE_NORTH_MADAGASCAR": {
+          "discovered": 0,
+          "undiscovered": 56,
+          "total": 56
+        },
+        "STATE_ANNAM": {
+          "discovered": 0,
+          "undiscovered": 56,
+          "total": 56
+        },
+        "STATE_UGANDA": {
+          "discovered": 0,
+          "undiscovered": 56,
+          "total": 56
+        },
+        "STATE_CAPE_COLONY": {
+          "discovered": 0,
+          "undiscovered": 55,
+          "total": 55
+        },
+        "STATE_TAURIDA": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_AKMOLINSK": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_WYOMING": {
+          "discovered": 0,
+          "undiscovered": 51,
+          "total": 51
+        },
+        "STATE_CONGO_ORIENTALE": {
+          "discovered": 0,
+          "undiscovered": 51,
+          "total": 51
+        },
+        "STATE_QUEENSLAND": {
+          "discovered": 0,
+          "undiscovered": 48,
+          "total": 48
+        },
+        "STATE_IRKUTSK": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_GOTALAND": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_KENYA": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_SOUTH_SUMATRA": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_RAJPUTANA": {
+          "discovered": 0,
+          "undiscovered": 46,
+          "total": 46
+        },
+        "STATE_ZAMBEZIA": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_YANGHO": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_JUJUY": {
+          "discovered": 0,
+          "undiscovered": 44,
+          "total": 44
+        },
+        "STATE_RIO_DE_JANEIRO": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_OULU": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_TIANSHAN": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_ZHEJIANG": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_XIAN": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_QUEBEC": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_SOUTH_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_MOCAMBIQUE": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_NEBRASKA": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_TEXAS": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_WEST_BENGAL": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_TRANS_BAIKAL": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_GUIZHOU": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_NORTHWEST_TERRITORIES": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_TRANSVAAL": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_ZULULAND": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_SOUTH_MADAGASCAR": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_SASKATCHEWAN": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_TUVA": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_ALASKA": {
+          "discovered": 0,
+          "undiscovered": 31,
+          "total": 31
+        },
+        "STATE_MONTANA": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_URAL": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_NORTHERN_CAPE": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_FLORIDA": {
+          "discovered": 0,
+          "undiscovered": 28,
+          "total": 28
+        },
+        "STATE_NEWFOUNDLAND": {
+          "discovered": 0,
+          "undiscovered": 27,
+          "total": 27
+        },
+        "STATE_IDAHO": {
+          "discovered": 0,
+          "undiscovered": 27,
+          "total": 27
+        },
+        "STATE_ONTARIO": {
+          "discovered": 0,
+          "undiscovered": 25,
+          "total": 25
+        }
+      },
+      "csv_file": "datasets/03_rare_earths_real_data.csv"
+    },
+    "building_natural_gas_rig": {
+      "building": "building_natural_gas_rig",
+      "unlocking_tech": "natural_gas_extraction",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.61",
+      "K": 30000.0,
+      "alpha": 0.61,
+      "state_count": 153,
+      "country_count": 60,
+      "total_levels": 30001,
+      "total_discovered": 0,
+      "total_undiscovered": 30001,
+      "top_10_countries": [
+        {
+          "country": "俄罗斯",
+          "levels": 4200
+        },
+        {
+          "country": "美国",
+          "levels": 3396
+        },
+        {
+          "country": "伊朗",
+          "levels": 3051
+        },
+        {
+          "country": "阿拉伯联合酋长国",
+          "levels": 2436
+        },
+        {
+          "country": "土库曼斯坦",
+          "levels": 1666
+        },
+        {
+          "country": "沙特阿拉伯",
+          "levels": 1322
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 978
+        },
+        {
+          "country": "尼日利亚",
+          "levels": 957
+        },
+        {
+          "country": "委内瑞拉",
+          "levels": 934
+        },
+        {
+          "country": "阿尔及利亚",
+          "levels": 914
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_ABU_DHABI",
+          "name_zh": "特鲁西尔海岸",
+          "country": "阿拉伯联合酋长国",
+          "levels": 2436,
+          "q_eff": 25.58
+        },
+        {
+          "state": "STATE_FARS",
+          "name_zh": "法尔斯",
+          "country": "伊朗",
+          "levels": 1287,
+          "q_eff": 16.1
+        },
+        {
+          "state": "STATE_OB",
+          "name_zh": "鄂毕",
+          "country": "俄罗斯",
+          "levels": 1265,
+          "q_eff": 25.65
+        },
+        {
+          "state": "STATE_NEJD",
+          "name_zh": "内志",
+          "country": "沙特阿拉伯",
+          "levels": 1260,
+          "q_eff": 9.21
+        },
+        {
+          "state": "STATE_MERZ",
+          "name_zh": "梅尔夫",
+          "country": "土库曼斯坦",
+          "levels": 1167,
+          "q_eff": 10.53
+        },
+        {
+          "state": "STATE_NIGER_DELTA",
+          "name_zh": "尼日尔河三角洲",
+          "country": "尼日利亚",
+          "levels": 957,
+          "q_eff": 5.43
+        },
+        {
+          "state": "STATE_LARISTAN",
+          "name_zh": "霍尔木兹",
+          "country": "伊朗",
+          "levels": 942,
+          "q_eff": 9.66
+        },
+        {
+          "state": "STATE_TEXAS",
+          "name_zh": "得克萨斯",
+          "country": "美国",
+          "levels": 696,
+          "q_eff": 8.33
+        },
+        {
+          "state": "STATE_EAST_SAHARA",
+          "name_zh": "东撒哈拉",
+          "country": "阿尔及利亚",
+          "levels": 693,
+          "q_eff": 4.12
+        },
+        {
+          "state": "STATE_FRIESLAND",
+          "name_zh": "弗里斯兰",
+          "country": "荷兰",
+          "levels": 665,
+          "q_eff": 2.8
+        }
+      ],
+      "trait_states": {},
+      "state_values": {
+        "STATE_ABU_DHABI": {
+          "discovered": 0,
+          "undiscovered": 2436,
+          "total": 2436
+        },
+        "STATE_FARS": {
+          "discovered": 0,
+          "undiscovered": 1287,
+          "total": 1287
+        },
+        "STATE_OB": {
+          "discovered": 0,
+          "undiscovered": 1265,
+          "total": 1265
+        },
+        "STATE_NEJD": {
+          "discovered": 0,
+          "undiscovered": 1260,
+          "total": 1260
+        },
+        "STATE_MERZ": {
+          "discovered": 0,
+          "undiscovered": 1167,
+          "total": 1167
+        },
+        "STATE_NIGER_DELTA": {
+          "discovered": 0,
+          "undiscovered": 957,
+          "total": 957
+        },
+        "STATE_LARISTAN": {
+          "discovered": 0,
+          "undiscovered": 942,
+          "total": 942
+        },
+        "STATE_TEXAS": {
+          "discovered": 0,
+          "undiscovered": 696,
+          "total": 696
+        },
+        "STATE_EAST_SAHARA": {
+          "discovered": 0,
+          "undiscovered": 693,
+          "total": 693
+        },
+        "STATE_FRIESLAND": {
+          "discovered": 0,
+          "undiscovered": 665,
+          "total": 665
+        },
+        "STATE_KHUZESTAN": {
+          "discovered": 0,
+          "undiscovered": 652,
+          "total": 652
+        },
+        "STATE_MIRANDA": {
+          "discovered": 0,
+          "undiscovered": 535,
+          "total": 535
+        },
+        "STATE_AZERBAIJAN": {
+          "discovered": 0,
+          "undiscovered": 534,
+          "total": 534
+        },
+        "STATE_SURGUT": {
+          "discovered": 0,
+          "undiscovered": 508,
+          "total": 508
+        },
+        "STATE_BASRA": {
+          "discovered": 0,
+          "undiscovered": 503,
+          "total": 503
+        },
+        "STATE_TURKMENIA": {
+          "discovered": 0,
+          "undiscovered": 499,
+          "total": 499
+        },
+        "STATE_PENNSYLVANIA": {
+          "discovered": 0,
+          "undiscovered": 481,
+          "total": 481
+        },
+        "STATE_WESTERN_NORWAY": {
+          "discovered": 0,
+          "undiscovered": 436,
+          "total": 436
+        },
+        "STATE_LOUISIANA": {
+          "discovered": 0,
+          "undiscovered": 426,
+          "total": 426
+        },
+        "STATE_MOCAMBIQUE": {
+          "discovered": 0,
+          "undiscovered": 400,
+          "total": 400
+        },
+        "STATE_ZULIA": {
+          "discovered": 0,
+          "undiscovered": 399,
+          "total": 399
+        },
+        "STATE_WESTERN_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 387,
+          "total": 387
+        },
+        "STATE_ALBERTA": {
+          "discovered": 0,
+          "undiscovered": 373,
+          "total": 373
+        },
+        "STATE_YAKUTSK": {
+          "discovered": 0,
+          "undiscovered": 355,
+          "total": 355
+        },
+        "STATE_SAMARA": {
+          "discovered": 0,
+          "undiscovered": 309,
+          "total": 309
+        },
+        "STATE_UZBEKIA": {
+          "discovered": 0,
+          "undiscovered": 300,
+          "total": 300
+        },
+        "STATE_LOWER_EGYPT": {
+          "discovered": 0,
+          "undiscovered": 290,
+          "total": 290
+        },
+        "STATE_IRKUTSK": {
+          "discovered": 0,
+          "undiscovered": 289,
+          "total": 289
+        },
+        "STATE_OKLAHOMA": {
+          "discovered": 0,
+          "undiscovered": 288,
+          "total": 288
+        },
+        "STATE_ASTRAKHAN": {
+          "discovered": 0,
+          "undiscovered": 287,
+          "total": 287
+        },
+        "STATE_ALASKA": {
+          "discovered": 0,
+          "undiscovered": 270,
+          "total": 270
+        },
+        "STATE_WYOMING": {
+          "discovered": 0,
+          "undiscovered": 252,
+          "total": 252
+        },
+        "STATE_SICHUAN": {
+          "discovered": 0,
+          "undiscovered": 252,
+          "total": 252
+        },
+        "STATE_WEST_VIRGINIA": {
+          "discovered": 0,
+          "undiscovered": 251,
+          "total": 251
+        },
+        "STATE_YORKSHIRE": {
+          "discovered": 0,
+          "undiscovered": 250,
+          "total": 250
+        },
+        "STATE_LIBYA": {
+          "discovered": 0,
+          "undiscovered": 243,
+          "total": 243
+        },
+        "STATE_PATAGONIA": {
+          "discovered": 0,
+          "undiscovered": 239,
+          "total": 239
+        },
+        "STATE_NENETSIA": {
+          "discovered": 0,
+          "undiscovered": 232,
+          "total": 232
+        },
+        "STATE_MOSUL": {
+          "discovered": 0,
+          "undiscovered": 227,
+          "total": 227
+        },
+        "STATE_URALSK": {
+          "discovered": 0,
+          "undiscovered": 225,
+          "total": 225
+        },
+        "STATE_SAHARA": {
+          "discovered": 0,
+          "undiscovered": 221,
+          "total": 221
+        },
+        "STATE_LINDI": {
+          "discovered": 0,
+          "undiscovered": 219,
+          "total": 219
+        },
+        "STATE_OMAN": {
+          "discovered": 0,
+          "undiscovered": 208,
+          "total": 208
+        },
+        "STATE_KHARKOV": {
+          "discovered": 0,
+          "undiscovered": 199,
+          "total": 199
+        },
+        "STATE_NORTH_BORNEO": {
+          "discovered": 0,
+          "undiscovered": 198,
+          "total": 198
+        },
+        "STATE_SINDH": {
+          "discovered": 0,
+          "undiscovered": 188,
+          "total": 188
+        },
+        "STATE_PALESTINE": {
+          "discovered": 0,
+          "undiscovered": 176,
+          "total": 176
+        },
+        "STATE_BRITISH_COLUMBIA": {
+          "discovered": 0,
+          "undiscovered": 175,
+          "total": 175
+        },
+        "STATE_MALAYA": {
+          "discovered": 0,
+          "undiscovered": 175,
+          "total": 175
+        },
+        "STATE_TIANSHAN": {
+          "discovered": 0,
+          "undiscovered": 174,
+          "total": 174
+        },
+        "STATE_KHORASAN": {
+          "discovered": 0,
+          "undiscovered": 170,
+          "total": 170
+        },
+        "STATE_CHERSON": {
+          "discovered": 0,
+          "undiscovered": 164,
+          "total": 164
+        },
+        "STATE_SAKHALIN": {
+          "discovered": 0,
+          "undiscovered": 158,
+          "total": 158
+        },
+        "STATE_VERACRUZ": {
+          "discovered": 0,
+          "undiscovered": 158,
+          "total": 158
+        },
+        "STATE_KRASNOYARSK": {
+          "discovered": 0,
+          "undiscovered": 157,
+          "total": 157
+        },
+        "STATE_GUJARAT": {
+          "discovered": 0,
+          "undiscovered": 155,
+          "total": 155
+        },
+        "STATE_XIAN": {
+          "discovered": 0,
+          "undiscovered": 152,
+          "total": 152
+        },
+        "STATE_AKTOBE": {
+          "discovered": 0,
+          "undiscovered": 152,
+          "total": 152
+        },
+        "STATE_TOBOLSK": {
+          "discovered": 0,
+          "undiscovered": 151,
+          "total": 151
+        },
+        "STATE_QUEENSLAND": {
+          "discovered": 0,
+          "undiscovered": 142,
+          "total": 142
+        },
+        "STATE_NEW_MEXICO": {
+          "discovered": 0,
+          "undiscovered": 140,
+          "total": 140
+        },
+        "STATE_OHIO": {
+          "discovered": 0,
+          "undiscovered": 134,
+          "total": 134
+        },
+        "STATE_COLORADO": {
+          "discovered": 0,
+          "undiscovered": 133,
+          "total": 133
+        },
+        "STATE_HINGGAN": {
+          "discovered": 0,
+          "undiscovered": 129,
+          "total": 129
+        },
+        "STATE_KOLA": {
+          "discovered": 0,
+          "undiscovered": 126,
+          "total": 126
+        },
+        "STATE_NORTH_SUMATRA": {
+          "discovered": 0,
+          "undiscovered": 125,
+          "total": 125
+        },
+        "STATE_PERM": {
+          "discovered": 0,
+          "undiscovered": 117,
+          "total": 117
+        },
+        "STATE_TOMSK": {
+          "discovered": 0,
+          "undiscovered": 112,
+          "total": 112
+        },
+        "STATE_NORTH_DAKOTA": {
+          "discovered": 0,
+          "undiscovered": 111,
+          "total": 111
+        },
+        "STATE_CHONGQING": {
+          "discovered": 0,
+          "undiscovered": 107,
+          "total": 107
+        },
+        "STATE_ARKANSAS": {
+          "discovered": 0,
+          "undiscovered": 96,
+          "total": 96
+        },
+        "STATE_EAST_BENGAL": {
+          "discovered": 0,
+          "undiscovered": 71,
+          "total": 71
+        },
+        "STATE_HEDJAZ": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_HANNOVER": {
+          "discovered": 0,
+          "undiscovered": 59,
+          "total": 59
+        },
+        "STATE_SANTA_CRUZ": {
+          "discovered": 0,
+          "undiscovered": 57,
+          "total": 57
+        },
+        "STATE_HIGHLANDS": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_NORTHERN_NORWAY": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_BANGKOK": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_RIO_NEGRO": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_BAGHDAD": {
+          "discovered": 0,
+          "undiscovered": 51,
+          "total": 51
+        },
+        "STATE_EASTERN_NEW_GUINEA": {
+          "discovered": 0,
+          "undiscovered": 50,
+          "total": 50
+        },
+        "STATE_SENEGAL": {
+          "discovered": 0,
+          "undiscovered": 50,
+          "total": 50
+        },
+        "STATE_WEST_INDIES": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_PEGU": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_KHIVA": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_YEMEN": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_BALUCHISTAN": {
+          "discovered": 0,
+          "undiscovered": 48,
+          "total": 48
+        },
+        "STATE_HOLLAND": {
+          "discovered": 0,
+          "undiscovered": 48,
+          "total": 48
+        },
+        "STATE_RIO_GRANDE": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_TRIPOLI": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_MATRUH": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_NORTH_ANGOLA": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_EASTERN_THRACE": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_WALLACHIA": {
+          "discovered": 0,
+          "undiscovered": 43,
+          "total": 43
+        },
+        "STATE_PASTAZA": {
+          "discovered": 0,
+          "undiscovered": 43,
+          "total": 43
+        },
+        "STATE_MAURITANIA": {
+          "discovered": 0,
+          "undiscovered": 43,
+          "total": 43
+        },
+        "STATE_ROMAGNA": {
+          "discovered": 0,
+          "undiscovered": 42,
+          "total": 42
+        },
+        "STATE_RIO_DE_JANEIRO": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_ZAMBEZIA": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_NORTHERN_TRANSYLVANIA": {
+          "discovered": 0,
+          "undiscovered": 40,
+          "total": 40
+        },
+        "STATE_CIRCARS": {
+          "discovered": 0,
+          "undiscovered": 40,
+          "total": 40
+        },
+        "STATE_EAST_BORNEO": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_NORTHERN_TERRITORY": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_EAST_GALICIA": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_STAVROPOL": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_JUTLAND": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_VICTORIA": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_CONGO": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_KANSAS": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_SARATOV": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_YUCATAN": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_ANNAM": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_DEIR_EZ_ZOR": {
+          "discovered": 0,
+          "undiscovered": 36,
+          "total": 36
+        },
+        "STATE_SOUTH_SUMATRA": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_ACEH": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_ASSAM": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_ARAKAN": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_AQUITAINE": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_POSEN": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_CENTRAL_HUNGARY": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_GUANGDONG": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_KUBAN": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_WESTERN_NEW_GUINEA": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_MEKONG": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_LOWLANDS": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_SOUTH_CAMEROON": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_QINGHAI": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_NORTH_ISLAND": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_CYPRUS": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_CUNDINAMARCA": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_SLAVONIA": {
+          "discovered": 0,
+          "undiscovered": 32,
+          "total": 32
+        },
+        "STATE_SAO_PAULO": {
+          "discovered": 0,
+          "undiscovered": 31,
+          "total": 31
+        },
+        "STATE_UTAH": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_SYRDARYA": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_SASKATCHEWAN": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_SOUTH_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_HOKUSHINETSU": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        },
+        "STATE_CALIFORNIA": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_NORTHERN_MANCHURIA": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_WEST_GALICIA": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_ELBE": {
+          "discovered": 0,
+          "undiscovered": 29,
+          "total": 29
+        },
+        "STATE_SICILY": {
+          "discovered": 0,
+          "undiscovered": 28,
+          "total": 28
+        },
+        "STATE_EAST_JAVA": {
+          "discovered": 0,
+          "undiscovered": 27,
+          "total": 27
+        },
+        "STATE_NEWFOUNDLAND": {
+          "discovered": 0,
+          "undiscovered": 27,
+          "total": 27
+        },
+        "STATE_DAGESTAN": {
+          "discovered": 0,
+          "undiscovered": 26,
+          "total": 26
+        },
+        "STATE_NORTHWEST_TERRITORIES": {
+          "discovered": 0,
+          "undiscovered": 26,
+          "total": 26
+        },
+        "STATE_DZUNGARIA": {
+          "discovered": 0,
+          "undiscovered": 25,
+          "total": 25
+        },
+        "STATE_DOBRUDJA": {
+          "discovered": 0,
+          "undiscovered": 25,
+          "total": 25
+        },
+        "STATE_CELEBES": {
+          "discovered": 0,
+          "undiscovered": 24,
+          "total": 24
+        },
+        "STATE_AMAZONAS": {
+          "discovered": 0,
+          "undiscovered": 24,
+          "total": 24
+        },
+        "STATE_MICHIGAN": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_SHANDONG": {
+          "discovered": 0,
+          "undiscovered": 23,
+          "total": 23
+        },
+        "STATE_ZHEJIANG": {
+          "discovered": 0,
+          "undiscovered": 20,
+          "total": 20
+        }
+      },
+      "csv_file": "datasets/04_natural_gas_real_data.csv"
+    },
+    "building_commonores_mine": {
+      "building": "building_commonores_mine",
+      "unlocking_tech": "shaft_mining",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.66",
+      "K": 30000.0,
+      "alpha": 0.66,
+      "state_count": 195,
+      "country_count": 79,
+      "total_levels": 29994,
+      "total_discovered": 6826,
+      "total_undiscovered": 23168,
+      "top_10_countries": [
+        {
+          "country": "印度尼西亚",
+          "levels": 3104
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 3077
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 2644
+        },
+        {
+          "country": "南非",
+          "levels": 2333
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 1691
+        },
+        {
+          "country": "巴西",
+          "levels": 1400
+        },
+        {
+          "country": "刚果民主共和国",
+          "levels": 1359
+        },
+        {
+          "country": "哈萨克斯坦",
+          "levels": 1315
+        },
+        {
+          "country": "加拿大",
+          "levels": 866
+        },
+        {
+          "country": "新喀里多尼亚",
+          "levels": 864
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_CELEBES",
+          "name_zh": "西里伯斯",
+          "country": "印度尼西亚",
+          "levels": 1154,
+          "q_eff": 87.4
+        },
+        {
+          "state": "STATE_NORTHERN_CAPE",
+          "name_zh": "北开普",
+          "country": "南非",
+          "levels": 1150,
+          "q_eff": 68.0
+        },
+        {
+          "state": "STATE_KATANGA",
+          "name_zh": "加丹加",
+          "country": "刚果民主共和国",
+          "levels": 1131,
+          "q_eff": 64.68
+        },
+        {
+          "state": "STATE_TRANSVAAL",
+          "name_zh": "德兰士瓦",
+          "country": "南非",
+          "levels": 1124,
+          "q_eff": 64.0
+        },
+        {
+          "state": "STATE_AKTOBE",
+          "name_zh": "阿克托别",
+          "country": "哈萨克斯坦",
+          "levels": 925,
+          "q_eff": 46.0
+        },
+        {
+          "state": "STATE_KANAK",
+          "name_zh": "卡纳克",
+          "country": "新喀里多尼亚",
+          "levels": 864,
+          "q_eff": 33.32
+        },
+        {
+          "state": "STATE_QUEENSLAND",
+          "name_zh": "昆士兰",
+          "country": "澳大利亚",
+          "levels": 833,
+          "q_eff": 54.88
+        },
+        {
+          "state": "STATE_NORTHERN_TERRITORY",
+          "name_zh": "北领地",
+          "country": "澳大利亚",
+          "levels": 815,
+          "q_eff": 48.0
+        },
+        {
+          "state": "STATE_MOLUCCAS",
+          "name_zh": "摩鹿加",
+          "country": "印度尼西亚",
+          "levels": 810,
+          "q_eff": 53.2
+        },
+        {
+          "state": "STATE_SOUTH_SUMATRA",
+          "name_zh": "南苏门答腊",
+          "country": "印度尼西亚",
+          "levels": 752,
+          "q_eff": 44.0
+        }
+      ],
+      "trait_states": {},
+      "state_values": {
+        "STATE_CELEBES": {
+          "discovered": 173,
+          "undiscovered": 981,
+          "total": 1154
+        },
+        "STATE_NORTHERN_CAPE": {
+          "discovered": 172,
+          "undiscovered": 978,
+          "total": 1150
+        },
+        "STATE_KATANGA": {
+          "discovered": 170,
+          "undiscovered": 961,
+          "total": 1131
+        },
+        "STATE_TRANSVAAL": {
+          "discovered": 169,
+          "undiscovered": 955,
+          "total": 1124
+        },
+        "STATE_AKTOBE": {
+          "discovered": 139,
+          "undiscovered": 786,
+          "total": 925
+        },
+        "STATE_KANAK": {
+          "discovered": 130,
+          "undiscovered": 734,
+          "total": 864
+        },
+        "STATE_QUEENSLAND": {
+          "discovered": 125,
+          "undiscovered": 708,
+          "total": 833
+        },
+        "STATE_NORTHERN_TERRITORY": {
+          "discovered": 122,
+          "undiscovered": 693,
+          "total": 815
+        },
+        "STATE_MOLUCCAS": {
+          "discovered": 122,
+          "undiscovered": 688,
+          "total": 810
+        },
+        "STATE_SOUTH_SUMATRA": {
+          "discovered": 338,
+          "undiscovered": 414,
+          "total": 752
+        },
+        "STATE_WESTERN_AUSTRALIA": {
+          "discovered": 101,
+          "undiscovered": 573,
+          "total": 674
+        },
+        "STATE_UPPER_YENISEYSK": {
+          "discovered": 99,
+          "undiscovered": 563,
+          "total": 662
+        },
+        "STATE_YUNNAN": {
+          "discovered": 272,
+          "undiscovered": 332,
+          "total": 604
+        },
+        "STATE_GUANGXI": {
+          "discovered": 239,
+          "undiscovered": 292,
+          "total": 531
+        },
+        "STATE_PARA": {
+          "discovered": 80,
+          "undiscovered": 450,
+          "total": 530
+        },
+        "STATE_NEW_SOUTH_WALES": {
+          "discovered": 80,
+          "undiscovered": 450,
+          "total": 530
+        },
+        "STATE_GABON": {
+          "discovered": 68,
+          "undiscovered": 382,
+          "total": 450
+        },
+        "STATE_SHAN_STATES": {
+          "discovered": 165,
+          "undiscovered": 201,
+          "total": 366
+        },
+        "STATE_POTOSI": {
+          "discovered": 150,
+          "undiscovered": 184,
+          "total": 334
+        },
+        "STATE_ZACATECAS": {
+          "discovered": 144,
+          "undiscovered": 177,
+          "total": 321
+        },
+        "STATE_EASTERN_CUBA": {
+          "discovered": 48,
+          "undiscovered": 272,
+          "total": 320
+        },
+        "STATE_SEMIRECHE": {
+          "discovered": 47,
+          "undiscovered": 267,
+          "total": 314
+        },
+        "STATE_LIMA": {
+          "discovered": 140,
+          "undiscovered": 170,
+          "total": 310
+        },
+        "STATE_CHERSON": {
+          "discovered": 45,
+          "undiscovered": 256,
+          "total": 301
+        },
+        "STATE_MALAYA": {
+          "discovered": 135,
+          "undiscovered": 164,
+          "total": 299
+        },
+        "STATE_ZAMBEZI": {
+          "discovered": 45,
+          "undiscovered": 253,
+          "total": 298
+        },
+        "STATE_ORISSA": {
+          "discovered": 44,
+          "undiscovered": 252,
+          "total": 296
+        },
+        "STATE_MINDANAO": {
+          "discovered": 43,
+          "undiscovered": 244,
+          "total": 287
+        },
+        "STATE_OULU": {
+          "discovered": 42,
+          "undiscovered": 240,
+          "total": 282
+        },
+        "STATE_RAJPUTANA": {
+          "discovered": 123,
+          "undiscovered": 151,
+          "total": 274
+        },
+        "STATE_WEST_COUNTRY": {
+          "discovered": 122,
+          "undiscovered": 148,
+          "total": 270
+        },
+        "STATE_LEINSTER": {
+          "discovered": 40,
+          "undiscovered": 230,
+          "total": 270
+        },
+        "STATE_NORRLAND": {
+          "discovered": 119,
+          "undiscovered": 145,
+          "total": 264
+        },
+        "STATE_NEW_CASTILE": {
+          "discovered": 113,
+          "undiscovered": 138,
+          "total": 251
+        },
+        "STATE_GOLD_COAST": {
+          "discovered": 38,
+          "undiscovered": 213,
+          "total": 251
+        },
+        "STATE_GOIAS": {
+          "discovered": 37,
+          "undiscovered": 212,
+          "total": 249
+        },
+        "STATE_ONTARIO": {
+          "discovered": 37,
+          "undiscovered": 211,
+          "total": 248
+        },
+        "STATE_UPPER_SILESIA": {
+          "discovered": 112,
+          "undiscovered": 136,
+          "total": 248
+        },
+        "STATE_EASTERN_NEW_GUINEA": {
+          "discovered": 37,
+          "undiscovered": 208,
+          "total": 245
+        },
+        "STATE_GREATER_CAUCASUS": {
+          "discovered": 37,
+          "undiscovered": 207,
+          "total": 244
+        },
+        "STATE_ANKARA": {
+          "discovered": 35,
+          "undiscovered": 200,
+          "total": 235
+        },
+        "STATE_TONKIN": {
+          "discovered": 35,
+          "undiscovered": 198,
+          "total": 233
+        },
+        "STATE_ZAMBIA": {
+          "discovered": 35,
+          "undiscovered": 197,
+          "total": 232
+        },
+        "STATE_CONGO_ORIENTALE": {
+          "discovered": 34,
+          "undiscovered": 194,
+          "total": 228
+        },
+        "STATE_MINAS_GERAIS": {
+          "discovered": 34,
+          "undiscovered": 193,
+          "total": 227
+        },
+        "STATE_TENASSERIM": {
+          "discovered": 101,
+          "undiscovered": 124,
+          "total": 225
+        },
+        "STATE_UFA": {
+          "discovered": 100,
+          "undiscovered": 123,
+          "total": 223
+        },
+        "STATE_HINGGAN": {
+          "discovered": 33,
+          "undiscovered": 185,
+          "total": 218
+        },
+        "STATE_GUIZHOU": {
+          "discovered": 97,
+          "undiscovered": 119,
+          "total": 216
+        },
+        "STATE_LUZON": {
+          "discovered": 32,
+          "undiscovered": 183,
+          "total": 215
+        },
+        "STATE_SVEALAND": {
+          "discovered": 97,
+          "undiscovered": 118,
+          "total": 215
+        },
+        "STATE_GANSU": {
+          "discovered": 31,
+          "undiscovered": 173,
+          "total": 204
+        },
+        "STATE_ALASKA": {
+          "discovered": 30,
+          "undiscovered": 170,
+          "total": 200
+        },
+        "STATE_HUNAN": {
+          "discovered": 87,
+          "undiscovered": 106,
+          "total": 193
+        },
+        "STATE_TASMANIA": {
+          "discovered": 29,
+          "undiscovered": 164,
+          "total": 193
+        },
+        "STATE_BURYATIA": {
+          "discovered": 28,
+          "undiscovered": 161,
+          "total": 189
+        },
+        "STATE_AMAZONAS": {
+          "discovered": 27,
+          "undiscovered": 154,
+          "total": 181
+        },
+        "STATE_AREQUIPA": {
+          "discovered": 27,
+          "undiscovered": 154,
+          "total": 181
+        },
+        "STATE_CENTRAL_PROVINCES": {
+          "discovered": 27,
+          "undiscovered": 153,
+          "total": 180
+        },
+        "STATE_CHIHUAHUA": {
+          "discovered": 81,
+          "undiscovered": 98,
+          "total": 179
+        },
+        "STATE_WESTERN_NEW_GUINEA": {
+          "discovered": 27,
+          "undiscovered": 151,
+          "total": 178
+        },
+        "STATE_NORTH_SUMATRA": {
+          "discovered": 27,
+          "undiscovered": 150,
+          "total": 177
+        },
+        "STATE_MANITOBA": {
+          "discovered": 26,
+          "undiscovered": 148,
+          "total": 174
+        },
+        "STATE_KOLA": {
+          "discovered": 25,
+          "undiscovered": 140,
+          "total": 165
+        },
+        "STATE_BRITISH_COLUMBIA": {
+          "discovered": 25,
+          "undiscovered": 139,
+          "total": 164
+        },
+        "STATE_QUEBEC": {
+          "discovered": 74,
+          "undiscovered": 90,
+          "total": 164
+        },
+        "STATE_URAL": {
+          "discovered": 70,
+          "undiscovered": 85,
+          "total": 155
+        },
+        "STATE_MATO_GROSSO": {
+          "discovered": 23,
+          "undiscovered": 132,
+          "total": 155
+        },
+        "STATE_SICHUAN": {
+          "discovered": 69,
+          "undiscovered": 84,
+          "total": 153
+        },
+        "STATE_OKHOTSK": {
+          "discovered": 21,
+          "undiscovered": 116,
+          "total": 137
+        },
+        "STATE_DZUNGARIA": {
+          "discovered": 20,
+          "undiscovered": 112,
+          "total": 132
+        },
+        "STATE_QINGHAI": {
+          "discovered": 19,
+          "undiscovered": 107,
+          "total": 126
+        },
+        "STATE_ALBANIA": {
+          "discovered": 8,
+          "undiscovered": 47,
+          "total": 55
+        },
+        "STATE_MANDALAY": {
+          "discovered": 7,
+          "undiscovered": 40,
+          "total": 47
+        },
+        "STATE_SANTO_DOMINGO": {
+          "discovered": 7,
+          "undiscovered": 39,
+          "total": 46
+        },
+        "STATE_AKMOLINSK": {
+          "discovered": 6,
+          "undiscovered": 37,
+          "total": 43
+        },
+        "STATE_GUATEMALA": {
+          "discovered": 6,
+          "undiscovered": 36,
+          "total": 42
+        },
+        "STATE_IVORY_COAST": {
+          "discovered": 6,
+          "undiscovered": 36,
+          "total": 42
+        },
+        "STATE_NORTH_MADAGASCAR": {
+          "discovered": 6,
+          "undiscovered": 35,
+          "total": 41
+        },
+        "STATE_BALUCHISTAN": {
+          "discovered": 6,
+          "undiscovered": 35,
+          "total": 41
+        },
+        "STATE_DIYARBAKIR": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_LA_PAZ": {
+          "discovered": 18,
+          "undiscovered": 22,
+          "total": 40
+        },
+        "STATE_BOTSWANA": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_LAOS": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_ANTOFAGASTA": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_TANGANYIKA": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_UZBEKIA": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_KOSOVO": {
+          "discovered": 6,
+          "undiscovered": 34,
+          "total": 40
+        },
+        "STATE_WALLONIA": {
+          "discovered": 18,
+          "undiscovered": 22,
+          "total": 40
+        },
+        "STATE_CAJAMARCA": {
+          "discovered": 6,
+          "undiscovered": 33,
+          "total": 39
+        },
+        "STATE_INNER_MOROCCO": {
+          "discovered": 6,
+          "undiscovered": 33,
+          "total": 39
+        },
+        "STATE_BOHEMIA": {
+          "discovered": 18,
+          "undiscovered": 21,
+          "total": 39
+        },
+        "STATE_VOLTA": {
+          "discovered": 6,
+          "undiscovered": 33,
+          "total": 39
+        },
+        "STATE_CUNDINAMARCA": {
+          "discovered": 6,
+          "undiscovered": 32,
+          "total": 38
+        },
+        "STATE_ISFAHAN": {
+          "discovered": 6,
+          "undiscovered": 32,
+          "total": 38
+        },
+        "STATE_LOWER_ANDALUSIA": {
+          "discovered": 17,
+          "undiscovered": 21,
+          "total": 38
+        },
+        "STATE_KUOPIO": {
+          "discovered": 6,
+          "undiscovered": 32,
+          "total": 38
+        },
+        "STATE_ADANA": {
+          "discovered": 6,
+          "undiscovered": 31,
+          "total": 37
+        },
+        "STATE_PYONGYANG": {
+          "discovered": 6,
+          "undiscovered": 31,
+          "total": 37
+        },
+        "STATE_NORTHERN_THRACE": {
+          "discovered": 6,
+          "undiscovered": 31,
+          "total": 37
+        },
+        "STATE_ATTICA": {
+          "discovered": 16,
+          "undiscovered": 20,
+          "total": 36
+        },
+        "STATE_HEREROLAND": {
+          "discovered": 5,
+          "undiscovered": 30,
+          "total": 35
+        },
+        "STATE_ALENTEJO": {
+          "discovered": 5,
+          "undiscovered": 30,
+          "total": 35
+        },
+        "STATE_MUNSTER": {
+          "discovered": 5,
+          "undiscovered": 30,
+          "total": 35
+        },
+        "STATE_BOSNIA": {
+          "discovered": 5,
+          "undiscovered": 30,
+          "total": 35
+        },
+        "STATE_EASTERN_SERBIA": {
+          "discovered": 5,
+          "undiscovered": 30,
+          "total": 35
+        },
+        "STATE_OMAN": {
+          "discovered": 5,
+          "undiscovered": 30,
+          "total": 35
+        },
+        "STATE_SLOVENIA": {
+          "discovered": 16,
+          "undiscovered": 19,
+          "total": 35
+        },
+        "STATE_NEW_BRUNSWICK": {
+          "discovered": 5,
+          "undiscovered": 29,
+          "total": 34
+        },
+        "STATE_VISAYAS": {
+          "discovered": 5,
+          "undiscovered": 29,
+          "total": 34
+        },
+        "STATE_KAZEMBE": {
+          "discovered": 5,
+          "undiscovered": 29,
+          "total": 34
+        },
+        "STATE_MACEDONIA": {
+          "discovered": 5,
+          "undiscovered": 29,
+          "total": 34
+        },
+        "STATE_TENNESSEE": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_EAST_BORNEO": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_SYRDARYA": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_HOKUSHINETSU": {
+          "discovered": 15,
+          "undiscovered": 18,
+          "total": 33
+        },
+        "STATE_SARDINIA": {
+          "discovered": 15,
+          "undiscovered": 18,
+          "total": 33
+        },
+        "STATE_KERMAN": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_GUINEA": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_SOLOMON_ISLANDS": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_CONGO": {
+          "discovered": 5,
+          "undiscovered": 28,
+          "total": 33
+        },
+        "STATE_SOUTH_AUSTRALIA": {
+          "discovered": 5,
+          "undiscovered": 27,
+          "total": 32
+        },
+        "STATE_BAHIA": {
+          "discovered": 5,
+          "undiscovered": 27,
+          "total": 32
+        },
+        "STATE_SAXONY": {
+          "discovered": 14,
+          "undiscovered": 18,
+          "total": 32
+        },
+        "STATE_DURANGO": {
+          "discovered": 14,
+          "undiscovered": 18,
+          "total": 32
+        },
+        "STATE_CONSTANTINE": {
+          "discovered": 5,
+          "undiscovered": 27,
+          "total": 32
+        },
+        "STATE_NAMAQUALAND": {
+          "discovered": 5,
+          "undiscovered": 27,
+          "total": 32
+        },
+        "STATE_ASTURIAS": {
+          "discovered": 14,
+          "undiscovered": 18,
+          "total": 32
+        },
+        "STATE_LOWER_SILESIA": {
+          "discovered": 14,
+          "undiscovered": 18,
+          "total": 32
+        },
+        "STATE_NIGERIA": {
+          "discovered": 5,
+          "undiscovered": 27,
+          "total": 32
+        },
+        "STATE_TYROL": {
+          "discovered": 14,
+          "undiscovered": 18,
+          "total": 32
+        },
+        "STATE_CHONGQING": {
+          "discovered": 14,
+          "undiscovered": 17,
+          "total": 31
+        },
+        "STATE_NEWFOUNDLAND": {
+          "discovered": 5,
+          "undiscovered": 26,
+          "total": 31
+        },
+        "STATE_MYSORE": {
+          "discovered": 5,
+          "undiscovered": 26,
+          "total": 31
+        },
+        "STATE_RUHR": {
+          "discovered": 14,
+          "undiscovered": 17,
+          "total": 31
+        },
+        "STATE_EASTERN_CAPE": {
+          "discovered": 5,
+          "undiscovered": 26,
+          "total": 31
+        },
+        "STATE_BRUNSWICK": {
+          "discovered": 14,
+          "undiscovered": 17,
+          "total": 31
+        },
+        "STATE_BAJIO": {
+          "discovered": 5,
+          "undiscovered": 26,
+          "total": 31
+        },
+        "STATE_YANGHO": {
+          "discovered": 5,
+          "undiscovered": 26,
+          "total": 31
+        },
+        "STATE_WEST_SWITZERLAND": {
+          "discovered": 14,
+          "undiscovered": 17,
+          "total": 31
+        },
+        "STATE_ICA": {
+          "discovered": 14,
+          "undiscovered": 16,
+          "total": 30
+        },
+        "STATE_FEZ": {
+          "discovered": 4,
+          "undiscovered": 26,
+          "total": 30
+        },
+        "STATE_EASTERN_NORWAY": {
+          "discovered": 14,
+          "undiscovered": 16,
+          "total": 30
+        },
+        "STATE_WALES": {
+          "discovered": 14,
+          "undiscovered": 16,
+          "total": 30
+        },
+        "STATE_ALTAI": {
+          "discovered": 13,
+          "undiscovered": 16,
+          "total": 29
+        },
+        "STATE_MISSOURI": {
+          "discovered": 13,
+          "undiscovered": 16,
+          "total": 29
+        },
+        "STATE_CHELYABINSK": {
+          "discovered": 4,
+          "undiscovered": 25,
+          "total": 29
+        },
+        "STATE_NEW_YORK": {
+          "discovered": 13,
+          "undiscovered": 16,
+          "total": 29
+        },
+        "STATE_GUERRERO": {
+          "discovered": 13,
+          "undiscovered": 16,
+          "total": 29
+        },
+        "STATE_KIRGHIZIA": {
+          "discovered": 4,
+          "undiscovered": 25,
+          "total": 29
+        },
+        "STATE_TUNISIA": {
+          "discovered": 4,
+          "undiscovered": 25,
+          "total": 29
+        },
+        "STATE_TIANSHAN": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_YAKUTSK": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_GUANGDONG": {
+          "discovered": 13,
+          "undiscovered": 15,
+          "total": 28
+        },
+        "STATE_MINNESOTA": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_NEW_JERSEY": {
+          "discovered": 13,
+          "undiscovered": 15,
+          "total": 28
+        },
+        "STATE_AYDIN": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_ZULULAND": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_TUSCANY": {
+          "discovered": 13,
+          "undiscovered": 15,
+          "total": 28
+        },
+        "STATE_CHUGOKU": {
+          "discovered": 13,
+          "undiscovered": 15,
+          "total": 28
+        },
+        "STATE_ORAN": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_UGANDA": {
+          "discovered": 4,
+          "undiscovered": 24,
+          "total": 28
+        },
+        "STATE_JUTLAND": {
+          "discovered": 13,
+          "undiscovered": 15,
+          "total": 28
+        },
+        "STATE_NORTHWEST_TERRITORIES": {
+          "discovered": 4,
+          "undiscovered": 23,
+          "total": 27
+        },
+        "STATE_ANTIOQUIA": {
+          "discovered": 4,
+          "undiscovered": 23,
+          "total": 27
+        },
+        "STATE_LANGUEDOC": {
+          "discovered": 12,
+          "undiscovered": 15,
+          "total": 27
+        },
+        "STATE_TUVA": {
+          "discovered": 4,
+          "undiscovered": 22,
+          "total": 26
+        },
+        "STATE_PIAUI": {
+          "discovered": 4,
+          "undiscovered": 22,
+          "total": 26
+        },
+        "STATE_TOHOKU": {
+          "discovered": 4,
+          "undiscovered": 22,
+          "total": 26
+        },
+        "STATE_GALICIA": {
+          "discovered": 12,
+          "undiscovered": 14,
+          "total": 26
+        },
+        "STATE_SARIWON": {
+          "discovered": 4,
+          "undiscovered": 22,
+          "total": 26
+        },
+        "STATE_XIAN": {
+          "discovered": 4,
+          "undiscovered": 21,
+          "total": 25
+        },
+        "STATE_SHENGJING": {
+          "discovered": 4,
+          "undiscovered": 21,
+          "total": 25
+        },
+        "STATE_OUTER_MANCHURIA": {
+          "discovered": 4,
+          "undiscovered": 21,
+          "total": 25
+        },
+        "STATE_SOUTH_MADAGASCAR": {
+          "discovered": 4,
+          "undiscovered": 21,
+          "total": 25
+        },
+        "STATE_LOMBARDY": {
+          "discovered": 11,
+          "undiscovered": 14,
+          "total": 25
+        },
+        "STATE_BEIRA": {
+          "discovered": 11,
+          "undiscovered": 14,
+          "total": 25
+        },
+        "STATE_NORTHERN_NORWAY": {
+          "discovered": 4,
+          "undiscovered": 21,
+          "total": 25
+        },
+        "STATE_WESTERN_HUBEI": {
+          "discovered": 11,
+          "undiscovered": 13,
+          "total": 24
+        },
+        "STATE_YUKON_TERRITORY": {
+          "discovered": 4,
+          "undiscovered": 20,
+          "total": 24
+        },
+        "STATE_IDAHO": {
+          "discovered": 4,
+          "undiscovered": 20,
+          "total": 24
+        },
+        "STATE_PENNSYLVANIA": {
+          "discovered": 11,
+          "undiscovered": 13,
+          "total": 24
+        },
+        "STATE_PROVENCE": {
+          "discovered": 11,
+          "undiscovered": 13,
+          "total": 24
+        },
+        "STATE_BEIJING": {
+          "discovered": 10,
+          "undiscovered": 13,
+          "total": 23
+        },
+        "STATE_NORTH_CAUCASUS": {
+          "discovered": 3,
+          "undiscovered": 20,
+          "total": 23
+        },
+        "STATE_MICHIGAN": {
+          "discovered": 3,
+          "undiscovered": 19,
+          "total": 22
+        },
+        "STATE_BAVARIA": {
+          "discovered": 10,
+          "undiscovered": 12,
+          "total": 22
+        },
+        "STATE_SHAOZHOU": {
+          "discovered": 3,
+          "undiscovered": 18,
+          "total": 21
+        },
+        "STATE_LHASA": {
+          "discovered": 3,
+          "undiscovered": 18,
+          "total": 21
+        },
+        "STATE_ZHILI": {
+          "discovered": 3,
+          "undiscovered": 18,
+          "total": 21
+        },
+        "STATE_CALIFORNIA": {
+          "discovered": 3,
+          "undiscovered": 18,
+          "total": 21
+        },
+        "STATE_SOUTHERN_MANCHURIA": {
+          "discovered": 3,
+          "undiscovered": 17,
+          "total": 20
+        },
+        "STATE_WISCONSIN": {
+          "discovered": 9,
+          "undiscovered": 11,
+          "total": 20
+        },
+        "STATE_MASSACHUSETTS": {
+          "discovered": 9,
+          "undiscovered": 11,
+          "total": 20
+        },
+        "STATE_OREGON": {
+          "discovered": 3,
+          "undiscovered": 15,
+          "total": 18
+        }
+      },
+      "csv_file": "datasets/05_commonores_real_data.csv"
+    },
+    "building_advancedores_mine": {
+      "building": "building_advancedores_mine",
+      "unlocking_tech": "quartz_glass",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.6",
+      "K": 38000.0,
+      "alpha": 0.6,
+      "state_count": 148,
+      "country_count": 58,
+      "total_levels": 38001,
+      "total_discovered": 0,
+      "total_undiscovered": 38001,
+      "top_10_countries": [
+        {
+          "country": "中华人民共和国",
+          "levels": 6129
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 4784
+        },
+        {
+          "country": "巴西",
+          "levels": 3211
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 2888
+        },
+        {
+          "country": "智利",
+          "levels": 2848
+        },
+        {
+          "country": "美国",
+          "levels": 2430
+        },
+        {
+          "country": "阿根廷",
+          "levels": 1921
+        },
+        {
+          "country": "加拿大",
+          "levels": 1440
+        },
+        {
+          "country": "南非",
+          "levels": 1206
+        },
+        {
+          "country": "莫桑比克",
+          "levels": 815
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_WESTERN_AUSTRALIA",
+          "name_zh": "西澳大利亚",
+          "country": "澳大利亚",
+          "levels": 2403,
+          "q_eff": 128.0
+        },
+        {
+          "state": "STATE_ANTOFAGASTA",
+          "name_zh": "安托法加斯塔",
+          "country": "智利",
+          "levels": 2350,
+          "q_eff": 84.0
+        },
+        {
+          "state": "STATE_MINAS_GERAIS",
+          "name_zh": "米纳斯吉拉斯",
+          "country": "巴西",
+          "levels": 1857,
+          "q_eff": 74.0
+        },
+        {
+          "state": "STATE_JUJUY",
+          "name_zh": "胡胡伊",
+          "country": "阿根廷",
+          "levels": 1278,
+          "q_eff": 32.64
+        },
+        {
+          "state": "STATE_NORTHERN_MANCHURIA",
+          "name_zh": "黑龙江南部",
+          "country": "中华人民共和国",
+          "levels": 1206,
+          "q_eff": 58.0
+        },
+        {
+          "state": "STATE_QUEENSLAND",
+          "name_zh": "昆士兰",
+          "country": "澳大利亚",
+          "levels": 1012,
+          "q_eff": 32.3
+        },
+        {
+          "state": "STATE_URAL",
+          "name_zh": "乌拉尔",
+          "country": "俄罗斯",
+          "levels": 937,
+          "q_eff": 35.72
+        },
+        {
+          "state": "STATE_JIANGXI",
+          "name_zh": "江西",
+          "country": "中华人民共和国",
+          "levels": 904,
+          "q_eff": 44.0
+        },
+        {
+          "state": "STATE_HUNAN",
+          "name_zh": "湖南",
+          "country": "中华人民共和国",
+          "levels": 883,
+          "q_eff": 38.0
+        },
+        {
+          "state": "STATE_NEVADA",
+          "name_zh": "内华达",
+          "country": "美国",
+          "levels": 834,
+          "q_eff": 31.28
+        }
+      ],
+      "trait_states": {},
+      "state_values": {
+        "STATE_WESTERN_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 2403,
+          "total": 2403
+        },
+        "STATE_ANTOFAGASTA": {
+          "discovered": 0,
+          "undiscovered": 2350,
+          "total": 2350
+        },
+        "STATE_MINAS_GERAIS": {
+          "discovered": 0,
+          "undiscovered": 1857,
+          "total": 1857
+        },
+        "STATE_JUJUY": {
+          "discovered": 0,
+          "undiscovered": 1278,
+          "total": 1278
+        },
+        "STATE_NORTHERN_MANCHURIA": {
+          "discovered": 0,
+          "undiscovered": 1206,
+          "total": 1206
+        },
+        "STATE_QUEENSLAND": {
+          "discovered": 0,
+          "undiscovered": 1012,
+          "total": 1012
+        },
+        "STATE_URAL": {
+          "discovered": 0,
+          "undiscovered": 937,
+          "total": 937
+        },
+        "STATE_JIANGXI": {
+          "discovered": 0,
+          "undiscovered": 904,
+          "total": 904
+        },
+        "STATE_HUNAN": {
+          "discovered": 0,
+          "undiscovered": 883,
+          "total": 883
+        },
+        "STATE_NEVADA": {
+          "discovered": 0,
+          "undiscovered": 834,
+          "total": 834
+        },
+        "STATE_MOCAMBIQUE": {
+          "discovered": 0,
+          "undiscovered": 815,
+          "total": 815
+        },
+        "STATE_SICHUAN": {
+          "discovered": 0,
+          "undiscovered": 769,
+          "total": 769
+        },
+        "STATE_POTOSI": {
+          "discovered": 0,
+          "undiscovered": 678,
+          "total": 678
+        },
+        "STATE_NORTH_MADAGASCAR": {
+          "discovered": 0,
+          "undiscovered": 658,
+          "total": 658
+        },
+        "STATE_TONKIN": {
+          "discovered": 0,
+          "undiscovered": 652,
+          "total": 652
+        },
+        "STATE_TUCUMAN": {
+          "discovered": 0,
+          "undiscovered": 643,
+          "total": 643
+        },
+        "STATE_TRANSVAAL": {
+          "discovered": 0,
+          "undiscovered": 608,
+          "total": 608
+        },
+        "STATE_ZAMBEZI": {
+          "discovered": 0,
+          "undiscovered": 594,
+          "total": 594
+        },
+        "STATE_BAHIA": {
+          "discovered": 0,
+          "undiscovered": 582,
+          "total": 582
+        },
+        "STATE_ZULULAND": {
+          "discovered": 0,
+          "undiscovered": 547,
+          "total": 547
+        },
+        "STATE_KATANGA": {
+          "discovered": 0,
+          "undiscovered": 541,
+          "total": 541
+        },
+        "STATE_TAURIDA": {
+          "discovered": 0,
+          "undiscovered": 541,
+          "total": 541
+        },
+        "STATE_WESTERN_NORWAY": {
+          "discovered": 0,
+          "undiscovered": 536,
+          "total": 536
+        },
+        "STATE_VICTORIA": {
+          "discovered": 0,
+          "undiscovered": 534,
+          "total": 534
+        },
+        "STATE_LINDI": {
+          "discovered": 0,
+          "undiscovered": 526,
+          "total": 526
+        },
+        "STATE_QUEBEC": {
+          "discovered": 0,
+          "undiscovered": 519,
+          "total": 519
+        },
+        "STATE_KIRGHIZIA": {
+          "discovered": 0,
+          "undiscovered": 504,
+          "total": 504
+        },
+        "STATE_ORISSA": {
+          "discovered": 0,
+          "undiscovered": 487,
+          "total": 487
+        },
+        "STATE_WESTERN_MALI": {
+          "discovered": 0,
+          "undiscovered": 479,
+          "total": 479
+        },
+        "STATE_AREQUIPA": {
+          "discovered": 0,
+          "undiscovered": 471,
+          "total": 471
+        },
+        "STATE_TARAPACA": {
+          "discovered": 0,
+          "undiscovered": 420,
+          "total": 420
+        },
+        "STATE_UPPER_YENISEYSK": {
+          "discovered": 0,
+          "undiscovered": 407,
+          "total": 407
+        },
+        "STATE_QINGHAI": {
+          "discovered": 0,
+          "undiscovered": 389,
+          "total": 389
+        },
+        "STATE_ONTARIO": {
+          "discovered": 0,
+          "undiscovered": 388,
+          "total": 388
+        },
+        "STATE_TRANS_BAIKAL": {
+          "discovered": 0,
+          "undiscovered": 377,
+          "total": 377
+        },
+        "STATE_HENAN": {
+          "discovered": 0,
+          "undiscovered": 376,
+          "total": 376
+        },
+        "STATE_COLORADO": {
+          "discovered": 0,
+          "undiscovered": 372,
+          "total": 372
+        },
+        "STATE_AMAZONAS": {
+          "discovered": 0,
+          "undiscovered": 364,
+          "total": 364
+        },
+        "STATE_GOIAS": {
+          "discovered": 0,
+          "undiscovered": 356,
+          "total": 356
+        },
+        "STATE_NORTHERN_TERRITORY": {
+          "discovered": 0,
+          "undiscovered": 356,
+          "total": 356
+        },
+        "STATE_SOUTH_AUSTRALIA": {
+          "discovered": 0,
+          "undiscovered": 355,
+          "total": 355
+        },
+        "STATE_HINGGAN": {
+          "discovered": 0,
+          "undiscovered": 351,
+          "total": 351
+        },
+        "STATE_XIAN": {
+          "discovered": 0,
+          "undiscovered": 328,
+          "total": 328
+        },
+        "STATE_UTAH": {
+          "discovered": 0,
+          "undiscovered": 321,
+          "total": 321
+        },
+        "STATE_OUTER_MANCHURIA": {
+          "discovered": 0,
+          "undiscovered": 319,
+          "total": 319
+        },
+        "STATE_KOLA": {
+          "discovered": 0,
+          "undiscovered": 316,
+          "total": 316
+        },
+        "STATE_YAKUTSK": {
+          "discovered": 0,
+          "undiscovered": 307,
+          "total": 307
+        },
+        "STATE_BRITISH_COLUMBIA": {
+          "discovered": 0,
+          "undiscovered": 307,
+          "total": 307
+        },
+        "STATE_NORTH_CAROLINA": {
+          "discovered": 0,
+          "undiscovered": 292,
+          "total": 292
+        },
+        "STATE_SHANDONG": {
+          "discovered": 0,
+          "undiscovered": 290,
+          "total": 290
+        },
+        "STATE_PYONGYANG": {
+          "discovered": 0,
+          "undiscovered": 101,
+          "total": 101
+        },
+        "STATE_BEIRA": {
+          "discovered": 0,
+          "undiscovered": 95,
+          "total": 95
+        },
+        "STATE_SONORA": {
+          "discovered": 0,
+          "undiscovered": 94,
+          "total": 94
+        },
+        "STATE_TAJIKISTAN": {
+          "discovered": 0,
+          "undiscovered": 91,
+          "total": 91
+        },
+        "STATE_YANGHO": {
+          "discovered": 0,
+          "undiscovered": 91,
+          "total": 91
+        },
+        "STATE_SIERRA_LEONE": {
+          "discovered": 0,
+          "undiscovered": 86,
+          "total": 86
+        },
+        "STATE_KENYA": {
+          "discovered": 0,
+          "undiscovered": 85,
+          "total": 85
+        },
+        "STATE_STYRIA": {
+          "discovered": 0,
+          "undiscovered": 84,
+          "total": 84
+        },
+        "STATE_CEYLON": {
+          "discovered": 0,
+          "undiscovered": 84,
+          "total": 84
+        },
+        "STATE_WESTERN_SERBIA": {
+          "discovered": 0,
+          "undiscovered": 83,
+          "total": 83
+        },
+        "STATE_VOLHYNIA": {
+          "discovered": 0,
+          "undiscovered": 82,
+          "total": 82
+        },
+        "STATE_SOUTH_MADAGASCAR": {
+          "discovered": 0,
+          "undiscovered": 80,
+          "total": 80
+        },
+        "STATE_SANTIAGO": {
+          "discovered": 0,
+          "undiscovered": 78,
+          "total": 78
+        },
+        "STATE_BOHEMIA": {
+          "discovered": 0,
+          "undiscovered": 76,
+          "total": 76
+        },
+        "STATE_SHAN_STATES": {
+          "discovered": 0,
+          "undiscovered": 75,
+          "total": 75
+        },
+        "STATE_GALICIA": {
+          "discovered": 0,
+          "undiscovered": 73,
+          "total": 73
+        },
+        "STATE_LIMA": {
+          "discovered": 0,
+          "undiscovered": 73,
+          "total": 73
+        },
+        "STATE_SEMIRECHE": {
+          "discovered": 0,
+          "undiscovered": 71,
+          "total": 71
+        },
+        "STATE_NORRLAND": {
+          "discovered": 0,
+          "undiscovered": 71,
+          "total": 71
+        },
+        "STATE_GOLD_COAST": {
+          "discovered": 0,
+          "undiscovered": 71,
+          "total": 71
+        },
+        "STATE_WEST_COUNTRY": {
+          "discovered": 0,
+          "undiscovered": 71,
+          "total": 71
+        },
+        "STATE_CONGO_ORIENTALE": {
+          "discovered": 0,
+          "undiscovered": 69,
+          "total": 69
+        },
+        "STATE_ARMENIA": {
+          "discovered": 0,
+          "undiscovered": 69,
+          "total": 69
+        },
+        "STATE_NAMAQUALAND": {
+          "discovered": 0,
+          "undiscovered": 69,
+          "total": 69
+        },
+        "STATE_OULU": {
+          "discovered": 0,
+          "undiscovered": 68,
+          "total": 68
+        },
+        "STATE_TRAVANCORE": {
+          "discovered": 0,
+          "undiscovered": 68,
+          "total": 68
+        },
+        "STATE_UZBEKIA": {
+          "discovered": 0,
+          "undiscovered": 68,
+          "total": 68
+        },
+        "STATE_KERMAN": {
+          "discovered": 0,
+          "undiscovered": 67,
+          "total": 67
+        },
+        "STATE_ANNAM": {
+          "discovered": 0,
+          "undiscovered": 67,
+          "total": 67
+        },
+        "STATE_NORTHERN_NORWAY": {
+          "discovered": 0,
+          "undiscovered": 67,
+          "total": 67
+        },
+        "STATE_AKMOLINSK": {
+          "discovered": 0,
+          "undiscovered": 66,
+          "total": 66
+        },
+        "STATE_EXTREMADURA": {
+          "discovered": 0,
+          "undiscovered": 64,
+          "total": 64
+        },
+        "STATE_TANGANYIKA": {
+          "discovered": 0,
+          "undiscovered": 64,
+          "total": 64
+        },
+        "STATE_NIGERIA": {
+          "discovered": 0,
+          "undiscovered": 63,
+          "total": 63
+        },
+        "STATE_TENASSERIM": {
+          "discovered": 0,
+          "undiscovered": 63,
+          "total": 63
+        },
+        "STATE_NEW_SOUTH_WALES": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_TASMANIA": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_BALUCHISTAN": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_OROMIA": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_SENEGAL": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_TUSCANY": {
+          "discovered": 0,
+          "undiscovered": 62,
+          "total": 62
+        },
+        "STATE_MADRAS": {
+          "discovered": 0,
+          "undiscovered": 61,
+          "total": 61
+        },
+        "STATE_MACEDONIA": {
+          "discovered": 0,
+          "undiscovered": 61,
+          "total": 61
+        },
+        "STATE_LOWER_EGYPT": {
+          "discovered": 0,
+          "undiscovered": 61,
+          "total": 61
+        },
+        "STATE_SLOVAKIA": {
+          "discovered": 0,
+          "undiscovered": 61,
+          "total": 61
+        },
+        "STATE_AUVERGNE_LIMOUSIN": {
+          "discovered": 0,
+          "undiscovered": 60,
+          "total": 60
+        },
+        "STATE_WINDWARD_COAST": {
+          "discovered": 0,
+          "undiscovered": 60,
+          "total": 60
+        },
+        "STATE_SAXONY": {
+          "discovered": 0,
+          "undiscovered": 59,
+          "total": 59
+        },
+        "STATE_KYOTO": {
+          "discovered": 0,
+          "undiscovered": 57,
+          "total": 57
+        },
+        "STATE_BAVARIA": {
+          "discovered": 0,
+          "undiscovered": 55,
+          "total": 55
+        },
+        "STATE_CALIFORNIA": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_KASHMIR": {
+          "discovered": 0,
+          "undiscovered": 54,
+          "total": 54
+        },
+        "STATE_ANKARA": {
+          "discovered": 0,
+          "undiscovered": 53,
+          "total": 53
+        },
+        "STATE_ARKANSAS": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_MANITOBA": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_PARAIBA": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_KUOPIO": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_SVEALAND": {
+          "discovered": 0,
+          "undiscovered": 52,
+          "total": 52
+        },
+        "STATE_MONTANA": {
+          "discovered": 0,
+          "undiscovered": 51,
+          "total": 51
+        },
+        "STATE_IRKUTSK": {
+          "discovered": 0,
+          "undiscovered": 51,
+          "total": 51
+        },
+        "STATE_EASTERN_CAPE": {
+          "discovered": 0,
+          "undiscovered": 51,
+          "total": 51
+        },
+        "STATE_LANGUEDOC": {
+          "discovered": 0,
+          "undiscovered": 50,
+          "total": 50
+        },
+        "STATE_ALASKA": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_AYDIN": {
+          "discovered": 0,
+          "undiscovered": 49,
+          "total": 49
+        },
+        "STATE_BURYATIA": {
+          "discovered": 0,
+          "undiscovered": 48,
+          "total": 48
+        },
+        "STATE_YUKON_TERRITORY": {
+          "discovered": 0,
+          "undiscovered": 48,
+          "total": 48
+        },
+        "STATE_YUNNAN": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_ARIZONA": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_NORTHWEST_TERRITORIES": {
+          "discovered": 0,
+          "undiscovered": 47,
+          "total": 47
+        },
+        "STATE_DZUNGARIA": {
+          "discovered": 0,
+          "undiscovered": 46,
+          "total": 46
+        },
+        "STATE_LHASA": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_GUANGXI": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_ZHILI": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_IDAHO": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_FLORIDA": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_NORTH_CAUCASUS": {
+          "discovered": 0,
+          "undiscovered": 45,
+          "total": 45
+        },
+        "STATE_GANSU": {
+          "discovered": 0,
+          "undiscovered": 44,
+          "total": 44
+        },
+        "STATE_NENETSIA": {
+          "discovered": 0,
+          "undiscovered": 43,
+          "total": 43
+        },
+        "STATE_NEW_MEXICO": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_NEW_BRUNSWICK": {
+          "discovered": 0,
+          "undiscovered": 41,
+          "total": 41
+        },
+        "STATE_TIANSHAN": {
+          "discovered": 0,
+          "undiscovered": 40,
+          "total": 40
+        },
+        "STATE_GUANGDONG": {
+          "discovered": 0,
+          "undiscovered": 40,
+          "total": 40
+        },
+        "STATE_TEXAS": {
+          "discovered": 0,
+          "undiscovered": 40,
+          "total": 40
+        },
+        "STATE_GEORGIA": {
+          "discovered": 0,
+          "undiscovered": 40,
+          "total": 40
+        },
+        "STATE_GUIZHOU": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_SHENGJING": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_NEW_YORK": {
+          "discovered": 0,
+          "undiscovered": 39,
+          "total": 39
+        },
+        "STATE_AMUR": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_MAINE": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_SASKATCHEWAN": {
+          "discovered": 0,
+          "undiscovered": 38,
+          "total": 38
+        },
+        "STATE_SOUTHERN_MANCHURIA": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_VIRGINIA": {
+          "discovered": 0,
+          "undiscovered": 37,
+          "total": 37
+        },
+        "STATE_SOUTHERN_ANHUI": {
+          "discovered": 0,
+          "undiscovered": 35,
+          "total": 35
+        },
+        "STATE_NGARI": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_WESTERN_HUBEI": {
+          "discovered": 0,
+          "undiscovered": 34,
+          "total": 34
+        },
+        "STATE_ZHEJIANG": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_SOUTH_DAKOTA": {
+          "discovered": 0,
+          "undiscovered": 33,
+          "total": 33
+        },
+        "STATE_FUJIAN": {
+          "discovered": 0,
+          "undiscovered": 30,
+          "total": 30
+        }
+      },
+      "csv_file": "datasets/06_advancedores_real_data.csv"
+    }
+  },
+  "freshwater": {
+    "building": "building_water_plant",
+    "unlocking_tech": "enclosure",
+    "formula": "R_water_state = 9.0972 * (((W_local + W_lake + W_river) * E_ice)^0.4) * A_util",
+    "K": 9.09725,
+    "alpha": 0.4,
+    "global_target": 32000,
+    "state_count": 676,
+    "country_count": 161,
+    "total_levels": 32009,
+    "top_10_countries": [
+      {
+        "country": "俄罗斯",
+        "levels": 3002
+      },
+      {
+        "country": "美国",
+        "levels": 2616
+      },
+      {
+        "country": "中华人民共和国",
+        "levels": 2157
+      },
+      {
+        "country": "巴西",
+        "levels": 1597
+      },
+      {
+        "country": "印度",
+        "levels": 1350
+      },
+      {
+        "country": "印度尼西亚",
+        "levels": 857
+      },
+      {
+        "country": "加拿大",
+        "levels": 815
+      },
+      {
+        "country": "法国",
+        "levels": 756
+      },
+      {
+        "country": "德国",
+        "levels": 645
+      },
+      {
+        "country": "阿根廷",
+        "levels": 565
+      }
+    ],
+    "top_10_states": [
+      {
+        "state": "STATE_AMAZONAS",
+        "name_zh": "亚马逊",
+        "country": "巴西",
+        "levels": 184,
+        "w_eff_km3": 1967.046
+      },
+      {
+        "state": "STATE_PARA",
+        "name_zh": "帕拉",
+        "country": "巴西",
+        "levels": 168,
+        "w_eff_km3": 1569.04
+      },
+      {
+        "state": "STATE_GUAVIARE",
+        "name_zh": "瓜维亚雷",
+        "country": "哥伦比亚",
+        "levels": 141,
+        "w_eff_km3": 1016.649
+      },
+      {
+        "state": "STATE_MATO_GROSSO",
+        "name_zh": "马托格罗索",
+        "country": "巴西",
+        "levels": 134,
+        "w_eff_km3": 881.425
+      },
+      {
+        "state": "STATE_CONGO",
+        "name_zh": "刚果",
+        "country": "刚果共和国",
+        "levels": 126,
+        "w_eff_km3": 688.607
+      },
+      {
+        "state": "STATE_PASTAZA",
+        "name_zh": "帕斯塔萨",
+        "country": "秘鲁",
+        "levels": 123,
+        "w_eff_km3": 719.826
+      },
+      {
+        "state": "STATE_BOLIVAR",
+        "name_zh": "玻利瓦尔",
+        "country": "委内瑞拉",
+        "levels": 122,
+        "w_eff_km3": 644.461
+      },
+      {
+        "state": "STATE_EASTERN_NEW_GUINEA",
+        "name_zh": "东新几内亚",
+        "country": "巴布亚新几内亚",
+        "levels": 117,
+        "w_eff_km3": 599.407
+      },
+      {
+        "state": "STATE_CONGO_ORIENTALE",
+        "name_zh": "卢阿拉巴",
+        "country": "刚果民主共和国",
+        "levels": 117,
+        "w_eff_km3": 587.906
+      },
+      {
+        "state": "STATE_EAST_BENGAL",
+        "name_zh": "东孟加拉",
+        "country": "孟加拉国",
+        "levels": 115,
+        "w_eff_km3": 436.774
+      }
+    ],
+    "hydroelectric_states": [
+      "STATE_ALASKA",
+      "STATE_ALTAI",
+      "STATE_AMHARA",
+      "STATE_ANNAM",
+      "STATE_ANTIOQUIA",
+      "STATE_ARAUCANIA",
+      "STATE_ARMENIA",
+      "STATE_ASSAM",
+      "STATE_AUSTRIA",
+      "STATE_AZERBAIJAN",
+      "STATE_BAS_CONGO",
+      "STATE_BAVARIA",
+      "STATE_BOSNIA",
+      "STATE_BRITISH_COLUMBIA",
+      "STATE_CAJAMARCA",
+      "STATE_CALIFORNIA",
+      "STATE_CAMBODIA",
+      "STATE_CAUCA",
+      "STATE_CHELYABINSK",
+      "STATE_CHIANG_MAI",
+      "STATE_CHIAPAS",
+      "STATE_CHONGQING",
+      "STATE_CONGO",
+      "STATE_CUNDINAMARCA",
+      "STATE_DAGESTAN",
+      "STATE_DALMATIA",
+      "STATE_EASTERN_HIMALAYAS",
+      "STATE_EASTERN_HUBEI",
+      "STATE_EASTERN_NEW_GUINEA",
+      "STATE_EASTERN_NORWAY",
+      "STATE_EAST_BORNEO",
+      "STATE_EAST_SWITZERLAND",
+      "STATE_ECUADOR",
+      "STATE_ERZURUM",
+      "STATE_FUJIAN",
+      "STATE_GREATER_CAUCASUS",
+      "STATE_GUANGXI",
+      "STATE_GUAYANA",
+      "STATE_GUERRERO",
+      "STATE_GUIZHOU",
+      "STATE_HIGHLANDS",
+      "STATE_HIMALAYAS",
+      "STATE_HUNAN",
+      "STATE_ICELAND",
+      "STATE_IRKUTSK",
+      "STATE_KACHIN",
+      "STATE_KARS",
+      "STATE_KASHMIR",
+      "STATE_KASTAMONU",
+      "STATE_KATANGA",
+      "STATE_KRASNOYARSK",
+      "STATE_KYUSHU",
+      "STATE_LAOS",
+      "STATE_LA_PAZ",
+      "STATE_LOMBARDY",
+      "STATE_LOS_RIOS",
+      "STATE_LUZON",
+      "STATE_MACEDONIA",
+      "STATE_MANDALAY",
+      "STATE_MEKONG",
+      "STATE_MINAS_GERAIS",
+      "STATE_MINDANAO",
+      "STATE_MOCAMBIQUE",
+      "STATE_MONTENEGRO",
+      "STATE_MYSORE",
+      "STATE_NEWFOUNDLAND",
+      "STATE_NEW_SOUTH_WALES",
+      "STATE_NEW_YORK",
+      "STATE_NORRLAND",
+      "STATE_NORTHERN_NORWAY",
+      "STATE_NORTH_BORNEO",
+      "STATE_NORTH_ISLAND",
+      "STATE_OAXACA",
+      "STATE_ONTARIO",
+      "STATE_OREGON",
+      "STATE_OROMIA",
+      "STATE_PARANA",
+      "STATE_PATAGONIA",
+      "STATE_PERM",
+      "STATE_PIEDMONT",
+      "STATE_QUEBEC",
+      "STATE_RIO_GRANDE_DO_SUL",
+      "STATE_SANTA_CATARINA",
+      "STATE_SHAN_STATES",
+      "STATE_SHIKOKU",
+      "STATE_SICHUAN",
+      "STATE_SLOVENIA",
+      "STATE_SOUTH_ISLAND",
+      "STATE_SOUTH_TYROL",
+      "STATE_STYRIA",
+      "STATE_TANGANYIKA",
+      "STATE_TASMANIA",
+      "STATE_TENASSERIM",
+      "STATE_TENNESSEE",
+      "STATE_TOHOKU",
+      "STATE_TOKAI",
+      "STATE_TONKIN",
+      "STATE_TRABZON",
+      "STATE_TRAVANCORE",
+      "STATE_TYROL",
+      "STATE_UFA",
+      "STATE_UGANDA",
+      "STATE_URAL",
+      "STATE_VERACRUZ",
+      "STATE_WASHINGTON",
+      "STATE_WESTERN_HUBEI",
+      "STATE_WESTERN_NEW_GUINEA",
+      "STATE_WESTERN_NORWAY",
+      "STATE_WESTERN_SERBIA",
+      "STATE_WEST_BORNEO",
+      "STATE_WEST_SWITZERLAND",
+      "STATE_WEST_VIRGINIA",
+      "STATE_YUNNAN",
+      "STATE_ZAMBEZIA",
+      "STATE_ZAMBIA",
+      "STATE_ZHEJIANG"
+    ],
+    "state_values": {
+      "STATE_AMAZONAS": 184,
+      "STATE_PARA": 168,
+      "STATE_GUAVIARE": 141,
+      "STATE_MATO_GROSSO": 134,
+      "STATE_CONGO": 126,
+      "STATE_PASTAZA": 123,
+      "STATE_BOLIVAR": 122,
+      "STATE_EASTERN_NEW_GUINEA": 117,
+      "STATE_CONGO_ORIENTALE": 117,
+      "STATE_EAST_BENGAL": 115,
+      "STATE_GOIAS": 112,
+      "STATE_EQUATEUR": 108,
+      "STATE_MARANHAO": 107,
+      "STATE_SANTA_CRUZ": 106,
+      "STATE_GUAYANA": 106,
+      "STATE_ECUADOR": 106,
+      "STATE_UPPER_YENISEYSK": 105,
+      "STATE_BRITISH_COLUMBIA": 105,
+      "STATE_CAMBODIA": 105,
+      "STATE_ACRE": 104,
+      "STATE_ANTIOQUIA": 104,
+      "STATE_ONTARIO": 103,
+      "STATE_BAHIA": 102,
+      "STATE_LAOS": 100,
+      "STATE_QUEBEC": 100,
+      "STATE_GUANGXI": 100,
+      "STATE_WEST_BENGAL": 100,
+      "STATE_WESTERN_NEW_GUINEA": 98,
+      "STATE_IRKUTSK": 98,
+      "STATE_ASSAM": 98,
+      "STATE_MEKONG": 98,
+      "STATE_MINAS_GERAIS": 96,
+      "STATE_NORTH_BORNEO": 95,
+      "STATE_BAS_CONGO": 95,
+      "STATE_KAMCHATKA": 95,
+      "STATE_QUEENSLAND": 94,
+      "STATE_LA_PAZ": 92,
+      "STATE_EAST_BORNEO": 91,
+      "STATE_PEGU": 91,
+      "STATE_TONKIN": 91,
+      "STATE_PARANA": 89,
+      "STATE_SAO_PAULO": 89,
+      "STATE_KACHIN": 88,
+      "STATE_GUINEA": 88,
+      "STATE_YUNNAN": 87,
+      "STATE_SANTA_FE": 87,
+      "STATE_ARAUCANIA": 86,
+      "STATE_NORTH_SUMATRA": 85,
+      "STATE_HUNAN": 84,
+      "STATE_TANGANYIKA": 84,
+      "STATE_MICHIGAN": 84,
+      "STATE_SICHUAN": 83,
+      "STATE_ALASKA": 83,
+      "STATE_UBANGI_SHARI": 83,
+      "STATE_KASAI": 83,
+      "STATE_GUANGDONG": 83,
+      "STATE_MINNESOTA": 83,
+      "STATE_BUENOS_AIRES": 83,
+      "STATE_CORRIENTES": 83,
+      "STATE_JIANGXI": 82,
+      "STATE_MALAYA": 82,
+      "STATE_BIHAR": 82,
+      "STATE_BURYATIA": 81,
+      "STATE_CELEBES": 81,
+      "STATE_LOUISIANA": 81,
+      "STATE_RIO_GRANDE_DO_SUL": 81,
+      "STATE_SOUTH_SUMATRA": 80,
+      "STATE_ILLINOIS": 80,
+      "STATE_WEST_BORNEO": 79,
+      "STATE_MANITOBA": 79,
+      "STATE_NEWFOUNDLAND": 79,
+      "STATE_LUZON": 79,
+      "STATE_YAKUTSK": 78,
+      "STATE_EAST_ANGOLA": 78,
+      "STATE_ZHEJIANG": 78,
+      "STATE_TENASSERIM": 78,
+      "STATE_TUCUMAN": 78,
+      "STATE_PIAUI": 78,
+      "STATE_CAUCA": 77,
+      "STATE_NORTHERN_MANCHURIA": 77,
+      "STATE_URUGUAY": 77,
+      "STATE_EQUATORIA": 76,
+      "STATE_ZAMBIA": 76,
+      "STATE_CHONGQING": 76,
+      "STATE_LIBERIA": 76,
+      "STATE_EASTERN_HIMALAYAS": 76,
+      "STATE_MANDALAY": 76,
+      "STATE_TOMSK": 75,
+      "STATE_AMUR": 75,
+      "STATE_GABON": 75,
+      "STATE_NORTH_MADAGASCAR": 75,
+      "STATE_AWADH": 75,
+      "STATE_WESTERN_HUBEI": 74,
+      "STATE_SOUTH_CAMEROON": 74,
+      "STATE_LOS_RIOS": 74,
+      "STATE_FLORIDA": 74,
+      "STATE_OB": 73,
+      "STATE_KATANGA": 73,
+      "STATE_MIRANDA": 73,
+      "STATE_MISSOURI": 73,
+      "STATE_WISCONSIN": 73,
+      "STATE_WESTERN_NORWAY": 73,
+      "STATE_SUZHOU": 72,
+      "STATE_OUTER_MANCHURIA": 72,
+      "STATE_NICARAGUA": 72,
+      "STATE_NEW_YORK": 72,
+      "STATE_NORTHERN_NORWAY": 72,
+      "STATE_SOUTHERN_ANHUI": 71,
+      "STATE_CENTRAL_PROVINCES": 71,
+      "STATE_ALBERTA": 71,
+      "STATE_SIERRA_LEONE": 71,
+      "STATE_ANNAM": 71,
+      "STATE_SURGUT": 70,
+      "STATE_NANJING": 70,
+      "STATE_CUNDINAMARCA": 70,
+      "STATE_AGRA": 70,
+      "STATE_FUJIAN": 69,
+      "STATE_NORTHWEST_TERRITORIES": 69,
+      "STATE_MINDANAO": 69,
+      "STATE_CAJAMARCA": 69,
+      "STATE_BOMBAY": 69,
+      "STATE_GUATEMALA": 69,
+      "STATE_IOWA": 69,
+      "STATE_OHIO": 69,
+      "STATE_ARKANSAS": 69,
+      "STATE_LINDI": 68,
+      "STATE_OREGON": 68,
+      "STATE_ACEH": 68,
+      "STATE_MISSISSIPPI": 68,
+      "STATE_PENNSYLVANIA": 68,
+      "STATE_EASTERN_HUBEI": 67,
+      "STATE_SASKATCHEWAN": 67,
+      "STATE_MOCAMBIQUE": 67,
+      "STATE_INDIANA": 67,
+      "STATE_UGANDA": 67,
+      "STATE_GUIZHOU": 66,
+      "STATE_KRASNOYARSK": 66,
+      "STATE_ZAMBEZI": 66,
+      "STATE_PANAMA": 66,
+      "STATE_ZAMBEZIA": 65,
+      "STATE_MOLUCCAS": 65,
+      "STATE_IVORY_COAST": 65,
+      "STATE_WASHINGTON": 65,
+      "STATE_BLUE_NILE": 65,
+      "STATE_NIGER_DELTA": 65,
+      "STATE_NOVGOROD": 65,
+      "STATE_OKHOTSK": 64,
+      "STATE_BAJO_PARAGUAY": 64,
+      "STATE_SHAOZHOU": 64,
+      "STATE_TUVA": 64,
+      "STATE_KAZEMBE": 64,
+      "STATE_TENNESSEE": 64,
+      "STATE_DELHI": 64,
+      "STATE_VISAYAS": 64,
+      "STATE_SHAN_STATES": 63,
+      "STATE_WINDWARD_COAST": 63,
+      "STATE_SAMARA": 63,
+      "STATE_RIO_DE_JANEIRO": 63,
+      "STATE_HINGGAN": 62,
+      "STATE_HENAN": 62,
+      "STATE_MADRAS": 62,
+      "STATE_TEXAS": 62,
+      "STATE_SOUTH_ISLAND": 62,
+      "STATE_JIANGSU": 62,
+      "STATE_RIFT_VALLEY": 61,
+      "STATE_COSTA_RICA": 61,
+      "STATE_OROMIA": 61,
+      "STATE_INGRIA": 61,
+      "STATE_SLOVAKIA": 61,
+      "STATE_TRANS_BAIKAL": 60,
+      "STATE_HILL_PUNJAB": 60,
+      "STATE_HIMALAYAS": 60,
+      "STATE_VERACRUZ": 60,
+      "STATE_NAKHON_RATCHASIMA": 60,
+      "STATE_KYUSHU": 60,
+      "STATE_NIZHNY_NOVGOROD": 60,
+      "STATE_TOBOLSK": 59,
+      "STATE_NEW_SOUTH_WALES": 59,
+      "STATE_CIRCARS": 59,
+      "STATE_PUNJAB": 59,
+      "STATE_KAZAN": 59,
+      "STATE_NORTH_CAMEROON": 58,
+      "STATE_NIGERIA": 58,
+      "STATE_NEW_BRUNSWICK": 58,
+      "STATE_EAST_KARELIA": 58,
+      "STATE_NORTH_ISLAND": 58,
+      "STATE_ARAKAN": 58,
+      "STATE_SARATOV": 58,
+      "STATE_HONDURAS": 57,
+      "STATE_MYSORE": 57,
+      "STATE_CHIAPAS": 57,
+      "STATE_KENTUCKY": 57,
+      "STATE_VOLTA": 57,
+      "STATE_CHACO": 57,
+      "STATE_TOKAI": 57,
+      "STATE_TIMBUKTU": 56,
+      "STATE_AMHARA": 56,
+      "STATE_SOUTHERN_MANCHURIA": 56,
+      "STATE_ICELAND": 56,
+      "STATE_WESTERN_SERBIA": 56,
+      "STATE_CENTRAL_JAVA": 56,
+      "STATE_VOLOGDA": 56,
+      "STATE_SLAVONIA": 55,
+      "STATE_BAGHDAD": 55,
+      "STATE_SANTA_CATARINA": 55,
+      "STATE_AUSTRIA": 55,
+      "STATE_PERNAMBUCO": 55,
+      "STATE_KOSTROMA": 55,
+      "STATE_LHASA": 54,
+      "STATE_MONTANA": 54,
+      "STATE_KASHMIR": 54,
+      "STATE_ALTO_PARAGUAY": 54,
+      "STATE_NORTH_CAROLINA": 54,
+      "STATE_BENIN": 54,
+      "STATE_NORRLAND": 54,
+      "STATE_MOSCOW": 54,
+      "STATE_VICTORIA": 54,
+      "STATE_BASRA": 54,
+      "STATE_CALIFORNIA": 53,
+      "STATE_KENYA": 53,
+      "STATE_TVER": 53,
+      "STATE_BANGKOK": 53,
+      "STATE_WALLACHIA": 53,
+      "STATE_CENTRAL_HUNGARY": 53,
+      "STATE_BAVARIA": 53,
+      "STATE_WEST_JAVA": 53,
+      "STATE_VYATKA": 53,
+      "STATE_YAROSLAVL": 53,
+      "STATE_ORISSA": 52,
+      "STATE_GONDER": 52,
+      "STATE_GEORGIA": 52,
+      "STATE_TRANSDANUBIA": 52,
+      "STATE_UPPER_EGYPT": 52,
+      "STATE_JUJUY": 52,
+      "STATE_MIDDLE_EGYPT": 52,
+      "STATE_LOWER_EGYPT": 52,
+      "STATE_NENETSIA": 51,
+      "STATE_VIRGINIA": 51,
+      "STATE_GOLD_COAST": 51,
+      "STATE_CHUVASHIA": 51,
+      "STATE_KUBAN": 51,
+      "STATE_TOHOKU": 51,
+      "STATE_PIEDMONT": 51,
+      "STATE_WESTERN_MALI": 50,
+      "STATE_ARKHANGELSK": 50,
+      "STATE_HYDERABAD": 50,
+      "STATE_YUCATAN": 50,
+      "STATE_FORMOSA": 50,
+      "STATE_TRAVANCORE": 50,
+      "STATE_ALABAMA": 50,
+      "STATE_ROSTOV": 50,
+      "STATE_EAST_SWITZERLAND": 50,
+      "STATE_WEST_SWITZERLAND": 50,
+      "STATE_WURTTEMBERG": 50,
+      "STATE_YUKON_TERRITORY": 49,
+      "STATE_CHIANG_MAI": 49,
+      "STATE_JALISCO": 49,
+      "STATE_QINGHAI": 49,
+      "STATE_NORTHERN_ANHUI": 49,
+      "STATE_CEYLON": 49,
+      "STATE_EASTERN_SERBIA": 49,
+      "STATE_KIEV": 49,
+      "STATE_GELRE": 49,
+      "STATE_PATAGONIA": 49,
+      "STATE_BADEN": 49,
+      "STATE_SHANXI": 48,
+      "STATE_NEBRASKA": 48,
+      "STATE_SOUTH_DAKOTA": 48,
+      "STATE_DONGOLA": 48,
+      "STATE_KANSAS": 48,
+      "STATE_DIYARBAKIR": 48,
+      "STATE_WESTERN_AUSTRALIA": 48,
+      "STATE_WEST_KARELIA": 48,
+      "STATE_SINDH": 48,
+      "STATE_LOURENCO_MARQUES": 48,
+      "STATE_SUNDA_ISLANDS": 48,
+      "STATE_BOSNIA": 48,
+      "STATE_BULGARIA": 48,
+      "STATE_KURSK": 48,
+      "STATE_DOBRUDJA": 48,
+      "STATE_BANAT": 48,
+      "STATE_CROATIA": 48,
+      "STATE_EASTERN_NORWAY": 48,
+      "STATE_HOLLAND": 48,
+      "STATE_EASTERN_MALI": 47,
+      "STATE_NORTH_DAKOTA": 47,
+      "STATE_GUJARAT": 47,
+      "STATE_SENEGAL": 47,
+      "STATE_URAL": 47,
+      "STATE_DELVIDEK": 47,
+      "STATE_UFA": 47,
+      "STATE_KHARKOV": 47,
+      "STATE_MOSUL": 47,
+      "STATE_WYOMING": 46,
+      "STATE_TRABZON": 46,
+      "STATE_ASTRAKHAN": 46,
+      "STATE_PASHTUNISTAN": 46,
+      "STATE_GREATER_CAUCASUS": 46,
+      "STATE_HOKKAIDO": 46,
+      "STATE_TAURIDA": 46,
+      "STATE_CHERSON": 46,
+      "STATE_SHIKOKU": 46,
+      "STATE_RHINELAND": 46,
+      "STATE_KANTO": 46,
+      "STATE_VENETIA": 46,
+      "STATE_HOKUSHINETSU": 46,
+      "STATE_DZUNGARIA": 45,
+      "STATE_ADANA": 45,
+      "STATE_SHENGJING": 45,
+      "STATE_OUTER_HAUSALAND": 45,
+      "STATE_HAUSALAND": 45,
+      "STATE_OAXACA": 45,
+      "STATE_TAJIKISTAN": 45,
+      "STATE_UZBEKIA": 45,
+      "STATE_PYONGYANG": 45,
+      "STATE_NORTH_RHINE": 45,
+      "STATE_SLOVENIA": 45,
+      "STATE_ALSACE_LORRAINE": 45,
+      "STATE_LOMBARDY": 45,
+      "STATE_CHUGOKU": 45,
+      "STATE_SANTIAGO": 44,
+      "STATE_AREQUIPA": 44,
+      "STATE_ZULIA": 44,
+      "STATE_MAINE": 44,
+      "STATE_OULU": 44,
+      "STATE_KHIVA": 44,
+      "STATE_STYRIA": 44,
+      "STATE_HIGHLANDS": 44,
+      "STATE_RUHR": 44,
+      "STATE_MIDLANDS": 44,
+      "STATE_MALWA": 43,
+      "STATE_SANTO_DOMINGO": 43,
+      "STATE_DAHOMEY": 43,
+      "STATE_PERM": 43,
+      "STATE_NGARI": 42,
+      "STATE_URGA": 42,
+      "STATE_SYRDARYA": 42,
+      "STATE_KOLYMA": 42,
+      "STATE_NINGXIA": 42,
+      "STATE_KOLA": 42,
+      "STATE_NORTH_ANGOLA": 42,
+      "STATE_XIAN": 42,
+      "STATE_SYRIA": 42,
+      "STATE_CHERNIHIV": 42,
+      "STATE_RYAZAN": 42,
+      "STATE_RHONE": 42,
+      "STATE_SEOUL": 42,
+      "STATE_BUSAN": 42,
+      "STATE_BEIJING": 41,
+      "STATE_SEMIRECHE": 41,
+      "STATE_DEIR_EZ_ZOR": 41,
+      "STATE_SHANDONG": 41,
+      "STATE_ALEPPO": 41,
+      "STATE_NORTHERN_TERRITORY": 41,
+      "STATE_TAMBOV": 41,
+      "STATE_YORKSHIRE": 41,
+      "STATE_NEW_CASTILE": 41,
+      "STATE_LOWLANDS": 41,
+      "STATE_BRITTANY": 41,
+      "STATE_ALENTEJO": 41,
+      "STATE_EXTREMADURA": 41,
+      "STATE_TULA": 41,
+      "STATE_ORYOL": 41,
+      "STATE_ALTAI": 40,
+      "STATE_IDAHO": 40,
+      "STATE_YORUBA_STATES": 40,
+      "STATE_ZULULAND": 40,
+      "STATE_CHELYABINSK": 40,
+      "STATE_SVEALAND": 40,
+      "STATE_SARIWON": 40,
+      "STATE_EAST_JAVA": 40,
+      "STATE_KANSAI": 40,
+      "STATE_RIO_NEGRO": 40,
+      "STATE_BURGUNDY": 40,
+      "STATE_SAXONY": 40,
+      "STATE_PROVENCE": 40,
+      "STATE_TRANSVAAL": 39,
+      "STATE_KASTAMONU": 39,
+      "STATE_WEST_VIRGINIA": 39,
+      "STATE_BUNDELKHAND": 39,
+      "STATE_MOLDAVIA": 39,
+      "STATE_TASMANIA": 39,
+      "STATE_EMILIA": 39,
+      "STATE_GUYENNE": 39,
+      "STATE_WEST_COUNTRY": 39,
+      "STATE_COLORADO": 38,
+      "STATE_NEW_MEXICO": 38,
+      "STATE_SAKHALIN": 38,
+      "STATE_SOUTH_AUSTRALIA": 38,
+      "STATE_FERGANA": 38,
+      "STATE_EAST_GALICIA": 38,
+      "STATE_MAINE_ANJOU": 38,
+      "STATE_ROMAGNA": 38,
+      "STATE_YANGHO": 38,
+      "STATE_AQUITAINE": 38,
+      "STATE_BOHEMIA": 38,
+      "STATE_GREATER_POLAND": 38,
+      "STATE_HANNOVER": 38,
+      "STATE_WALES": 38,
+      "STATE_OLD_CASTILE": 38,
+      "STATE_OKLAHOMA": 37,
+      "STATE_TURKMENIA": 37,
+      "STATE_RAJPUTANA": 37,
+      "STATE_ARIZONA": 37,
+      "STATE_ZANZIBAR": 37,
+      "STATE_TOGO": 37,
+      "STATE_STAVROPOL": 37,
+      "STATE_CHAMPAGNE": 37,
+      "STATE_NORMANDY": 37,
+      "STATE_HOME_COUNTIES": 37,
+      "STATE_EAST_ANGLIA": 37,
+      "STATE_HESSE": 37,
+      "STATE_KYOTO": 37,
+      "STATE_JUTLAND": 37,
+      "STATE_BEIRA": 37,
+      "STATE_JETISY": 36,
+      "STATE_URALSK": 36,
+      "STATE_MAURITANIA": 36,
+      "STATE_RIO_GRANDE": 36,
+      "STATE_BESSARABIA": 36,
+      "STATE_ORLEANS": 36,
+      "STATE_ARAGON": 36,
+      "STATE_LA_PAMPA": 36,
+      "STATE_LEON": 36,
+      "STATE_MAZOVIA": 36,
+      "STATE_LESSER_POLAND": 36,
+      "STATE_LANCASHIRE": 36,
+      "STATE_TYROL": 36,
+      "STATE_ILE_DE_FRANCE": 36,
+      "STATE_NUNAVUT": 35,
+      "STATE_NIGER": 35,
+      "STATE_KURNOOL": 35,
+      "STATE_UTAH": 35,
+      "STATE_CHAD": 35,
+      "STATE_CHIHUAHUA": 35,
+      "STATE_GUERRERO": 35,
+      "STATE_SOUTH_CAROLINA": 35,
+      "STATE_SOUTH_MADAGASCAR": 35,
+      "STATE_SAN_SALVADOR": 35,
+      "STATE_ZHILI": 35,
+      "STATE_WALLONIA": 35,
+      "STATE_ANHALT": 35,
+      "STATE_ELBE": 35,
+      "STATE_RYUKYU_ISLANDS": 35,
+      "STATE_GOTALAND": 35,
+      "STATE_PICARDY": 35,
+      "STATE_WEST_PRUSSIA": 35,
+      "STATE_ENTRE_DOURO_E_MINHO": 35,
+      "STATE_ESTREMADURA": 35,
+      "STATE_CATALONIA": 35,
+      "STATE_BRANDENBURG": 35,
+      "STATE_FRANCHE_COMTE": 35,
+      "STATE_LANGUEDOC": 35,
+      "STATE_LIMA": 34,
+      "STATE_MAZANDARAN": 34,
+      "STATE_ICA": 34,
+      "STATE_BALUCHISTAN": 34,
+      "STATE_NORTHERN_THRACE": 34,
+      "STATE_NORTH_CAUCASUS": 34,
+      "STATE_LORRAINE": 34,
+      "STATE_MORAVIA": 34,
+      "STATE_FRANCONIA": 34,
+      "STATE_POMERANIA": 34,
+      "STATE_TIANSHAN": 33,
+      "STATE_ULIASTAI": 33,
+      "STATE_WEST_INDIES": 33,
+      "STATE_KIRGHIZIA": 33,
+      "STATE_MARYLAND": 33,
+      "STATE_PSKOV": 33,
+      "STATE_DALMATIA": 33,
+      "STATE_WESTERN_THRACE": 33,
+      "STATE_MUNSTER": 33,
+      "STATE_CEARA": 33,
+      "STATE_LOWER_SILESIA": 33,
+      "STATE_HEREROLAND": 32,
+      "STATE_SONORA": 32,
+      "STATE_KANAK": 32,
+      "STATE_DAGESTAN": 32,
+      "STATE_UUSIMAA": 32,
+      "STATE_SMOLENSK": 32,
+      "STATE_LITHUANIA": 32,
+      "STATE_VERMONT": 32,
+      "STATE_BUKOVINA": 32,
+      "STATE_BRUNSWICK": 32,
+      "STATE_AUVERGNE_LIMOUSIN": 32,
+      "STATE_SOMALILAND": 31,
+      "STATE_BOTSWANA": 31,
+      "STATE_CAPE_COLONY": 31,
+      "STATE_EASTERN_CAPE": 31,
+      "STATE_ERZURUM": 31,
+      "STATE_KUOPIO": 31,
+      "STATE_TUNISIA": 31,
+      "STATE_MASSACHUSETTS": 31,
+      "STATE_BREST": 31,
+      "STATE_UPPER_SILESIA": 31,
+      "STATE_LEINSTER": 31,
+      "STATE_KORDOFAN": 30,
+      "STATE_AKMOLINSK": 30,
+      "STATE_POTOSI": 30,
+      "STATE_HEDJAZ": 30,
+      "STATE_BAJIO": 30,
+      "STATE_NEVADA": 30,
+      "STATE_CONSTANTINE": 30,
+      "STATE_FRIESLAND": 30,
+      "STATE_CONNAUGHT": 30,
+      "STATE_SOUTH_TYROL": 30,
+      "STATE_HAWAIIAN_ISLANDS": 29,
+      "STATE_GANSU": 29,
+      "STATE_NEW_HAMPSHIRE": 29,
+      "STATE_YEMEN": 29,
+      "STATE_NAMAQUALAND": 29,
+      "STATE_HAITI": 29,
+      "STATE_NEW_JERSEY": 29,
+      "STATE_MINSK": 29,
+      "STATE_OSTROBOTHNIA": 29,
+      "STATE_NORTHERN_TRANSYLVANIA": 29,
+      "STATE_RIGA": 29,
+      "STATE_ISTRIA": 29,
+      "STATE_PELOPONNESE": 29,
+      "STATE_DARFUR": 28,
+      "STATE_NORTHERN_CAPE": 28,
+      "STATE_WADDAI": 28,
+      "STATE_KHORASAN": 28,
+      "STATE_MEXICO": 28,
+      "STATE_CENTRAL_CUBA": 28,
+      "STATE_AZERBAIJAN": 28,
+      "STATE_POITOU": 28,
+      "STATE_SICILY": 28,
+      "STATE_KONYA": 27,
+      "STATE_CRIMEA": 27,
+      "STATE_MONTENEGRO": 27,
+      "STATE_SCHLESWIG_HOLSTEIN": 27,
+      "STATE_ULSTER": 27,
+      "STATE_SARDINIA": 27,
+      "STATE_WESTPHALIA": 27,
+      "STATE_BALKH": 26,
+      "STATE_HUDAVENDIGAR": 26,
+      "STATE_AYDIN": 26,
+      "STATE_ANKARA": 26,
+      "STATE_SOUTH_ANGOLA": 26,
+      "STATE_PUERTO_RICO": 26,
+      "STATE_EASTERN_CUBA": 26,
+      "STATE_ALGIERS": 26,
+      "STATE_MOGILEV": 26,
+      "STATE_SOUTHERN_TRANSYLVANIA": 26,
+      "STATE_VOLHYNIA": 26,
+      "STATE_VITEBSK": 26,
+      "STATE_ALBANIA": 26,
+      "STATE_COURLAND": 26,
+      "STATE_BEKES": 26,
+      "STATE_AKTOBE": 25,
+      "STATE_SISTAN": 25,
+      "STATE_OMAN": 25,
+      "STATE_INNER_MOROCCO": 25,
+      "STATE_RUTHENIA": 25,
+      "STATE_KALMYKIA": 25,
+      "STATE_CALABRIA": 25,
+      "STATE_PARAIBA": 25,
+      "STATE_LOWER_ANDALUSIA": 25,
+      "STATE_HERAT": 24,
+      "STATE_KERMAN": 24,
+      "STATE_SOLOMON_ISLANDS": 24,
+      "STATE_INDIAN_OCEAN_TERRITORY": 24,
+      "STATE_JAMAICA": 24,
+      "STATE_WESTERN_CUBA": 24,
+      "STATE_EASTERN_THRACE": 24,
+      "STATE_EGYPTIAN_DESERT": 24,
+      "STATE_CAMPANIA": 24,
+      "STATE_TUSCANY": 24,
+      "STATE_IONIAN_ISLANDS": 24,
+      "STATE_FLANDERS": 24,
+      "STATE_UPPER_ANDALUSIA": 24,
+      "STATE_MACEDONIA": 24,
+      "STATE_UMBRIA": 24,
+      "STATE_AZORES": 24,
+      "STATE_APULIA": 24,
+      "STATE_CENTRAL_HIGHLANDS": 23,
+      "STATE_KABUL": 23,
+      "STATE_BAHAMAS": 23,
+      "STATE_ISFAHAN": 23,
+      "STATE_PERSIAN_KURDISTAN": 23,
+      "STATE_SINAI": 23,
+      "STATE_EAST_SAHARA": 23,
+      "STATE_SINALOA": 23,
+      "STATE_MERZ": 23,
+      "STATE_KARS": 23,
+      "STATE_CONNECTICUT": 23,
+      "STATE_SCANIA": 23,
+      "STATE_ABRUZZO": 23,
+      "STATE_NORTHERN_BALUCHISTAN": 22,
+      "STATE_BAJA_CALIFORNIA": 22,
+      "STATE_FIJI": 22,
+      "STATE_FARS": 22,
+      "STATE_QUETTA": 22,
+      "STATE_ATTICA": 22,
+      "STATE_RIO_GRANDE_DO_NORTE": 22,
+      "STATE_GALICIA": 22,
+      "STATE_THESSALIA": 22,
+      "STATE_EAST_PRUSSIA": 22,
+      "STATE_EAST_AEGEAN_ISLANDS": 22,
+      "STATE_LAZIO": 22,
+      "STATE_NEJD": 21,
+      "STATE_IRAKAJEMI": 21,
+      "STATE_BOUGAINVILLE": 21,
+      "STATE_ARMENIA": 21,
+      "STATE_BORNU": 21,
+      "STATE_SEMNAN": 21,
+      "STATE_TABRIZ": 21,
+      "STATE_DURANGO": 21,
+      "STATE_EAST_HAUSALAND": 21,
+      "STATE_DELAWARE": 21,
+      "STATE_ELIZAVETPOL": 21,
+      "STATE_TALINN": 21,
+      "STATE_FRENCH_LOW_COUNTRIES": 21,
+      "STATE_POSEN": 21,
+      "STATE_WEST_GALICIA": 21,
+      "STATE_KANDAHAR": 20,
+      "STATE_ERITREA": 20,
+      "STATE_VANUATU": 20,
+      "STATE_VRYSTAAT": 20,
+      "STATE_SAHARA": 20,
+      "STATE_FEZ": 20,
+      "STATE_LIBYA": 20,
+      "STATE_SKOPIA": 20,
+      "STATE_TARTU": 20,
+      "STATE_SAVOY": 20,
+      "STATE_VALENCIA": 20,
+      "STATE_INNER_MAURITANIA": 19,
+      "STATE_ORAN": 19,
+      "STATE_AL_RIF": 19,
+      "STATE_BASQUE_COUNTRY": 19,
+      "STATE_MATRUH": 19,
+      "STATE_LURISTAN": 18,
+      "STATE_SOUTH_ATLANTIC_ISLANDS": 18,
+      "STATE_DISTRICT_OF_COLUMBIA": 18,
+      "STATE_ZACATECAS": 18,
+      "STATE_WEST_SAHARA": 18,
+      "STATE_HAIL": 18,
+      "STATE_LIBYAN_DESERT": 18,
+      "STATE_MARRAKECH": 18,
+      "STATE_VILNIUS": 18,
+      "STATE_RHODE_ISLAND": 18,
+      "STATE_CRETE": 18,
+      "STATE_MECKLENBURG": 18,
+      "STATE_LARISTAN": 17,
+      "STATE_ALXA": 17,
+      "STATE_PALESTINE": 17,
+      "STATE_ABU_DHABI": 17,
+      "STATE_LEBANON": 17,
+      "STATE_GREENLAND": 17,
+      "STATE_MADEIRA": 17,
+      "STATE_KHUZESTAN": 16,
+      "STATE_KOSOVO": 16,
+      "STATE_WEST_AEGEAN_ISLANDS": 16,
+      "STATE_MALTA": 16,
+      "STATE_ZEALAND": 16,
+      "STATE_ANTOFAGASTA": 15,
+      "STATE_ASTURIAS": 15,
+      "STATE_GOTLAND": 15,
+      "STATE_BALEARIC_ISLANDS": 15,
+      "STATE_MURCIA": 15,
+      "STATE_URMIA": 14,
+      "STATE_TRIPOLI": 14,
+      "STATE_CORSICA": 14,
+      "STATE_TONGA": 13,
+      "STATE_TRANSJORDAN": 13,
+      "STATE_CYPRUS": 13,
+      "STATE_WEST_MICRONESIA": 13,
+      "STATE_ALAND": 13,
+      "STATE_TAHITI": 12,
+      "STATE_TARAPACA": 12,
+      "STATE_CANARY_ISLANDS": 11,
+      "STATE_EAST_MICRONESIA": 9,
+      "STATE_CAPE_VERDE": 8,
+      "STATE_BERMUDA": 5,
+      "STATE_NAURU": 5
+    },
+    "csv_file": "datasets/07_freshwater_real_data.csv"
+  }
+}

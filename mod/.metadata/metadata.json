@@ -1,0 +1,27 @@
+{
+  "name": "[1.15] Tech&Res-真实资源兼容包",
+  "id": "ztr.real.resources.compat",
+  "version": "2.4.1",
+  "picture": "thumbnail.png",
+  "supported_game_version": "1.15.*",
+  "short_description": "Compatibility patch integrating Tech & Res new minerals, natural gas, and freshwater into Explorable Real-World Resources using USGS/IAEA/EI/FAO quantitative datasets, the original nonlinear geological formula, and customizable game rules.",
+  "tags": [
+    "Economy And Buildings",
+    "Map",
+    "Technologies",
+    "Gameplay",
+    "1.15"
+  ],
+  "relationships": [
+    {
+      "rel_type": "dependency",
+      "id": "tech.res",
+      "display_name": "[1.15] Tech & Res",
+      "resource_type": "mod",
+      "version": "*"
+    }
+  ],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

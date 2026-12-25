@@ -1,0 +1,1125 @@
+{
+  "version": "2.4.1",
+  "output_mod_dir": "mod",
+  "state_regions_files": {
+    "00_west_europe.txt": 75,
+    "01_south_europe.txt": 64,
+    "02_east_europe.txt": 23,
+    "03_north_africa.txt": 32,
+    "04_subsaharan_africa.txt": 60,
+    "05_north_america.txt": 78,
+    "06_central_america.txt": 15,
+    "07_south_america.txt": 53,
+    "08_middle_east.txt": 40,
+    "09_central_asia.txt": 25,
+    "10_india.txt": 32,
+    "11_east_asia.txt": 63,
+    "12_indonesia.txt": 28,
+    "13_australasia.txt": 9,
+    "14_siberia.txt": 11,
+    "15_russia.txt": 68
+  },
+  "total_land_states_written": 676,
+  "copper_history_floor_patches": {
+    "STATE_CHONGQING": 1,
+    "STATE_NEW_JERSEY": 2,
+    "STATE_PENNSYLVANIA": 5,
+    "STATE_PROVENCE": 1,
+    "STATE_RUHR": 1
+  },
+  "minerals_summary": {
+    "building_bauxite_mine": {
+      "building": "building_bauxite_mine",
+      "unlocking_tech": "bauxite_processing",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.61",
+      "K": 16500.0,
+      "alpha": 0.61,
+      "state_count": 112,
+      "country_count": 53,
+      "total_levels": 16501,
+      "total_discovered": 0,
+      "total_undiscovered": 16501,
+      "top_10_countries": [
+        {
+          "country": "几内亚",
+          "levels": 2080
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 2028
+        },
+        {
+          "country": "巴西",
+          "levels": 1530
+        },
+        {
+          "country": "越南",
+          "levels": 1328
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 1247
+        },
+        {
+          "country": "印度",
+          "levels": 1239
+        },
+        {
+          "country": "牙买加",
+          "levels": 926
+        },
+        {
+          "country": "印度尼西亚",
+          "levels": 739
+        },
+        {
+          "country": "圭亚那",
+          "levels": 627
+        },
+        {
+          "country": "喀麦隆",
+          "levels": 522
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_GUINEA",
+          "name_zh": "几内亚",
+          "country": "几内亚",
+          "levels": 2080,
+          "q_eff": 7800.0
+        },
+        {
+          "state": "STATE_JAMAICA",
+          "name_zh": "牙买加",
+          "country": "牙买加",
+          "levels": 926,
+          "q_eff": 2046.0
+        },
+        {
+          "state": "STATE_QUEENSLAND",
+          "name_zh": "昆士兰",
+          "country": "澳大利亚",
+          "levels": 890,
+          "q_eff": 3100.0
+        },
+        {
+          "state": "STATE_PARA",
+          "name_zh": "帕拉",
+          "country": "巴西",
+          "levels": 856,
+          "q_eff": 3200.0
+        },
+        {
+          "state": "STATE_ANNAM",
+          "name_zh": "安南",
+          "country": "越南",
+          "levels": 851,
+          "q_eff": 2646.0
+        },
+        {
+          "state": "STATE_WESTERN_AUSTRALIA",
+          "name_zh": "西澳大利亚",
+          "country": "澳大利亚",
+          "levels": 651,
+          "q_eff": 1980.0
+        },
+        {
+          "state": "STATE_GUAYANA",
+          "name_zh": "圭亚那",
+          "country": "圭亚那",
+          "levels": 627,
+          "q_eff": 1150.0
+        },
+        {
+          "state": "STATE_ORISSA",
+          "name_zh": "奥里萨",
+          "country": "印度",
+          "levels": 472,
+          "q_eff": 1421.0
+        },
+        {
+          "state": "STATE_NORTHERN_TERRITORY",
+          "name_zh": "北领地",
+          "country": "澳大利亚",
+          "levels": 434,
+          "q_eff": 950.0
+        },
+        {
+          "state": "STATE_WEST_BORNEO",
+          "name_zh": "西婆罗洲",
+          "country": "印度尼西亚",
+          "levels": 410,
+          "q_eff": 931.0
+        }
+      ],
+      "trait_states": {},
+      "csv_file": "datasets/01_bauxite_real_data.csv"
+    },
+    "building_uranium_mine": {
+      "building": "building_uranium_mine",
+      "unlocking_tech": "verrier_modern_physics_tech",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.64",
+      "K": 6000.0,
+      "alpha": 0.64,
+      "state_count": 70,
+      "country_count": 36,
+      "total_levels": 6000,
+      "total_discovered": 0,
+      "total_undiscovered": 6000,
+      "top_10_countries": [
+        {
+          "country": "澳大利亚",
+          "levels": 778
+        },
+        {
+          "country": "加拿大",
+          "levels": 673
+        },
+        {
+          "country": "哈萨克斯坦",
+          "levels": 611
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 471
+        },
+        {
+          "country": "尼日尔",
+          "levels": 324
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 317
+        },
+        {
+          "country": "美国",
+          "levels": 316
+        },
+        {
+          "country": "纳米比亚",
+          "levels": 293
+        },
+        {
+          "country": "南非",
+          "levels": 239
+        },
+        {
+          "country": "乌兹别克斯坦",
+          "levels": 237
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_SYRDARYA",
+          "name_zh": "锡尔河",
+          "country": "哈萨克斯坦",
+          "levels": 378,
+          "q_eff": 874.0
+        },
+        {
+          "state": "STATE_SASKATCHEWAN",
+          "name_zh": "萨斯喀彻温",
+          "country": "加拿大",
+          "levels": 377,
+          "q_eff": 760.0
+        },
+        {
+          "state": "STATE_SOUTH_AUSTRALIA",
+          "name_zh": "南澳大利亚",
+          "country": "澳大利亚",
+          "levels": 347,
+          "q_eff": 962.0
+        },
+        {
+          "state": "STATE_NIGER",
+          "name_zh": "尼日尔",
+          "country": "尼日尔",
+          "levels": 324,
+          "q_eff": 437.0
+        },
+        {
+          "state": "STATE_HEREROLAND",
+          "name_zh": "赫雷罗兰",
+          "country": "纳米比亚",
+          "levels": 225,
+          "q_eff": 352.8
+        },
+        {
+          "state": "STATE_NORTHERN_TERRITORY",
+          "name_zh": "北领地",
+          "country": "澳大利亚",
+          "levels": 221,
+          "q_eff": 340.0
+        },
+        {
+          "state": "STATE_UZBEKIA",
+          "name_zh": "乌兹别克",
+          "country": "乌兹别克斯坦",
+          "levels": 215,
+          "q_eff": 247.0
+        },
+        {
+          "state": "STATE_SAXONY",
+          "name_zh": "萨克森",
+          "country": "德国",
+          "levels": 215,
+          "q_eff": 211.2
+        },
+        {
+          "state": "STATE_CHERSON",
+          "name_zh": "敖德萨",
+          "country": "乌克兰",
+          "levels": 180,
+          "q_eff": 171.6
+        },
+        {
+          "state": "STATE_TRANS_BAIKAL",
+          "name_zh": "赤塔",
+          "country": "俄罗斯",
+          "levels": 177,
+          "q_eff": 306.0
+        }
+      ],
+      "trait_states": {},
+      "csv_file": "datasets/02_uranium_real_data.csv"
+    },
+    "building_rare_earths_mine": {
+      "building": "building_rare_earths_mine",
+      "unlocking_tech": "rare_earths",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.57",
+      "K": 20000.0,
+      "alpha": 0.57,
+      "state_count": 85,
+      "country_count": 32,
+      "total_levels": 20003,
+      "total_discovered": 0,
+      "total_undiscovered": 20003,
+      "top_10_countries": [
+        {
+          "country": "中华人民共和国",
+          "levels": 6602
+        },
+        {
+          "country": "巴西",
+          "levels": 3216
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 1835
+        },
+        {
+          "country": "印度",
+          "levels": 1763
+        },
+        {
+          "country": "越南",
+          "levels": 1348
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 1087
+        },
+        {
+          "country": "美国",
+          "levels": 638
+        },
+        {
+          "country": "缅甸",
+          "levels": 464
+        },
+        {
+          "country": "格陵兰",
+          "levels": 388
+        },
+        {
+          "country": "马来西亚",
+          "levels": 379
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_HINGGAN",
+          "name_zh": "内蒙古",
+          "country": "中华人民共和国",
+          "levels": 2373,
+          "q_eff": 26.6
+        },
+        {
+          "state": "STATE_TONKIN",
+          "name_zh": "东京",
+          "country": "越南",
+          "levels": 1292,
+          "q_eff": 3.26
+        },
+        {
+          "state": "STATE_MINAS_GERAIS",
+          "name_zh": "米纳斯吉拉斯",
+          "country": "巴西",
+          "levels": 1202,
+          "q_eff": 6.17
+        },
+        {
+          "state": "STATE_WESTERN_AUSTRALIA",
+          "name_zh": "西澳大利亚",
+          "country": "澳大利亚",
+          "levels": 1045,
+          "q_eff": 3.8
+        },
+        {
+          "state": "STATE_GOIAS",
+          "name_zh": "戈亚斯",
+          "country": "巴西",
+          "levels": 932,
+          "q_eff": 4.27
+        },
+        {
+          "state": "STATE_SICHUAN",
+          "name_zh": "四川",
+          "country": "中华人民共和国",
+          "levels": 815,
+          "q_eff": 4.56
+        },
+        {
+          "state": "STATE_JIANGXI",
+          "name_zh": "江西",
+          "country": "中华人民共和国",
+          "levels": 714,
+          "q_eff": 3.12
+        },
+        {
+          "state": "STATE_ALXA",
+          "name_zh": "阿拉善",
+          "country": "中华人民共和国",
+          "levels": 670,
+          "q_eff": 2.94
+        },
+        {
+          "state": "STATE_ORISSA",
+          "name_zh": "奥里萨",
+          "country": "印度",
+          "levels": 649,
+          "q_eff": 2.26
+        },
+        {
+          "state": "STATE_KOLA",
+          "name_zh": "科拉",
+          "country": "俄罗斯",
+          "levels": 627,
+          "q_eff": 1.78
+        }
+      ],
+      "trait_states": {},
+      "csv_file": "datasets/03_rare_earths_real_data.csv"
+    },
+    "building_natural_gas_rig": {
+      "building": "building_natural_gas_rig",
+      "unlocking_tech": "natural_gas_extraction",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.61",
+      "K": 30000.0,
+      "alpha": 0.61,
+      "state_count": 153,
+      "country_count": 60,
+      "total_levels": 30001,
+      "total_discovered": 0,
+      "total_undiscovered": 30001,
+      "top_10_countries": [
+        {
+          "country": "俄罗斯",
+          "levels": 4200
+        },
+        {
+          "country": "美国",
+          "levels": 3396
+        },
+        {
+          "country": "伊朗",
+          "levels": 3051
+        },
+        {
+          "country": "阿拉伯联合酋长国",
+          "levels": 2436
+        },
+        {
+          "country": "土库曼斯坦",
+          "levels": 1666
+        },
+        {
+          "country": "沙特阿拉伯",
+          "levels": 1322
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 978
+        },
+        {
+          "country": "尼日利亚",
+          "levels": 957
+        },
+        {
+          "country": "委内瑞拉",
+          "levels": 934
+        },
+        {
+          "country": "阿尔及利亚",
+          "levels": 914
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_ABU_DHABI",
+          "name_zh": "特鲁西尔海岸",
+          "country": "阿拉伯联合酋长国",
+          "levels": 2436,
+          "q_eff": 25.58
+        },
+        {
+          "state": "STATE_FARS",
+          "name_zh": "法尔斯",
+          "country": "伊朗",
+          "levels": 1287,
+          "q_eff": 16.1
+        },
+        {
+          "state": "STATE_OB",
+          "name_zh": "鄂毕",
+          "country": "俄罗斯",
+          "levels": 1265,
+          "q_eff": 25.65
+        },
+        {
+          "state": "STATE_NEJD",
+          "name_zh": "内志",
+          "country": "沙特阿拉伯",
+          "levels": 1260,
+          "q_eff": 9.21
+        },
+        {
+          "state": "STATE_MERZ",
+          "name_zh": "梅尔夫",
+          "country": "土库曼斯坦",
+          "levels": 1167,
+          "q_eff": 10.53
+        },
+        {
+          "state": "STATE_NIGER_DELTA",
+          "name_zh": "尼日尔河三角洲",
+          "country": "尼日利亚",
+          "levels": 957,
+          "q_eff": 5.43
+        },
+        {
+          "state": "STATE_LARISTAN",
+          "name_zh": "霍尔木兹",
+          "country": "伊朗",
+          "levels": 942,
+          "q_eff": 9.66
+        },
+        {
+          "state": "STATE_TEXAS",
+          "name_zh": "得克萨斯",
+          "country": "美国",
+          "levels": 696,
+          "q_eff": 8.33
+        },
+        {
+          "state": "STATE_EAST_SAHARA",
+          "name_zh": "东撒哈拉",
+          "country": "阿尔及利亚",
+          "levels": 693,
+          "q_eff": 4.12
+        },
+        {
+          "state": "STATE_FRIESLAND",
+          "name_zh": "弗里斯兰",
+          "country": "荷兰",
+          "levels": 665,
+          "q_eff": 2.8
+        }
+      ],
+      "trait_states": {},
+      "csv_file": "datasets/04_natural_gas_real_data.csv"
+    },
+    "building_commonores_mine": {
+      "building": "building_commonores_mine",
+      "unlocking_tech": "shaft_mining",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.66",
+      "K": 30000.0,
+      "alpha": 0.66,
+      "state_count": 195,
+      "country_count": 79,
+      "total_levels": 29994,
+      "total_discovered": 6826,
+      "total_undiscovered": 23168,
+      "top_10_countries": [
+        {
+          "country": "印度尼西亚",
+          "levels": 3104
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 3077
+        },
+        {
+          "country": "中华人民共和国",
+          "levels": 2644
+        },
+        {
+          "country": "南非",
+          "levels": 2333
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 1691
+        },
+        {
+          "country": "巴西",
+          "levels": 1400
+        },
+        {
+          "country": "刚果民主共和国",
+          "levels": 1359
+        },
+        {
+          "country": "哈萨克斯坦",
+          "levels": 1315
+        },
+        {
+          "country": "加拿大",
+          "levels": 866
+        },
+        {
+          "country": "新喀里多尼亚",
+          "levels": 864
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_CELEBES",
+          "name_zh": "西里伯斯",
+          "country": "印度尼西亚",
+          "levels": 1154,
+          "q_eff": 87.4
+        },
+        {
+          "state": "STATE_NORTHERN_CAPE",
+          "name_zh": "北开普",
+          "country": "南非",
+          "levels": 1150,
+          "q_eff": 68.0
+        },
+        {
+          "state": "STATE_KATANGA",
+          "name_zh": "加丹加",
+          "country": "刚果民主共和国",
+          "levels": 1131,
+          "q_eff": 64.68
+        },
+        {
+          "state": "STATE_TRANSVAAL",
+          "name_zh": "德兰士瓦",
+          "country": "南非",
+          "levels": 1124,
+          "q_eff": 64.0
+        },
+        {
+          "state": "STATE_AKTOBE",
+          "name_zh": "阿克托别",
+          "country": "哈萨克斯坦",
+          "levels": 925,
+          "q_eff": 46.0
+        },
+        {
+          "state": "STATE_KANAK",
+          "name_zh": "卡纳克",
+          "country": "新喀里多尼亚",
+          "levels": 864,
+          "q_eff": 33.32
+        },
+        {
+          "state": "STATE_QUEENSLAND",
+          "name_zh": "昆士兰",
+          "country": "澳大利亚",
+          "levels": 833,
+          "q_eff": 54.88
+        },
+        {
+          "state": "STATE_NORTHERN_TERRITORY",
+          "name_zh": "北领地",
+          "country": "澳大利亚",
+          "levels": 815,
+          "q_eff": 48.0
+        },
+        {
+          "state": "STATE_MOLUCCAS",
+          "name_zh": "摩鹿加",
+          "country": "印度尼西亚",
+          "levels": 810,
+          "q_eff": 53.2
+        },
+        {
+          "state": "STATE_SOUTH_SUMATRA",
+          "name_zh": "南苏门答腊",
+          "country": "印度尼西亚",
+          "levels": 752,
+          "q_eff": 44.0
+        }
+      ],
+      "trait_states": {},
+      "csv_file": "datasets/05_commonores_real_data.csv"
+    },
+    "building_advancedores_mine": {
+      "building": "building_advancedores_mine",
+      "unlocking_tech": "quartz_glass",
+      "formula": "R_state = K * (0.70 * Pool_country_share + 0.30 * State_standalone_share), alpha=0.6",
+      "K": 38000.0,
+      "alpha": 0.6,
+      "state_count": 148,
+      "country_count": 58,
+      "total_levels": 38001,
+      "total_discovered": 0,
+      "total_undiscovered": 38001,
+      "top_10_countries": [
+        {
+          "country": "中华人民共和国",
+          "levels": 6129
+        },
+        {
+          "country": "澳大利亚",
+          "levels": 4784
+        },
+        {
+          "country": "巴西",
+          "levels": 3211
+        },
+        {
+          "country": "俄罗斯",
+          "levels": 2888
+        },
+        {
+          "country": "智利",
+          "levels": 2848
+        },
+        {
+          "country": "美国",
+          "levels": 2430
+        },
+        {
+          "country": "阿根廷",
+          "levels": 1921
+        },
+        {
+          "country": "加拿大",
+          "levels": 1440
+        },
+        {
+          "country": "南非",
+          "levels": 1206
+        },
+        {
+          "country": "莫桑比克",
+          "levels": 815
+        }
+      ],
+      "top_10_states": [
+        {
+          "state": "STATE_WESTERN_AUSTRALIA",
+          "name_zh": "西澳大利亚",
+          "country": "澳大利亚",
+          "levels": 2403,
+          "q_eff": 128.0
+        },
+        {
+          "state": "STATE_ANTOFAGASTA",
+          "name_zh": "安托法加斯塔",
+          "country": "智利",
+          "levels": 2350,
+          "q_eff": 84.0
+        },
+        {
+          "state": "STATE_MINAS_GERAIS",
+          "name_zh": "米纳斯吉拉斯",
+          "country": "巴西",
+          "levels": 1857,
+          "q_eff": 74.0
+        },
+        {
+          "state": "STATE_JUJUY",
+          "name_zh": "胡胡伊",
+          "country": "阿根廷",
+          "levels": 1278,
+          "q_eff": 32.64
+        },
+        {
+          "state": "STATE_NORTHERN_MANCHURIA",
+          "name_zh": "黑龙江南部",
+          "country": "中华人民共和国",
+          "levels": 1206,
+          "q_eff": 58.0
+        },
+        {
+          "state": "STATE_QUEENSLAND",
+          "name_zh": "昆士兰",
+          "country": "澳大利亚",
+          "levels": 1012,
+          "q_eff": 32.3
+        },
+        {
+          "state": "STATE_URAL",
+          "name_zh": "乌拉尔",
+          "country": "俄罗斯",
+          "levels": 937,
+          "q_eff": 35.72
+        },
+        {
+          "state": "STATE_JIANGXI",
+          "name_zh": "江西",
+          "country": "中华人民共和国",
+          "levels": 904,
+          "q_eff": 44.0
+        },
+        {
+          "state": "STATE_HUNAN",
+          "name_zh": "湖南",
+          "country": "中华人民共和国",
+          "levels": 883,
+          "q_eff": 38.0
+        },
+        {
+          "state": "STATE_NEVADA",
+          "name_zh": "内华达",
+          "country": "美国",
+          "levels": 834,
+          "q_eff": 31.28
+        }
+      ],
+      "trait_states": {},
+      "csv_file": "datasets/06_advancedores_real_data.csv"
+    }
+  },
+  "freshwater_summary": {
+    "building": "building_water_plant",
+    "unlocking_tech": "enclosure",
+    "formula": "R_water_state = 9.0972 * (((W_local + W_lake + W_river) * E_ice)^0.4) * A_util",
+    "K": 9.09725,
+    "alpha": 0.4,
+    "global_target": 32000,
+    "state_count": 676,
+    "country_count": 161,
+    "total_levels": 32009,
+    "top_10_countries": [
+      {
+        "country": "俄罗斯",
+        "levels": 3002
+      },
+      {
+        "country": "美国",
+        "levels": 2616
+      },
+      {
+        "country": "中华人民共和国",
+        "levels": 2157
+      },
+      {
+        "country": "巴西",
+        "levels": 1597
+      },
+      {
+        "country": "印度",
+        "levels": 1350
+      },
+      {
+        "country": "印度尼西亚",
+        "levels": 857
+      },
+      {
+        "country": "加拿大",
+        "levels": 815
+      },
+      {
+        "country": "法国",
+        "levels": 756
+      },
+      {
+        "country": "德国",
+        "levels": 645
+      },
+      {
+        "country": "阿根廷",
+        "levels": 565
+      }
+    ],
+    "top_10_states": [
+      {
+        "state": "STATE_AMAZONAS",
+        "name_zh": "亚马逊",
+        "country": "巴西",
+        "levels": 184,
+        "w_eff_km3": 1967.046
+      },
+      {
+        "state": "STATE_PARA",
+        "name_zh": "帕拉",
+        "country": "巴西",
+        "levels": 168,
+        "w_eff_km3": 1569.04
+      },
+      {
+        "state": "STATE_GUAVIARE",
+        "name_zh": "瓜维亚雷",
+        "country": "哥伦比亚",
+        "levels": 141,
+        "w_eff_km3": 1016.649
+      },
+      {
+        "state": "STATE_MATO_GROSSO",
+        "name_zh": "马托格罗索",
+        "country": "巴西",
+        "levels": 134,
+        "w_eff_km3": 881.425
+      },
+      {
+        "state": "STATE_CONGO",
+        "name_zh": "刚果",
+        "country": "刚果共和国",
+        "levels": 126,
+        "w_eff_km3": 688.607
+      },
+      {
+        "state": "STATE_PASTAZA",
+        "name_zh": "帕斯塔萨",
+        "country": "秘鲁",
+        "levels": 123,
+        "w_eff_km3": 719.826
+      },
+      {
+        "state": "STATE_BOLIVAR",
+        "name_zh": "玻利瓦尔",
+        "country": "委内瑞拉",
+        "levels": 122,
+        "w_eff_km3": 644.461
+      },
+      {
+        "state": "STATE_EASTERN_NEW_GUINEA",
+        "name_zh": "东新几内亚",
+        "country": "巴布亚新几内亚",
+        "levels": 117,
+        "w_eff_km3": 599.407
+      },
+      {
+        "state": "STATE_CONGO_ORIENTALE",
+        "name_zh": "卢阿拉巴",
+        "country": "刚果民主共和国",
+        "levels": 117,
+        "w_eff_km3": 587.906
+      },
+      {
+        "state": "STATE_EAST_BENGAL",
+        "name_zh": "东孟加拉",
+        "country": "孟加拉国",
+        "levels": 115,
+        "w_eff_km3": 436.774
+      }
+    ],
+    "hydroelectric_states": [
+      "STATE_ALASKA",
+      "STATE_ALTAI",
+      "STATE_AMHARA",
+      "STATE_ANNAM",
+      "STATE_ANTIOQUIA",
+      "STATE_ARAUCANIA",
+      "STATE_ARMENIA",
+      "STATE_ASSAM",
+      "STATE_AUSTRIA",
+      "STATE_AZERBAIJAN",
+      "STATE_BAS_CONGO",
+      "STATE_BAVARIA",
+      "STATE_BOSNIA",
+      "STATE_BRITISH_COLUMBIA",
+      "STATE_CAJAMARCA",
+      "STATE_CALIFORNIA",
+      "STATE_CAMBODIA",
+      "STATE_CAUCA",
+      "STATE_CHELYABINSK",
+      "STATE_CHIANG_MAI",
+      "STATE_CHIAPAS",
+      "STATE_CHONGQING",
+      "STATE_CONGO",
+      "STATE_CUNDINAMARCA",
+      "STATE_DAGESTAN",
+      "STATE_DALMATIA",
+      "STATE_EASTERN_HIMALAYAS",
+      "STATE_EASTERN_HUBEI",
+      "STATE_EASTERN_NEW_GUINEA",
+      "STATE_EASTERN_NORWAY",
+      "STATE_EAST_BORNEO",
+      "STATE_EAST_SWITZERLAND",
+      "STATE_ECUADOR",
+      "STATE_ERZURUM",
+      "STATE_FUJIAN",
+      "STATE_GREATER_CAUCASUS",
+      "STATE_GUANGXI",
+      "STATE_GUAYANA",
+      "STATE_GUERRERO",
+      "STATE_GUIZHOU",
+      "STATE_HIGHLANDS",
+      "STATE_HIMALAYAS",
+      "STATE_HUNAN",
+      "STATE_ICELAND",
+      "STATE_IRKUTSK",
+      "STATE_KACHIN",
+      "STATE_KARS",
+      "STATE_KASHMIR",
+      "STATE_KASTAMONU",
+      "STATE_KATANGA",
+      "STATE_KRASNOYARSK",
+      "STATE_KYUSHU",
+      "STATE_LAOS",
+      "STATE_LA_PAZ",
+      "STATE_LOMBARDY",
+      "STATE_LOS_RIOS",
+      "STATE_LUZON",
+      "STATE_MACEDONIA",
+      "STATE_MANDALAY",
+      "STATE_MEKONG",
+      "STATE_MINAS_GERAIS",
+      "STATE_MINDANAO",
+      "STATE_MOCAMBIQUE",
+      "STATE_MONTENEGRO",
+      "STATE_MYSORE",
+      "STATE_NEWFOUNDLAND",
+      "STATE_NEW_SOUTH_WALES",
+      "STATE_NEW_YORK",
+      "STATE_NORRLAND",
+      "STATE_NORTHERN_NORWAY",
+      "STATE_NORTH_BORNEO",
+      "STATE_NORTH_ISLAND",
+      "STATE_OAXACA",
+      "STATE_ONTARIO",
+      "STATE_OREGON",
+      "STATE_OROMIA",
+      "STATE_PARANA",
+      "STATE_PATAGONIA",
+      "STATE_PERM",
+      "STATE_PIEDMONT",
+      "STATE_QUEBEC",
+      "STATE_RIO_GRANDE_DO_SUL",
+      "STATE_SANTA_CATARINA",
+      "STATE_SHAN_STATES",
+      "STATE_SHIKOKU",
+      "STATE_SICHUAN",
+      "STATE_SLOVENIA",
+      "STATE_SOUTH_ISLAND",
+      "STATE_SOUTH_TYROL",
+      "STATE_STYRIA",
+      "STATE_TANGANYIKA",
+      "STATE_TASMANIA",
+      "STATE_TENASSERIM",
+      "STATE_TENNESSEE",
+      "STATE_TOHOKU",
+      "STATE_TOKAI",
+      "STATE_TONKIN",
+      "STATE_TRABZON",
+      "STATE_TRAVANCORE",
+      "STATE_TYROL",
+      "STATE_UFA",
+      "STATE_UGANDA",
+      "STATE_URAL",
+      "STATE_VERACRUZ",
+      "STATE_WASHINGTON",
+      "STATE_WESTERN_HUBEI",
+      "STATE_WESTERN_NEW_GUINEA",
+      "STATE_WESTERN_NORWAY",
+      "STATE_WESTERN_SERBIA",
+      "STATE_WEST_BORNEO",
+      "STATE_WEST_SWITZERLAND",
+      "STATE_WEST_VIRGINIA",
+      "STATE_YUNNAN",
+      "STATE_ZAMBEZIA",
+      "STATE_ZAMBIA",
+      "STATE_ZHEJIANG"
+    ],
+    "csv_file": "datasets/07_freshwater_real_data.csv"
+  },
+  "resource_creation_overrides": {
+    "total_overridden_effects": 34,
+    "emptied_effects": 34,
+    "trait_only_effects": 0
+  },
+  "defines_merged_from_real_resources": {
+    "NEconomy": [
+      "MIN_POPS_PER_PROFESSION"
+    ],
+    "NPops": [
+      "WORKING_ADULT_RATIO_BASE",
+      "DEPENDENT_CONSUMPTION_RATIO",
+      "WORKING_ADULT_RATIO_SKEW_MAXIMUM",
+      "CULTURAL_COMMUNITY_MAX_PER_MONTH_CHANCE",
+      "MARKET_MIGRATION_PER_WEEK_FACTOR",
+      "MARKET_MIGRATION_PER_WEEK_PER_TOTAL_POPULATION",
+      "MIGRATION_MAX_PER_STATE_BASE",
+      "MIGRATION_MAX_PER_STATE_INFRASTRUCTURE",
+      "MARKET_MIGRATION_MIN_DIFFERENCE_IN_MIGRATION_ATTRACTION_TO_MOVE"
+    ],
+    "NMilitary": [
+      "BOMBARDMENT_BUILDING_DAMAGE_BASE_CHANCE",
+      "BLOCKADE_WORLD_MARKET_ACCESS_IMPACT_SCALING",
+      "BLOCKADE_SHIPPING_LANE_IMPACT_SCALING"
+    ]
+  },
+  "game_rule_files": [
+    "common/game_rules/ztr_rr_game_rules.txt",
+    "common/static_modifiers/ztr_rr_modifiers.txt",
+    "common/scripted_effects/ztr_rr_game_rule_effects.txt",
+    "common/on_actions/ztr_rr_on_actions.txt"
+  ],
+  "renewable_traits_fixed_count": 33,
+  "renewable_traits_fixed": [
+    "state_trait_sahara_desert",
+    "state_trait_gobi_desert",
+    "state_trait_arabian_desert",
+    "state_trait_australian_desert",
+    "state_trait_taklamakan_desert",
+    "state_trait_the_great_basin_desert",
+    "state_trait_the_great_plains",
+    "state_trait_sahel",
+    "state_trait_canales_patagonicos",
+    "state_trait_western_steppe",
+    "state_trait_eastern_steppe",
+    "state_trait_pampas",
+    "state_trait_canadian_prairies",
+    "state_trait_anatolia_plateau",
+    "state_trait_atlas_mountains",
+    "state_trait_scottish_highlands",
+    "state_trait_pannonian_plain",
+    "state_trait_great_dividing_range",
+    "state_trait_oresund",
+    "state_trait_mesopotamian_floodplain",
+    "state_trait_black_forest",
+    "state_trait_northern_california_coastal_forests",
+    "state_trait_tasmanian_rainforest",
+    "state_trait_indochinese_forest",
+    "state_trait_amazon_rainforest_level_2",
+    "state_trait_scandinavian_forests",
+    "state_trait_russian_forest",
+    "state_trait_siberian_terrain",
+    "state_trait_northern_canadian_terrain",
+    "state_trait_amazon_rainforest_level_1",
+    "state_trait_congo_forest",
+    "state_trait_amazon_rainforest",
+    "state_trait_borneo_rainforest"
+  ],
+  "localization_files": [
+    "localization/simp_chinese/ztr_rr_discovered_resources_l_simp_chinese.yml",
+    "localization/english/ztr_rr_discovered_resources_l_english.yml",
+    "localization/braz_por/ztr_rr_discovered_resources_l_braz_por.yml",
+    "localization/french/ztr_rr_discovered_resources_l_french.yml",
+    "localization/german/ztr_rr_discovered_resources_l_german.yml",
+    "localization/japanese/ztr_rr_discovered_resources_l_japanese.yml",
+    "localization/korean/ztr_rr_discovered_resources_l_korean.yml",
+    "localization/polish/ztr_rr_discovered_resources_l_polish.yml",
+    "localization/russian/ztr_rr_discovered_resources_l_russian.yml",
+    "localization/spanish/ztr_rr_discovered_resources_l_spanish.yml",
+    "localization/turkish/ztr_rr_discovered_resources_l_turkish.yml"
+  ]
+}

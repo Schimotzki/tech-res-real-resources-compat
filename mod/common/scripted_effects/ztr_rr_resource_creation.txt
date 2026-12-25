@@ -1,0 +1,38 @@
+﻿# Tech & Res x 真实资源储量&耕地 兼容补丁：覆写动态储量注入脚本
+# 说明：所有矿产与水厂上限已按《真实资源》非线性地质/水文模型重算并写入 map_data/state_regions/*.txt，
+# 品质、开采条件与规模差异已完整折算入储量上限及 Vic3 规模经济，v2.2 起彻底移除冗余矿产富矿特质。
+
+REPLACE_OR_CREATE:add_arid_water_deposits = { }
+REPLACE_OR_CREATE:add_normal_water_deposits = { }
+REPLACE_OR_CREATE:add_humid_water_deposits = { }
+REPLACE_OR_CREATE:add_very_humid_water_deposits = { }
+REPLACE_OR_CREATE:add_hydroelectric_water_deposits = { }
+REPLACE_OR_CREATE:copper_nano_add_deposits = { }
+REPLACE_OR_CREATE:copper_small_add_deposits = { }
+REPLACE_OR_CREATE:copper_medium_add_deposits = { }
+REPLACE_OR_CREATE:copper_big_add_deposits = { }
+REPLACE_OR_CREATE:copper_huge_add_deposits = { }
+REPLACE_OR_CREATE:bauxite_nano_add_deposits = { }
+REPLACE_OR_CREATE:bauxite_small_add_deposits = { }
+REPLACE_OR_CREATE:bauxite_medium_add_deposits = { }
+REPLACE_OR_CREATE:bauxite_big_add_deposits = { }
+REPLACE_OR_CREATE:bauxite_huge_add_deposits = { }
+REPLACE_OR_CREATE:commonores_nano_add_deposits = { }
+REPLACE_OR_CREATE:commonores_small_add_deposits = { }
+REPLACE_OR_CREATE:commonores_medium_add_deposits = { }
+REPLACE_OR_CREATE:commonores_big_add_deposits = { }
+REPLACE_OR_CREATE:commonores_huge_add_deposits = { }
+REPLACE_OR_CREATE:advancedores_nano_add_deposits = { }
+REPLACE_OR_CREATE:advancedores_small_add_deposits = { }
+REPLACE_OR_CREATE:advancedores_medium_add_deposits = { }
+REPLACE_OR_CREATE:advancedores_big_add_deposits = { }
+REPLACE_OR_CREATE:gas_small_add_deposits = { }
+REPLACE_OR_CREATE:gas_medium_add_deposits = { }
+REPLACE_OR_CREATE:gas_big_add_deposits = { }
+REPLACE_OR_CREATE:gas_huge_add_deposits = { }
+REPLACE_OR_CREATE:rare_earths_small_add_deposits = { }
+REPLACE_OR_CREATE:rare_earths_medium_add_deposits = { }
+REPLACE_OR_CREATE:rare_earths_big_add_deposits = { }
+REPLACE_OR_CREATE:good_uranium_small_add_deposits = { }
+REPLACE_OR_CREATE:good_uranium_medium_add_deposits = { }
+REPLACE_OR_CREATE:good_uranium_big_add_deposits = { }

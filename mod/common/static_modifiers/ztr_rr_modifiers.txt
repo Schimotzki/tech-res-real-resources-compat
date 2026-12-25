@@ -1,0 +1,8 @@
+﻿# Tech & Res x 真实资源储量&耕地 兼容补丁（v2.4.1）：矿产飞地移民倾斜修正
+
+ztr_rr_mineral_enclave_migration_mod = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	state_migration_pull_add = 25
+	state_migration_pull_mult = 0.50
+	state_migration_pull_unincorporated_mult = 0.50
+}

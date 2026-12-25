@@ -1,0 +1,20 @@
+# Large 8K map renders & >100MB bundle archives (distributed via GitHub Releases & vic3database.org)
+datasets/PNG文件/
+datasets/*.zip
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+*~
