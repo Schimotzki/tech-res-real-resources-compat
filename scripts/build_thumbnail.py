@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import base64
 import io
+import math
 import os
 import shutil
 import subprocess
@@ -302,6 +303,406 @@ def font_face_css(a: dict[str, str]) -> str:
   .ml-sep { color: #6d7570; margin: 0 6px; font-family: 'EdSub', Georgia, serif; }"""
     )
     return "\n".join(blocks)
+
+
+def build_gear_atom_svg() -> str:
+    """用严格三角函数生成左侧「半齿轮 × 原子轨道」纯矢量几何徽标（零手抖、零 AI 味）。"""
+    cx, cy = 120.0, 120.0
+    r_out = 90.0
+    r_root = 70.0
+    r_inner = 45.0
+    # 5 颗清晰工业轮齿分布在左半圆（100° 到 260°）
+    n_teeth = 5
+    angles = [108.0 + i * 36.0 for i in range(n_teeth)]
+    pts: list[tuple[float, float]] = []
+
+    def polar(r: float, deg: float) -> tuple[float, float]:
+        rad = math.radians(deg)
+        return cx + r * math.cos(rad), cy + r * math.sin(rad)
+
+    # 起点在顶部正中略左 (92°)
+    pts.append(polar(r_root, 92.0))
+    for ang in angles:
+        pts.append(polar(r_root, ang - 10.5))
+        pts.append(polar(r_out, ang - 6.8))
+        pts.append(polar(r_out, ang + 6.8))
+        pts.append(polar(r_root, ang + 10.5))
+    pts.append(polar(r_root, 268.0))
+
+    gear_d = "M " + " L ".join(f"{x:.2f},{y:.2f}" for x, y in pts)
+    top_in = polar(r_inner, 92.0)
+    bot_in = polar(r_inner, 268.0)
+    inner_arc = f"M {top_in[0]:.2f},{top_in[1]:.2f} A {r_inner:.2f},{r_inner:.2f} 0 0,0 {bot_in[0]:.2f},{bot_in[1]:.2f}"
+
+    return f"""<svg viewBox="0 0 240 240" width="246" height="246" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <g stroke="#d2c396" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="{gear_d}" />
+    <path d="{inner_arc}" />
+    <line x1="{pts[0][0]:.2f}" y1="{pts[0][1]:.2f}" x2="{top_in[0]:.2f}" y2="{top_in[1]:.2f}" />
+    <line x1="{pts[-1][0]:.2f}" y1="{pts[-1][1]:.2f}" x2="{bot_in[0]:.2f}" y2="{bot_in[1]:.2f}" />
+  </g>
+  <!-- 深钢蓝避让底描边：让原子双轨在交汇处利落浮于齿轮之上 -->
+  <g stroke="#213140" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(-38 136 120)" />
+    <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(38 136 120)" />
+  </g>
+  <g stroke="#e6d6a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(-38 136 120)" />
+    <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(38 136 120)" />
+    <circle cx="136" cy="120" r="14" fill="#1e2d3b" stroke="#f0dfb0" stroke-width="5" />
+    <circle cx="192" cy="76" r="6" fill="#f0dfb0" stroke="none" />
+    <circle cx="192" cy="164" r="6" fill="#f0dfb0" stroke="none" />
+  </g>
+</svg>"""
+
+
+def build_globe_pickaxe_svg() -> str:
+    """用严格几何路径生成右侧「经纬地球 × 矿镐麦穗」纯矢量几何徽标（零 AI 味）。"""
+    return """<svg viewBox="0 0 240 240" width="246" height="246" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <clipPath id="globe-clip">
+      <circle cx="112" cy="112" r="82" />
+    </clipPath>
+    <mask id="globe-cutout">
+      <rect width="240" height="240" fill="white" />
+      <circle cx="166" cy="166" r="50" fill="black" />
+    </mask>
+  </defs>
+  <!-- 经纬地球本体（右下角干净避让前景矿镐与麦穗） -->
+  <g mask="url(#globe-cutout)" stroke="#d2c396" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="112" cy="112" r="82" />
+    <g clip-path="url(#globe-clip)">
+      <ellipse cx="112" cy="112" rx="40" ry="82" />
+      <line x1="112" y1="30" x2="112" y2="194" />
+      <line x1="30" y1="112" x2="194" y2="112" />
+      <path d="M 40,72 Q 112,90 184,72" />
+      <path d="M 40,152 Q 112,134 184,152" />
+    </g>
+  </g>
+  <!-- 右下前景：交叉矿镐 + 麦穗（带深墨绿交错避让描边，层次利落） -->
+  <g transform="translate(4,4)">
+    <g stroke="#f0dfb0" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+      <!-- 矿镐柄与弯头 -->
+      <line x1="138" y1="138" x2="198" y2="198" />
+      <path d="M 122,160 Q 134,132 162,122" stroke-width="6" />
+    </g>
+    <!-- 麦穗底描边，让麦穗清晰叠在矿镐柄前方 -->
+    <line x1="132" y1="196" x2="196" y2="132" stroke="#183427" stroke-width="11" stroke-linecap="round" />
+    <g stroke="#f0dfb0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="132" y1="196" x2="196" y2="132" />
+      <path d="M 164,164 C 154,154 156,144 166,144 C 166,154 174,154 164,164 Z" fill="#183427" stroke-width="4" />
+      <path d="M 176,152 C 166,142 168,132 178,132 C 178,142 186,142 176,152 Z" fill="#183427" stroke-width="4" />
+      <path d="M 164,164 C 174,174 184,172 184,162 C 174,162 174,154 164,164 Z" fill="#183427" stroke-width="4" />
+      <path d="M 176,152 C 186,162 196,160 196,150 C 186,150 186,142 176,152 Z" fill="#183427" stroke-width="4" />
+      <path d="M 196,132 C 190,124 198,118 206,122 C 204,130 202,134 196,132 Z" fill="#f0dfb0" stroke-width="3" />
+    </g>
+  </g>
+</svg>"""
+
+
+def build_icon_thumbnail_html(a: dict[str, str]) -> str:
+    """生成 4:3 纯矢量双分屏扁平主封面（兼顾 1:1 居中安全区与极小列表缩略图 0.2s 识别度）。"""
+    gear_svg = build_gear_atom_svg()
+    globe_svg = build_globe_pickaxe_svg()
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  {font_face_css(a)}
+
+  * {{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }}
+
+  html, body {{
+    width: {THUMB_W}px;
+    height: {THUMB_H}px;
+    overflow: hidden;
+    background: #13171b;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }}
+
+  .canvas {{
+    position: relative;
+    width: {THUMB_W}px;
+    height: {THUMB_H}px;
+    overflow: hidden;
+  }}
+
+  /* 上半双分屏底色（全宽 4:3，左深钢蓝 × 右深墨绿） */
+  .split-left {{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 600px;
+    height: 642px;
+    background: linear-gradient(180deg, #253747 0%, #1c2a37 100%);
+  }}
+
+  .split-right {{
+    position: absolute;
+    left: 600px;
+    top: 0;
+    width: 600px;
+    height: 642px;
+    background: linear-gradient(180deg, #1d3c2e 0%, #142b21 100%);
+  }}
+
+  /* 居中 1:1 安全区精装细金框（在 4:3 下与左右边缘留出舒展边距，1:1 下自带对称边框） */
+  .vert-divider {{
+    position: absolute;
+    left: 598.75px;
+    top: 0;
+    width: 2.5px;
+    height: 642px;
+    background: #bab086;
+    z-index: 15;
+  }}
+
+  .horiz-divider {{
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 642px;
+    height: 2.5px;
+    background: #bab086;
+    z-index: 30;
+  }}
+
+  /* 左半主体：居中于 1:1 左半 [150, 600] 的几何中心 x=375 */
+  .side-col {{
+    position: absolute;
+    top: 0;
+    height: 642px;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding-top: 12px;
+    z-index: 10;
+  }}
+
+  .side-col.is-left {{
+    left: 150px;
+  }}
+
+  .side-col.is-right {{
+    left: 600px;
+  }}
+
+  .emblem-wrap {{
+    width: 244px;
+    height: 244px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.36));
+  }}
+
+  .mod-label {{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }}
+
+  .mod-line-1 {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: 5px;
+    color: #f3ecda;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.42);
+    white-space: nowrap;
+  }}
+
+  .mod-line-2 {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 1;
+    letter-spacing: 4.5px;
+    color: #e6dbb8;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.42);
+    white-space: nowrap;
+  }}
+
+  /* 正中 × 圆形徽章（精准落在竖线与双行标题水平中线上） */
+  .cross-badge {{
+    position: absolute;
+    left: 560px;
+    top: 432px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #14191f;
+    border: 2.5px solid #bab086;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 25;
+  }}
+
+  /* 下半炭黑品牌底栏 */
+  .bottom-band {{
+    position: absolute;
+    left: 0;
+    top: 642px;
+    width: {THUMB_W}px;
+    height: 258px;
+    background: linear-gradient(180deg, #13171b 0%, #171c22 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    z-index: 20;
+  }}
+
+  .brand-row {{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }}
+
+  .brand-logo {{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    transform: translateY(2px);
+    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.5));
+  }}
+
+  .brand-title {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 74px;
+    line-height: 1;
+    letter-spacing: 6px;
+    color: #f3ecda;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+    white-space: nowrap;
+  }}
+
+  .brand-accent {{
+    color: #f7e4a8;
+  }}
+
+  .meta-strip {{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }}
+
+  .spec-pill {{
+    padding: 4px 15px;
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 1.6px;
+    color: #ebe0b6;
+    background: rgba(24, 38, 46, 0.92);
+    border: 1.5px solid #b5ab82;
+    font-variant-numeric: lining-nums;
+  }}
+
+  .res-delta {{
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    font-variant-numeric: lining-nums tabular-nums;
+  }}
+
+  .delta-old {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 25px;
+    color: #9ba8a2;
+  }}
+
+  .delta-arrow {{
+    font-family: 'SourceHanSerif', serif;
+    font-weight: 600;
+    font-size: 23px;
+    color: #bab086;
+  }}
+
+  .delta-new {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 31px;
+    color: #f5e2a8;
+  }}
+
+  .delta-unit {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 23px;
+    letter-spacing: 1px;
+    color: #c8be98;
+  }}
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="split-left"></div>
+  <div class="split-right"></div>
+  <div class="vert-divider"></div>
+  <div class="horiz-divider"></div>
+
+  <div class="side-col is-left">
+    <div class="emblem-wrap">{gear_svg}</div>
+    <div class="mod-label">
+      <div class="mod-line-1">TECH</div>
+      <div class="mod-line-2">&amp; RES</div>
+    </div>
+  </div>
+
+  <div class="side-col is-right">
+    <div class="emblem-wrap">{globe_svg}</div>
+    <div class="mod-label">
+      <div class="mod-line-1">REAL</div>
+      <div class="mod-line-2">RESOURCES</div>
+    </div>
+  </div>
+
+  <div class="cross-badge">
+    <svg viewBox="0 0 40 40" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+      <line x1="10" y1="10" x2="30" y2="30" stroke="#f0dfb0" stroke-width="3.6" stroke-linecap="round" />
+      <line x1="30" y1="10" x2="10" y2="30" stroke="#f0dfb0" stroke-width="3.6" stroke-linecap="round" />
+    </svg>
+  </div>
+
+  <div class="bottom-band">
+    <div class="brand-row">
+      <img class="brand-logo" src="{a['brand_logo']}" alt="V" />
+      <div class="brand-title"><span class="brand-accent">TRRR</span> COMPAT</div>
+    </div>
+    <div class="meta-strip">
+      <div class="spec-pill">1.15.* &nbsp;·&nbsp; v2.4.1</div>
+      <div class="res-delta">
+        <span class="delta-old">54K</span>
+        <span class="delta-arrow">→</span>
+        <span class="delta-new">172K</span>
+        <span class="delta-unit">Reserves</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+"""
 
 
 def build_thumbnail_html(a: dict[str, str], multilang: bool = False) -> str:
@@ -1144,20 +1545,44 @@ def save_jpeg_under_limit(img: Image.Image, out_path: Path, limit_bytes: int) ->
     return out_path.stat().st_size
 
 
+def verify_icon_pixels(img: Image.Image, divider_y: int = 642) -> list[str]:
+    w, h = img.size
+    errors: list[str] = []
+    for name, (x, y) in [
+        ("horiz_left", (40, divider_y + 1)),
+        ("horiz_mid", (w // 2, divider_y + 1)),
+        ("horiz_right", (w - 40, divider_y + 1)),
+    ]:
+        r, g, b = img.getpixel((x, y))
+        if not (r > 140 and g > 130 and b > 90):
+            errors.append(f"{name}@{x},{y}={r,g,b}")
+    # Check left blue and right emerald fields
+    r_l, g_l, b_l = img.getpixel((80, 300))
+    if not (b_l > r_l + 10):
+        errors.append(f"left_steel_blue={r_l,g_l,b_l}")
+    r_r, g_r, b_r = img.getpixel((w - 80, 300))
+    if not (g_r > r_r + 10):
+        errors.append(f"right_emerald={r_r,g_r,b_r}")
+    return errors
+
+
 def _render_thumb_variant(
     browser: str,
     assets: dict[str, str],
     tmp_dir: Path,
-    multilang: bool,
+    variant: str,
     out_path: Path,
     stem: str,
 ) -> int:
-    html = build_thumbnail_html(assets, multilang=multilang)
+    if variant == "icon":
+        html = build_icon_thumbnail_html(assets)
+    else:
+        html = build_thumbnail_html(assets, multilang=(variant == "multi"))
     img = None
     last_errs: list[str] = []
     for scale in (2, 1):
         cand = render_html_to_image(browser, html, THUMB_W, THUMB_H, tmp_dir, stem, scale)
-        errs = verify_stage_pixels(cand, 224)
+        errs = verify_icon_pixels(cand) if variant == "icon" else verify_stage_pixels(cand, 224)
         if not errs:
             img = cand
             print(f"{stem} verified cleanly at {scale}x.")
@@ -1175,7 +1600,7 @@ def _render_thumb_variant(
 def main() -> int:
     parser = argparse.ArgumentParser(description="生成英文优先 MSL 风格 4:3 封面与 16:9 总览海报")
     parser.add_argument("--only", choices=("all", "thumbnail", "poster"), default="all")
-    parser.add_argument("--thumb-variant", choices=("en", "multi", "both"), default="multi")
+    parser.add_argument("--thumb-variant", choices=("icon", "en", "multi", "both"), default="icon")
     args = parser.parse_args()
 
     browser = find_browser()
@@ -1184,14 +1609,13 @@ def main() -> int:
     try:
         if args.only in ("all", "thumbnail"):
             if args.thumb_variant == "both":
-                _render_thumb_variant(browser, assets, tmp_dir, False, ASSETS_THUMB_EN, "thumb_en")
-                _render_thumb_variant(browser, assets, tmp_dir, True, ASSETS_THUMB_MULTI, "thumb_multi")
+                _render_thumb_variant(browser, assets, tmp_dir, "en", ASSETS_THUMB_EN, "thumb_en")
+                _render_thumb_variant(browser, assets, tmp_dir, "multi", ASSETS_THUMB_MULTI, "thumb_multi")
                 shutil.copy2(ASSETS_THUMB_MULTI, ASSETS_THUMB)
                 shutil.copy2(ASSETS_THUMB_MULTI, MOD_THUMB)
                 print(f"THUMB_SYNC (default=multi): {ASSETS_THUMB} & {MOD_THUMB}")
             else:
-                multilang = args.thumb_variant == "multi"
-                _render_thumb_variant(browser, assets, tmp_dir, multilang, ASSETS_THUMB, f"thumb_{args.thumb_variant}")
+                _render_thumb_variant(browser, assets, tmp_dir, args.thumb_variant, ASSETS_THUMB, f"thumb_{args.thumb_variant}")
                 MOD_THUMB.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(ASSETS_THUMB, MOD_THUMB)
                 print(f"THUMB_SYNC: {MOD_THUMB}")
