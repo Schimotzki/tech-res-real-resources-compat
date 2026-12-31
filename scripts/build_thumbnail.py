@@ -334,31 +334,31 @@ def build_gear_atom_svg() -> str:
     bot_in = polar(r_inner, 268.0)
     inner_arc = f"M {top_in[0]:.2f},{top_in[1]:.2f} A {r_inner:.2f},{r_inner:.2f} 0 0,0 {bot_in[0]:.2f},{bot_in[1]:.2f}"
 
-    return f"""<svg viewBox="0 0 240 240" width="246" height="246" xmlns="http://www.w3.org/2000/svg" fill="none">
-  <g stroke="#d2c396" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    return f"""<svg viewBox="0 0 240 240" width="296" height="296" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <g stroke="#d2c396" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="{gear_d}" />
     <path d="{inner_arc}" />
     <line x1="{pts[0][0]:.2f}" y1="{pts[0][1]:.2f}" x2="{top_in[0]:.2f}" y2="{top_in[1]:.2f}" />
     <line x1="{pts[-1][0]:.2f}" y1="{pts[-1][1]:.2f}" x2="{bot_in[0]:.2f}" y2="{bot_in[1]:.2f}" />
   </g>
   <!-- 深钢蓝避让底描边：让原子双轨在交汇处利落浮于齿轮之上 -->
-  <g stroke="#213140" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#213140" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
     <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(-38 136 120)" />
     <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(38 136 120)" />
   </g>
-  <g stroke="#e6d6a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#e6d6a6" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
     <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(-38 136 120)" />
     <ellipse cx="136" cy="120" rx="72" ry="30" transform="rotate(38 136 120)" />
-    <circle cx="136" cy="120" r="14" fill="#1e2d3b" stroke="#f0dfb0" stroke-width="5" />
-    <circle cx="192" cy="76" r="6" fill="#f0dfb0" stroke="none" />
-    <circle cx="192" cy="164" r="6" fill="#f0dfb0" stroke="none" />
+    <circle cx="136" cy="120" r="14.5" fill="#1e2d3b" stroke="#f0dfb0" stroke-width="5.6" />
+    <circle cx="192" cy="76" r="6.5" fill="#f0dfb0" stroke="none" />
+    <circle cx="192" cy="164" r="6.5" fill="#f0dfb0" stroke="none" />
   </g>
 </svg>"""
 
 
 def build_globe_pickaxe_svg() -> str:
     """用严格几何路径生成右侧「经纬地球 × 矿镐麦穗」纯矢量几何徽标（零 AI 味）。"""
-    return """<svg viewBox="0 0 240 240" width="246" height="246" xmlns="http://www.w3.org/2000/svg" fill="none">
+    return """<svg viewBox="0 0 240 240" width="296" height="296" xmlns="http://www.w3.org/2000/svg" fill="none">
   <defs>
     <clipPath id="globe-clip">
       <circle cx="112" cy="112" r="82" />
@@ -369,7 +369,7 @@ def build_globe_pickaxe_svg() -> str:
     </mask>
   </defs>
   <!-- 经纬地球本体（右下角干净避让前景矿镐与麦穗） -->
-  <g mask="url(#globe-cutout)" stroke="#d2c396" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <g mask="url(#globe-cutout)" stroke="#d2c396" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="112" cy="112" r="82" />
     <g clip-path="url(#globe-clip)">
       <ellipse cx="112" cy="112" rx="40" ry="82" />
@@ -381,27 +381,27 @@ def build_globe_pickaxe_svg() -> str:
   </g>
   <!-- 右下前景：交叉矿镐 + 麦穗（带深墨绿交错避让描边，层次利落） -->
   <g transform="translate(4,4)">
-    <g stroke="#f0dfb0" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#f0dfb0" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
       <!-- 矿镐柄与弯头 -->
       <line x1="138" y1="138" x2="198" y2="198" />
-      <path d="M 122,160 Q 134,132 162,122" stroke-width="6" />
+      <path d="M 122,160 Q 134,132 162,122" stroke-width="6.6" />
     </g>
     <!-- 麦穗底描边，让麦穗清晰叠在矿镐柄前方 -->
-    <line x1="132" y1="196" x2="196" y2="132" stroke="#183427" stroke-width="11" stroke-linecap="round" />
-    <g stroke="#f0dfb0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="132" y1="196" x2="196" y2="132" stroke="#183427" stroke-width="12" stroke-linecap="round" />
+    <g stroke="#f0dfb0" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
       <line x1="132" y1="196" x2="196" y2="132" />
-      <path d="M 164,164 C 154,154 156,144 166,144 C 166,154 174,154 164,164 Z" fill="#183427" stroke-width="4" />
-      <path d="M 176,152 C 166,142 168,132 178,132 C 178,142 186,142 176,152 Z" fill="#183427" stroke-width="4" />
-      <path d="M 164,164 C 174,174 184,172 184,162 C 174,162 174,154 164,164 Z" fill="#183427" stroke-width="4" />
-      <path d="M 176,152 C 186,162 196,160 196,150 C 186,150 186,142 176,152 Z" fill="#183427" stroke-width="4" />
-      <path d="M 196,132 C 190,124 198,118 206,122 C 204,130 202,134 196,132 Z" fill="#f0dfb0" stroke-width="3" />
+      <path d="M 164,164 C 154,154 156,144 166,144 C 166,154 174,154 164,164 Z" fill="#183427" stroke-width="4.4" />
+      <path d="M 176,152 C 166,142 168,132 178,132 C 178,142 186,142 176,152 Z" fill="#183427" stroke-width="4.4" />
+      <path d="M 164,164 C 174,174 184,172 184,162 C 174,162 174,154 164,164 Z" fill="#183427" stroke-width="4.4" />
+      <path d="M 176,152 C 186,162 196,160 196,150 C 186,150 186,142 176,152 Z" fill="#183427" stroke-width="4.4" />
+      <path d="M 196,132 C 190,124 198,118 206,122 C 204,130 202,134 196,132 Z" fill="#f0dfb0" stroke-width="3.2" />
     </g>
   </g>
 </svg>"""
 
 
 def build_icon_thumbnail_html(a: dict[str, str]) -> str:
-    """生成 4:3 纯矢量双分屏扁平主封面（兼顾 1:1 居中安全区与极小列表缩略图 0.2s 识别度）。"""
+    """生成 4:3 纯矢量双分屏扁平主封面（针对 Steam 列表小缩略图优化大字与高对比识别度）。"""
     gear_svg = build_gear_atom_svg()
     globe_svg = build_globe_pickaxe_svg()
     return f"""<!DOCTYPE html>
@@ -439,7 +439,7 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
     left: 0;
     top: 0;
     width: 600px;
-    height: 642px;
+    height: 604px;
     background: linear-gradient(180deg, #253747 0%, #1c2a37 100%);
   }}
 
@@ -448,17 +448,16 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
     left: 600px;
     top: 0;
     width: 600px;
-    height: 642px;
+    height: 604px;
     background: linear-gradient(180deg, #1d3c2e 0%, #142b21 100%);
   }}
 
-  /* 居中 1:1 安全区精装细金框（在 4:3 下与左右边缘留出舒展边距，1:1 下自带对称边框） */
   .vert-divider {{
     position: absolute;
-    left: 598.75px;
+    left: 598.5px;
     top: 0;
-    width: 2.5px;
-    height: 642px;
+    width: 3px;
+    height: 604px;
     background: #bab086;
     z-index: 15;
   }}
@@ -467,38 +466,40 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
     position: absolute;
     left: 0;
     right: 0;
-    top: 642px;
-    height: 2.5px;
+    top: 604px;
+    height: 3px;
     background: #bab086;
     z-index: 30;
   }}
 
-  /* 左半主体：居中于 1:1 左半 [150, 600] 的几何中心 x=375 */
+  /* 左右主体铺满各自 600px 宽，小缩略图下字号与徽标大幅提升 */
   .side-col {{
     position: absolute;
     top: 0;
-    height: 642px;
-    width: 450px;
+    height: 604px;
+    width: 600px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 32px;
-    padding-top: 12px;
+    gap: 24px;
+    padding-top: 8px;
     z-index: 10;
   }}
 
   .side-col.is-left {{
-    left: 150px;
+    left: 0;
+    padding-right: 16px;
   }}
 
   .side-col.is-right {{
     left: 600px;
+    padding-left: 16px;
   }}
 
   .emblem-wrap {{
-    width: 244px;
-    height: 244px;
+    width: 296px;
+    height: 296px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -516,55 +517,55 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
   .mod-line-1 {{
     font-family: 'EdSerif', Georgia, serif;
     font-weight: 700;
-    font-size: 56px;
-    line-height: 1;
-    letter-spacing: 5px;
+    font-size: 76px;
+    line-height: 0.98;
+    letter-spacing: 5.5px;
     color: #f3ecda;
-    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.42);
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.44);
     white-space: nowrap;
   }}
 
   .mod-line-2 {{
     font-family: 'EdSerif', Georgia, serif;
     font-weight: 700;
-    font-size: 46px;
+    font-size: 62px;
     line-height: 1;
-    letter-spacing: 4.5px;
+    letter-spacing: 4px;
     color: #e6dbb8;
-    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.42);
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.44);
     white-space: nowrap;
   }}
 
-  /* 正中 × 圆形徽章（精准落在竖线与双行标题水平中线上） */
+  /* 正中 × 圆形徽章（对齐双行大字水平中线） */
   .cross-badge {{
     position: absolute;
-    left: 560px;
-    top: 432px;
-    width: 80px;
-    height: 80px;
+    left: 554px;
+    top: 408px;
+    width: 92px;
+    height: 92px;
     border-radius: 50%;
     background: #14191f;
-    border: 2.5px solid #bab086;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    border: 3px solid #bab086;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.52);
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 25;
   }}
 
-  /* 下半炭黑品牌底栏 */
+  /* 下半炭黑品牌底栏（296px，放超大标题与可读数据条） */
   .bottom-band {{
     position: absolute;
     left: 0;
-    top: 642px;
+    top: 604px;
     width: {THUMB_W}px;
-    height: 258px;
+    height: 296px;
     background: linear-gradient(180deg, #13171b 0%, #171c22 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 18px;
+    gap: 22px;
     z-index: 20;
   }}
 
@@ -572,25 +573,25 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
+    gap: 24px;
   }}
 
   .brand-logo {{
-    width: 60px;
-    height: 60px;
+    width: 82px;
+    height: 82px;
     object-fit: contain;
-    transform: translateY(2px);
-    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.5));
+    transform: translateY(3px);
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
   }}
 
   .brand-title {{
     font-family: 'EdSerif', Georgia, serif;
     font-weight: 700;
-    font-size: 74px;
-    line-height: 1;
-    letter-spacing: 6px;
+    font-size: 102px;
+    line-height: 0.96;
+    letter-spacing: 7px;
     color: #f3ecda;
-    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
     white-space: nowrap;
   }}
 
@@ -602,55 +603,56 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
+    gap: 30px;
   }}
 
   .spec-pill {{
-    padding: 4px 15px;
+    padding: 6px 20px;
     font-family: 'EdSerif', Georgia, serif;
     font-weight: 700;
-    font-size: 18px;
-    letter-spacing: 1.6px;
+    font-size: 30px;
+    letter-spacing: 2px;
     color: #ebe0b6;
-    background: rgba(24, 38, 46, 0.92);
-    border: 1.5px solid #b5ab82;
+    background: rgba(24, 38, 46, 0.94);
+    border: 2px solid #b5ab82;
     font-variant-numeric: lining-nums;
+    white-space: nowrap;
   }}
 
   .res-delta {{
     display: inline-flex;
     align-items: baseline;
-    gap: 10px;
+    gap: 12px;
     font-variant-numeric: lining-nums tabular-nums;
   }}
 
   .delta-old {{
     font-family: 'EdSub', Georgia, serif;
     font-weight: 600;
-    font-size: 25px;
-    color: #9ba8a2;
+    font-size: 40px;
+    color: #a4b2ac;
   }}
 
   .delta-arrow {{
     font-family: 'SourceHanSerif', serif;
     font-weight: 600;
-    font-size: 23px;
+    font-size: 36px;
     color: #bab086;
   }}
 
   .delta-new {{
     font-family: 'EdSerif', Georgia, serif;
     font-weight: 700;
-    font-size: 31px;
+    font-size: 48px;
     color: #f5e2a8;
   }}
 
   .delta-unit {{
     font-family: 'EdSub', Georgia, serif;
     font-weight: 600;
-    font-size: 23px;
+    font-size: 36px;
     letter-spacing: 1px;
-    color: #c8be98;
+    color: #cfc49e;
   }}
 </style>
 </head>
@@ -678,9 +680,9 @@ def build_icon_thumbnail_html(a: dict[str, str]) -> str:
   </div>
 
   <div class="cross-badge">
-    <svg viewBox="0 0 40 40" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
-      <line x1="10" y1="10" x2="30" y2="30" stroke="#f0dfb0" stroke-width="3.6" stroke-linecap="round" />
-      <line x1="30" y1="10" x2="10" y2="30" stroke="#f0dfb0" stroke-width="3.6" stroke-linecap="round" />
+    <svg viewBox="0 0 40 40" width="38" height="38" xmlns="http://www.w3.org/2000/svg">
+      <line x1="9" y1="9" x2="31" y2="31" stroke="#f0dfb0" stroke-width="4" stroke-linecap="round" />
+      <line x1="31" y1="9" x2="9" y2="31" stroke="#f0dfb0" stroke-width="4" stroke-linecap="round" />
     </svg>
   </div>
 
@@ -1545,7 +1547,7 @@ def save_jpeg_under_limit(img: Image.Image, out_path: Path, limit_bytes: int) ->
     return out_path.stat().st_size
 
 
-def verify_icon_pixels(img: Image.Image, divider_y: int = 642) -> list[str]:
+def verify_icon_pixels(img: Image.Image, divider_y: int = 604) -> list[str]:
     w, h = img.size
     errors: list[str] = []
     for name, (x, y) in [
