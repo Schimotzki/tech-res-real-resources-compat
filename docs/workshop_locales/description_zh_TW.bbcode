@@ -1,0 +1,49 @@
+[h1][1.15] Tech&Res × 真實資源儲量&耕地 相容補丁（v2.4.1）[/h1]
+
+[quote]
+[b]【設計定位與前置搭配】[/b]
+訂閱 [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460][1.15] Tech & Res[/url][/b]，並從 [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359]真實資源儲量&耕地[/url][/b] 與 [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3219394272]Victorian Century (VC)[/url][/b] 中[b]二選一[/b]（勿同開；VC 已含真實資源全部內容），[b]本補丁放載入順序最底部[/b]。
+礦產依 [b]USGS / IAEA / EI / FAO[/b] 真實儲量分配（全球總量約原版 3 倍，但集中於真實礦帶）。[b]v2.4.0[/b] 新增 [b]3 條遊戲規則[/b]，開局可自由切換！
+[/quote]
+
+[h2]v2.4.0 新增：3 條遊戲規則與平衡微調[/h2]
+[list]
+[*][b]規則 1 — 勘探與 AI 供應[/b]：預設[b]「全球技術擴散勘探」[/b]（任意國家解鎖科技後，全球含礦州含落後 AI 數年內陸續顯露）；亦可選[b]「解鎖即全圖發現」[/b]或[b]「嚴格原生逐國勘探」[/b]。
+[*][b]規則 2 — 分布與工業保底[/b]：預設[b]「真實地質·均衡微調」[/b]（削峰填谷 + 提高 1836 普通礦石開局發現率）；可選[b]「工業區保底」[/b]，為美國及歐美日補充鋁礦、普礦與稀土保底。
+[*][b]規則 3 — 礦產飛地移民傾斜[/b]：預設[b]「開啟」[/b]——人口低於 100 萬的已解鎖礦區州獲移民吸引加成（達 150 萬自動移除），緩解飛地無人上班問題。
+[/list]
+
+[h2]核心特色[/h2]
+[list]
+[*][b]原版資源零漂移[/b]：同步《真實資源》最新州區與耕地，676 州原有資源 100% 保留（補 5 州開局銅礦保底）。
+[*][b]真實數據與非線性公式[/b]：依 USGS / IAEA / EI / FAO 數據與原作者冪律公式重算 6 種新礦與水廠。
+[*][b]1.15 原生勘探[/b]：普通礦石保留 21 州 1836 老礦；鋁土礦、高級礦石、天然氣、鈾礦、稀土開局隱藏。
+[*][b]物理水文水廠（676 州）[/b]：分離水電標籤（保留 116 州特質），依徑流、FAO 校準、大湖與大河重算水廠固定上限。
+[*][b]底層修復與 11 語種[/b]：移除冗餘富礦特質、合併 [i]defines[/i]、修復 33 項再生能源特質並補齊 11 語種本地化。
+[/list]
+
+[h2]重製資源總覽（v2.4.1）[/h2]
+[table]
+[tr][th]資源[/th][th]州數[/th][th]總等級[/th][th]峰值省份[/th][/tr]
+[tr][td]鋁土礦[/td][td]112[/td][td]16,501[/td][td]幾內亞 (2,080), 牙買加 (926), 昆士蘭 (890), 帕拉 (856)[/td][/tr]
+[tr][td]鈾礦[/td][td]70[/td][td]6,000[/td][td]錫爾河 (378), 薩斯喀徹溫 (377), 南澳 (347)[/td][/tr]
+[tr][td]稀土礦[/td][td]85[/td][td]20,003[/td][td]內蒙古 (2,373), 東京 (1,292), 米納斯吉拉斯 (1,202)[/td][/tr]
+[tr][td]天然氣井[/td][td]153[/td][td]30,001[/td][td]特魯西爾海岸 (2,436), 法爾斯 (1,287), 鄂畢 (1,265)[/td][/tr]
+[tr][td]普通礦石[/td][td]195[/td][td]29,994[/td][td]西里伯斯 (1,154), 北開普 (1,150), 加丹加 (1,131)[/td][/tr]
+[tr][td]高級礦石[/td][td]148[/td][td]38,001[/td][td]西澳 (2,403), 安托法加斯塔 (2,350), 米納斯吉拉斯 (1,857)[/td][/tr]
+[tr][td]水廠[/td][td]676[/td][td]32,009[/td][td]亞馬遜 (184)；貝加爾湖 (98/81) 與尼羅河 (52/52/52)[/td][/tr]
+[/table]
+
+[h2]資料庫與下載[/h2]
+Vic3Database（Playset 專屬相容包，支援疊加 [b]Tech & Res[/b] / [b]VC[/b] 瀏覽、原版資源對比、互動地圖與 17 份 Excel + 19 張 8K 圖下載）：[b][url=https://www.vic3database.org/zh-hant/playset/tr-rr-compat]https://www.vic3database.org/zh-hant/playset/tr-rr-compat[/url][/b]
+
+[h2]載入順序（由上而下）[/h2]
+[olist]
+[*][b][1.15] Tech & Res[/b]
+[*][b]Explorable Real-World Resources[/b] 或 [b]Victorian Century (VC)[/b]（二選一）
+[*]繁體/簡體中文化模組
+[*][b][1.15] Tech&Res - 真實資源相容補丁[/b]（務必放最後）
+[/olist]
+
+[h2]AI 說明與致謝[/h2]
+腳本校驗與多語翻譯使用 AI 輔助，數據皆核校自 USGS/IAEA/EI/FAO 並於 1.15 實機測試。感謝 [b]Tech & Res[/b] 與 [b]Explorable Real-World Resources[/b] 作者，並致謝 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248]牛奶漢化[/url]（牛奶大魔王）及各語種社群 [i]Tech & Res[/i] 在地化模組作者（Eruruka、시아츠、Lasqa、274、-TAT-Vibranium、luluddof、Cross、musti.yng44、mattia2110 等）提供術語參考！

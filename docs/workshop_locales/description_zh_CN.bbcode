@@ -1,0 +1,50 @@
+[h1][1.15] Tech&Res - 真实资源储量&耕地 兼容补丁（v2.4.1）[/h1]
+
+[quote]
+[b]【设计定位与前置搭配】[/b]
+订阅 [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460][1.15] Tech & Res[/url][/b]，并从 [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359]真实资源储量&耕地[/url][/b] 与 [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3219394272]Victorian Century (VC)[/url][/b] 中[b]二选一[/b]（勿同开；VC 已含真实资源全部内容），[b]本补丁放加载顺序最底部[/b]。
+矿产按 [b]USGS / IAEA / EI / FAO[/b] 真实储量分配（全球总量约 Tech & Res 原版 3 倍，但集中于真实矿带）。[b]v2.4.0[/b] 新增 [b]3 条游戏规则[/b]，开局可自由切换勘探、保底与移民设置！
+[/quote]
+
+[h2]v2.4.0 新增：3 条游戏规则与平衡微调[/h2]
+[list]
+[*][b]规则 1 — 勘探与 AI 供应[/b]：默认[b]「全球技术扩散勘探」[/b]（任意国家解锁科技后，全球含矿州含落后 AI 数年内陆续显露，市场与外资不断供）；亦可选[b]「解锁即全图发现」[/b]或[b]「严格原生逐国勘探」[/b]。
+[*][b]规则 2 — 分布与工业保底[/b]：默认[b]「真实地质·均衡微调」[/b]（削峰填谷 + 提高 1836 普通矿石开局发现率）；可选[b]「工业区保底 / 充裕种田」[/b]，为美国及欧美日补充铝矿、普矿与稀土保底。
+[*][b]规则 3 — 矿产飞地移民倾斜[/b]：默认[b]「开启」[/b]——人口不足 100 万的已解锁矿区州获移民吸引加成（达 150 万自动移除），缓解圭亚那、西澳等飞地无人上班问题。
+[/list]
+
+[h2]核心特性[/h2]
+[list]
+[*][b]原版资源零漂移[/b]：同步《真实资源》最新州区、耕地与地形特质，煤铁硫铅金油胶铜与 676 州耕地 100% 保留（补 5 州开局铜矿保底）。
+[*][b]真实数据与非线性公式[/b]：按 USGS / IAEA / EI / FAO 公开数据与原作者幂律公式重算 6 种新矿与水厂。
+[*][b]1.15 原生勘探[/b]：普通矿石保留 21 州 1836 老矿；铝土矿、高级矿石、天然气、铀矿、稀土开局隐藏。
+[*][b]物理水文水厂（676 州）[/b]：剥离水电标签干扰（保留 116 州水电特质），按径流、FAO 校准、大湖与大河干流重算水厂上限（固定上限，开局可建）。
+[*][b]底层修复与 11 语种本地化[/b]：移除冗余富矿特质、合并 [i]defines[/i]、修复 33 项可再生能源特质、屏蔽重复刷矿脚本并补齐 11 语种本地化。
+[/list]
+
+[h2]重制资源总览（v2.4.1）[/h2]
+[table]
+[tr][th]资源[/th][th]州数[/th][th]总等级[/th][th]峰值省份[/th][/tr]
+[tr][td]铝土矿[/td][td]112[/td][td]16,501[/td][td]几内亚 (2,080), 牙买加 (926), 昆士兰 (890), 帕拉 (856)[/td][/tr]
+[tr][td]铀矿[/td][td]70[/td][td]6,000[/td][td]锡尔河 (378), 萨斯喀彻温 (377), 南澳 (347)[/td][/tr]
+[tr][td]稀土矿[/td][td]85[/td][td]20,003[/td][td]内蒙古 (2,373), 东京 (1,292), 米纳斯吉拉斯 (1,202)[/td][/tr]
+[tr][td]天然气井[/td][td]153[/td][td]30,001[/td][td]特鲁西尔海岸 (2,436), 法尔斯 (1,287), 鄂毕 (1,265)[/td][/tr]
+[tr][td]普通矿石[/td][td]195[/td][td]29,994[/td][td]西里伯斯 (1,154), 北开普 (1,150), 加丹加 (1,131)[/td][/tr]
+[tr][td]高级矿石[/td][td]148[/td][td]38,001[/td][td]西澳 (2,403), 安托法加斯塔 (2,350), 米纳斯吉拉斯 (1,857)[/td][/tr]
+[tr][td]水厂[/td][td]676[/td][td]32,009[/td][td]亚马逊 (184)；贝加尔湖 (98/81) 与尼罗河 (52/52/52)[/td][/tr]
+[/table]
+
+[h2]资料站与数据下载[/h2]
+Vic3Database（Playset 专属兼容包，支持叠加 [b]Tech & Res[/b] / [b]VC[/b] 浏览、原版资源对比、交互地图、地区特质与 17 份 Excel + 19 张 8K 图下载）：[b][url=https://www.vic3database.org/zh/playset/tr-rr-compat]https://www.vic3database.org/zh/playset/tr-rr-compat[/url][/b]
+
+[h2]加载顺序（从上到下）[/h2]
+[olist]
+[*][b][1.15] Tech & Res[/b]
+[*][b]Explorable Real-World Resources[/b] 或 [b]Victorian Century (VC)[/b]（二选一）
+[*]汉化模组（如 [i]牛奶汉化[/i]）
+[*][b][1.15] Tech&Res-真实资源兼容包[/b]（务必放最后）
+[/olist]
+
+[h2]AI 说明与致谢[/h2]
+脚本校验、配图排版与多语翻译使用了 AI 辅助，数据均核校自 USGS/IAEA/EI/FAO 并在 1.15 实机验证。不含源模组资产，感谢 [b]Tech & Res[/b] 与 [b]真实资源储量&耕地[/b] 原作者！
+[b]多语术语参考与致谢[/b]：衷心感谢以下社区 [i]Tech & Res[/i] 本地化模组与作者（本补丁词条及画廊多语译名均与之对齐）：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248]牛奶汉化[/url] (牛奶大魔王) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142]日本語化[/url] (Eruruka) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473605275]한국어[/url] (시아츠) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729163251]Русский[/url] (Lasqa) & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824474208]RUS[/url] (274) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473534758]Deutsch[/url] (-TAT-Vibranium) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526893952]Français[/url] (luluddof) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3810114565]Español[/url] · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3496243816]PT-BR[/url] (Cross) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3699484660]Türkçe[/url] (musti.yng44) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473138287]Italiano[/url] (mattia2110)。

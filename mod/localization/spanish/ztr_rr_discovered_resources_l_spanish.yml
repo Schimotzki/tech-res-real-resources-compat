@@ -1,7 +1,7 @@
 ﻿l_spanish:
  building_bauxite_mine_discovered_resource:0 "Bauxita"
- building_commonores_mine_discovered_resource:0 "Menas comunes"
- building_advancedores_mine_discovered_resource:0 "Menas avanzadas"
+ building_commonores_mine_discovered_resource:0 "Minerales comunes"
+ building_advancedores_mine_discovered_resource:0 "Minerales avanzados"
  building_uranium_mine_discovered_resource:0 "Uranio"
  building_rare_earths_mine_discovered_resource:0 "Tierras raras"
  building_natural_gas_rig_discovered_resource:0 "Gas natural"

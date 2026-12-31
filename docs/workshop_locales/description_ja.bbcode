@@ -1,0 +1,49 @@
+[h1][1.15] Tech & Res × Explorable Real-World Resources 互換パッチ (v2.4.1)[/h1]
+
+[quote]
+[b]【必須Mod・設計方針】[/b]
+[b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460][1.15] Tech & Res[/url][/b] と、[b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359]Explorable Real-World Resources[/url][/b] または [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3219394272]Victorian Century (VC)[/url][/b] の[b]どちらか一方[/b]を導入し、[b]本パッチを最後尾[/b]に配置してください（VC併用不可）。
+資源は [b]USGS/IAEA/EI/FAO[/b] の実測統計に基づき配分（世界総量は本体比約3倍、現実の鉱床帯へ集中）。[b]v2.4.0[/b] より [b]3種のゲームルール[/b] を追加！
+[/quote]
+
+[h2]v2.4.0 新要素：3種のゲームルール＆バランス調整[/h2]
+[list]
+[*][b]ルール1：新鉱物探査とAI供給[/b]：既定[b]「世界技術拡散探査」[/b]（いずれかの国が技術解禁後、後進AI領を含む世界中の鉱床が数年で順次発見）。[b]「解禁即全世界発見」[/b]・[b]「厳格な国別探査」[/b]も選択可。
+[*][b]ルール2：資源配分と工業地帯保証[/b]：既定[b]「リアル地質・均衡調整」[/b]（1836年一般鉱石の初期発見率UP）。任意で[b]「工業地帯保証」[/b]を選ぶと欧米・日本へ最低保証を追加。
+[*][b]ルール3：鉱山飛び地移民補正[/b]：既定[b]有効[/b]。人口100万人未満の解禁済み鉱山州へ移民魅力ボーナス付与（150万人で自動解除）。
+[/list]
+
+[h2]主な特徴[/h2]
+[list]
+[*][b]バニラ資源100%保持[/b]：元Mod最新版に同期し全676州の資源・農地を維持（初期銅5州を保護）。
+[*][b]公的統計＆非線形モデル[/b]：USGS・IAEA・EI・FAOとべき乗圧縮式で6種鉱物・淡水プラントを再算出。
+[*][b]1.15ネイティブ探査[/b]：一般鉱石は初期21州保持。他5鉱物は1836年時点で完全非表示。
+[*][b]物理水文モデル（676州）[/b]：水力特性（116州）と分離し、流出高・FAO・大湖・大河から固定上限を再計算。
+[*][b]競合修正＆11言語対応[/b]：冗長な鉱床特性撤廃、defines統合、33州特性修復、全11言語ローカライズ補完。
+[/list]
+
+[h2]再計算データ一覧 (v2.4.1)[/h2]
+[table]
+[tr][th]資源[/th][th]州数[/th][th]総レベル[/th][th]主な上位州[/th][/tr]
+[tr][td]ボーキサイト[/td][td]112[/td][td]16,501[/td][td]ギニア (2,080), ジャマイカ (926), クイーンズランド (890)[/td][/tr]
+[tr][td]ウラン[/td][td]70[/td][td]6,000[/td][td]シルダリヤ (378), サスカチュワン (377), 南豪州 (347)[/td][/tr]
+[tr][td]希土類[/td][td]85[/td][td]20,003[/td][td]内モンゴル (2,373), トンキン (1,292), ミナスジェライス (1,202)[/td][/tr]
+[tr][td]天然ガス[/td][td]153[/td][td]30,001[/td][td]トルーシャル海岸 (2,436), ファールス (1,287), オビ (1,265)[/td][/tr]
+[tr][td]一般鉱石[/td][td]195[/td][td]29,994[/td][td]セレベス (1,154), 北ケープ (1,150), カタンガ (1,131)[/td][/tr]
+[tr][td]先端鉱石[/td][td]148[/td][td]38,001[/td][td]西豪州 (2,403), アントファガスタ (2,350), ミナスジェライス (1,857)[/td][/tr]
+[tr][td]浄水場[/td][td]676[/td][td]32,009[/td][td]アマゾナス (184)；バイカル (98/81)・ナイル (52/52/52)[/td][/tr]
+[/table]
+
+[h2]オンラインDB＆ダウンロード[/h2]
+Vic3Database（Playset 専用互換パック：[b]Tech & Res[/b] / [b]VC[/b] 併用表示・バニラ差分・インタラクティブ地図・Excel/8Kマップ）：[b][url=https://www.vic3database.org/ja/playset/tr-rr-compat]https://www.vic3database.org/ja/playset/tr-rr-compat[/url][/b]
+
+[h2]ロード順（上から下）[/h2]
+[olist]
+[*][b][1.15] Tech & Res[/b]
+[*][b]Explorable Real-World Resources[/b] または [b]Victorian Century (VC)[/b]（一方のみ）
+[*][i]（任意）[/i] 日本語化Mod
+[*][b][1.15] Tech & Res - Real Resources 互換パッチ[/b]（最後尾）
+[/olist]
+
+[h2]AI利用注記・クレジット[/h2]
+スクリプト・画像レイアウト・翻訳にAIを補助利用。数値はUSGS/IAEA/EI/FAO基準で1.15実機検証済み。[b]Tech & Res[/b]・[b]Explorable Real-World Resources[/b]作者様、ならびに資源用語の参照元である [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142]Tech&Res 日本語化[/url]（Eruruka様）ほか各言語コミュニティ翻訳MOD作者の皆様に感謝します。

@@ -1,0 +1,62 @@
+[
+  {
+    "code": "zh-Hans",
+    "steam_language": "schinese",
+    "title": "[1.15] Tech&Res - 真实资源兼容包",
+    "file": "description_zh_CN.bbcode"
+  },
+  {
+    "code": "en",
+    "steam_language": "english",
+    "title": "[1.15] Tech & Res - Real Resources Compat",
+    "file": "description_en.bbcode"
+  },
+  {
+    "code": "zh-Hant",
+    "steam_language": "tchinese",
+    "title": "[1.15] Tech&Res - 真實資源相容補丁",
+    "file": "description_zh_TW.bbcode"
+  },
+  {
+    "code": "ja",
+    "steam_language": "japanese",
+    "title": "[1.15] Tech & Res - Real Resources 互換パッチ",
+    "file": "description_ja.bbcode"
+  },
+  {
+    "code": "ko",
+    "steam_language": "koreana",
+    "title": "[1.15] Tech & Res - Real Resources 호환 패치",
+    "file": "description_ko.bbcode"
+  },
+  {
+    "code": "ru",
+    "steam_language": "russian",
+    "title": "[1.15] Tech & Res - Real Resources Compat (Совместимость)",
+    "file": "description_ru.bbcode"
+  },
+  {
+    "code": "de",
+    "steam_language": "german",
+    "title": "[1.15] Tech & Res - Real Resources Kompatibilitätspatch",
+    "file": "description_de.bbcode"
+  },
+  {
+    "code": "fr",
+    "steam_language": "french",
+    "title": "[1.15] Tech & Res - Real Resources Compatibilité",
+    "file": "description_fr.bbcode"
+  },
+  {
+    "code": "es",
+    "steam_language": "spanish",
+    "title": "[1.15] Tech & Res - Real Resources Parche de Compatibilidad",
+    "file": "description_es.bbcode"
+  },
+  {
+    "code": "pt-BR",
+    "steam_language": "brazilian",
+    "title": "[1.15] Tech & Res - Real Resources Patch de Compatibilidade",
+    "file": "description_pt_BR.bbcode"
+  }
+]

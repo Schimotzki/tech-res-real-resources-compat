@@ -1,9 +1,9 @@
 ﻿l_japanese:
  building_bauxite_mine_discovered_resource:0 "ボーキサイト"
  building_commonores_mine_discovered_resource:0 "一般鉱石"
- building_advancedores_mine_discovered_resource:0 "高級鉱石"
+ building_advancedores_mine_discovered_resource:0 "先端鉱石"
  building_uranium_mine_discovered_resource:0 "ウラン"
- building_rare_earths_mine_discovered_resource:0 "レアアース"
+ building_rare_earths_mine_discovered_resource:0 "希土類"
  building_natural_gas_rig_discovered_resource:0 "天然ガス"
  rule_ztr_rr_discovery_mode:0 "[Tech&Res Real Resources] Mineral Discovery & AI Supply"
  setting_ztr_rr_discovery_global_diffusion:0 "Global Tech Diffusion (Recommended)"

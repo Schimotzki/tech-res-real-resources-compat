@@ -18,8 +18,10 @@ from __future__ import annotations
 
 import json
 import math
+import shutil
 import statistics
 import sys
+import tempfile
 from itertools import accumulate
 from pathlib import Path
 from typing import Any
@@ -37,6 +39,7 @@ from _paths import (  # noqa: E402
     resolve_system_font,
     resolve_tech_res_dir,
 )
+import build_thumbnail as bt  # noqa: E402
 import render_hd_maps as rhm  # noqa: E402
 
 COMPAT_ROOT = SCRIPT_DIR.parent
@@ -102,11 +105,13 @@ WATER_PRIORITY_STATES: list[str] = [
 RESOURCE_CARDS: list[dict[str, Any]] = [
     {
         "key": "building_bauxite_mine",
+        "asset_key": "bauxite",
         "source": "minerals",
         "gallery_name": "02_map_bauxite.jpg",
         "icon": "bauxite.dds",
         "zh": "铝土矿",
-        "en": "BAUXITE MINES",
+        "en": "Bauxite",
+        "tr_total": "5,210",
         "states": 112,
         "total": "16,501",
         "top_short": "Top: 几内亚 Guinea 2,080",
@@ -116,11 +121,13 @@ RESOURCE_CARDS: list[dict[str, Any]] = [
     },
     {
         "key": "building_uranium_mine",
+        "asset_key": "uranium",
         "source": "minerals",
         "gallery_name": "03_map_uranium.jpg",
         "icon": "curie_uranium.dds",
         "zh": "铀矿",
-        "en": "URANIUM MINES",
+        "en": "Uranium",
+        "tr_total": "1,740",
         "states": 70,
         "total": "6,000",
         "top_short": "Top: 锡尔河 Syrdarya 378",
@@ -130,11 +137,13 @@ RESOURCE_CARDS: list[dict[str, Any]] = [
     },
     {
         "key": "building_rare_earths_mine",
+        "asset_key": "rare_earths",
         "source": "minerals",
         "gallery_name": "04_map_rare_earths.jpg",
         "icon": "rare_earths.dds",
         "zh": "稀土矿",
-        "en": "RARE EARTHS MINES",
+        "en": "Rare Earths",
+        "tr_total": "6,275",
         "states": 85,
         "total": "20,003",
         "top_short": "Top: 内蒙古 Mongolia 2,373",
@@ -144,11 +153,13 @@ RESOURCE_CARDS: list[dict[str, Any]] = [
     },
     {
         "key": "building_natural_gas_rig",
+        "asset_key": "gas",
         "source": "minerals",
         "gallery_name": "05_map_natural_gas.jpg",
         "icon": "gas.dds",
         "zh": "天然气井",
-        "en": "NATURAL GAS RIGS",
+        "en": "Natural Gas",
+        "tr_total": "10,315",
         "states": 153,
         "total": "30,001",
         "top_short": "Top: 特鲁西尔海岸 2,436",
@@ -158,11 +169,13 @@ RESOURCE_CARDS: list[dict[str, Any]] = [
     },
     {
         "key": "building_commonores_mine",
+        "asset_key": "commonores",
         "source": "minerals",
         "gallery_name": "06_map_common_ores.jpg",
         "icon": "commonores.dds",
-        "zh": "普通矿石矿",
-        "en": "COMMON ORES MINES",
+        "zh": "普通矿石",
+        "en": "Common Ores",
+        "tr_total": "8,085",
         "states": 195,
         "total": "29,994",
         "top_short": "Top: 西里伯斯 Celebes 1,154",
@@ -172,11 +185,13 @@ RESOURCE_CARDS: list[dict[str, Any]] = [
     },
     {
         "key": "building_advancedores_mine",
+        "asset_key": "advancedores",
         "source": "minerals",
         "gallery_name": "07_map_advanced_ores.jpg",
         "icon": "advancedores.dds",
-        "zh": "高级矿石矿",
-        "en": "ADVANCED ORES MINES",
+        "zh": "高级矿石",
+        "en": "Advanced Ores",
+        "tr_total": "11,560",
         "states": 148,
         "total": "38,001",
         "top_short": "Top: 西澳大利亚 2,403",
@@ -186,11 +201,13 @@ RESOURCE_CARDS: list[dict[str, Any]] = [
     },
     {
         "key": "building_water_plant",
+        "asset_key": "water",
         "source": "freshwater",
         "gallery_name": "08_map_water_plants.jpg",
         "icon": "water.dds",
-        "zh": "水厂 · 物理水文",
-        "en": "WATER PLANTS (v2.4)",
+        "zh": "水厂",
+        "en": "Water Plants",
+        "tr_total": "11,152",
         "states": 676,
         "total": "32,009",
         "top_short": "Top: 亚马逊 Amazonas 184",
@@ -420,118 +437,307 @@ def select_target_states(
     return median_val, selected_list
 
 
-def build_overview_poster() -> tuple[Path, tuple[int, int], int]:
-    """制作 Steam 轮播小窗依然一眼看清大字的 01_overview_poster.jpg (1920x1080)。"""
-    W, H = 1920, 1080
-    with Image.open(FLATMAP_DDS) as raw_paper:
-        pw, ph = raw_paper.size
-        crop = (int(pw * 0.08), int(ph * 0.14), int(pw * 0.92), int(ph * 0.88))
-        paper = raw_paper.convert("L").crop(crop).resize((W, H), Image.Resampling.BILINEAR)
-    paper = ImageEnhance.Contrast(paper).enhance(1.25)
-
-    base = Image.new("RGBA", (W, H), (17, 30, 25, 255))
-    tex = Image.merge(
-        "RGBA",
-        (
-            paper.point(lambda p: int(p * 0.14)),
-            paper.point(lambda p: int(p * 0.22)),
-            paper.point(lambda p: int(p * 0.19)),
-            Image.new("L", (W, H), 95),
-        ),
-    )
-    canvas = Image.alpha_composite(base, tex)
-    draw = ImageDraw.Draw(canvas)
-    draw.rectangle((16, 16, W - 17, H - 17), outline=(218, 194, 136, 225), width=3)
-
-    title_en = "TECH & RES  ×  REAL-WORLD RESOURCES (v2.4)"
-    title_zh = "Victoria 3 (1.15) 定量地质与物理水文兼容补丁 · 全资源总览"
-    f_title_en = fit_font(draw, title_en, FONT_PALAB, 48, 30, W - 96)
-    f_title_zh = fit_font(draw, title_zh, FONT_MSYHBD, 36, 22, W - 96)
-    f_card_zh = ImageFont.truetype(str(FONT_MSYHBD), 31)
-    f_card_en = ImageFont.truetype(str(FONT_PALAB), 19)
-    f_stat = ImageFont.truetype(str(FONT_MSYHBD), 25)
-    f_leg = ImageFont.truetype(str(FONT_MSYHBD), 14)
-
-    draw.text((W // 2, 68), title_en, font=f_title_en, fill=(248, 234, 194, 255), anchor="mm")
-    draw.text((W // 2, 124), title_zh, font=f_title_zh, fill=(214, 226, 218, 255), anchor="mm")
-    draw.line([(140, 166), (W - 140, 166)], fill=(196, 172, 118, 155), width=2)
-
-    card_w, card_h = 430, 336
-    gap_x = 28
-    rows_layout = [
-        (RESOURCE_CARDS[:4], 194),
-        (RESOURCE_CARDS[4:], 562),
-    ]
-    for cards_row, top_y in rows_layout:
-        total_w = len(cards_row) * card_w + (len(cards_row) - 1) * gap_x
-        start_x = (W - total_w) // 2
-        for idx, rc in enumerate(cards_row):
-            x0 = start_x + idx * (card_w + gap_x)
-            y0 = top_y
-            x1, y1 = x0 + card_w, y0 + card_h
-
-            draw.rounded_rectangle(
-                (x0, y0, x1, y1),
-                radius=14,
-                fill=(15, 27, 23, 230),
-                outline=(192, 168, 116, 200),
-                width=2,
-            )
-            accent_rgb = rhm.hex_to_rgb(rc["high"])
-            draw.rounded_rectangle((x0 + 18, y0 + 12, x1 - 18, y0 + 20), radius=4, fill=(*accent_rgb, 245))
-
-            ic = load_trimmed_icon(rc["icon"], 104)
-            canvas.alpha_composite(ic, (x0 + 22, y0 + 42))
-
-            tx = x0 + 142
-            text_max_w = x1 - tx - 16
-            f_zh_fit = fit_font(draw, rc["zh"], FONT_MSYHBD, 31, 20, text_max_w)
-            f_en_fit = fit_font(draw, rc["en"], FONT_PALAB, 19, 13, text_max_w)
-            stat_txt = f"{rc['states']} 州 · {rc['total']} 级"
-            f_stat_fit = fit_font(draw, stat_txt, FONT_MSYHBD, 25, 17, text_max_w)
-
-            draw.text((tx, y0 + 40), rc["zh"], font=f_zh_fit, fill=(248, 240, 214, 255))
-            draw.text((tx, y0 + 86), rc["en"], font=f_en_fit, fill=(176, 198, 188, 255))
-            draw.text((tx, y0 + 122), stat_txt, font=f_stat_fit, fill=(238, 212, 142, 255))
-
-            draw.line([(x0 + 20, y0 + 178), (x1 - 20, y0 + 178)], fill=(120, 146, 136, 100), width=1)
-            f_top_fit = fit_font(draw, rc["top_short"], FONT_MSYHBD, 20, 14, card_w - 32)
-            draw.text((x0 + card_w // 2, y0 + 212), rc["top_short"], font=f_top_fit, fill=(228, 240, 234, 255), anchor="mm")
-
-            ranges = band_ranges(rc["breaks"])
-            sw = (card_w - 44) // 5
-            for bi in range(5):
-                c_rgb = rhm.interpolate_rgb(rc["low"], rc["high"], bi / 4.0)
-                bx = x0 + 22 + bi * sw
-                by = y0 + 250
-                draw.rounded_rectangle((bx + 2, by, bx + sw - 2, by + 28), radius=5, fill=(*c_rgb, 255))
-                draw.text((bx + sw // 2, by + 44), ranges[bi], font=f_leg, fill=(208, 222, 214, 255), anchor="mm")
-
-    pillars = [
-        "原版储量 100% 零漂移",
-        "v2.4 三条游戏规则 · 自由定制",
-        "物理水文 · 大湖与大河",
-        "全球技术扩散 · 工业保底",
-    ]
-    pw_box = 428
-    p_gap = 24
-    p_start = (W - (4 * pw_box + 3 * p_gap)) // 2
-    for i, text in enumerate(pillars):
-        px = p_start + i * (pw_box + p_gap)
-        py = 936
-        draw.rounded_rectangle(
-            (px, py, px + pw_box, py + 76),
-            radius=12,
-            fill=(20, 38, 32, 240),
-            outline=(204, 180, 122, 215),
-            width=2,
-        )
-        f_badge_fit = fit_font(draw, text, FONT_MSYHBD, 20, 14, pw_box - 28)
-        draw.text((px + pw_box // 2, py + 38), text, font=f_badge_fit, fill=(246, 236, 206, 255), anchor="mm")
-
+def build_overview_poster(
+    browser: str,
+    assets: dict[str, str],
+    tmp_dir: Path,
+) -> tuple[Path, tuple[int, int], int]:
+    """复用 build_thumbnail 的英文优先 MSL 单面板风格生成 01_overview_poster.jpg (1920x1080)。"""
+    html = bt.build_poster_html(assets)
+    img = bt.render_html_to_image(browser, html, bt.POSTER_W, bt.POSTER_H, tmp_dir, "01_poster", scale=2)
     out_fp = OUT_DIR / "01_overview_poster.jpg"
-    sz = save_jpeg_under_limit(canvas, out_fp)
-    return out_fp, (W, H), sz
+    sz = save_jpeg_under_limit(img, out_fp)
+    return out_fp, (bt.POSTER_W, bt.POSTER_H), sz
+
+
+def build_map_chrome_html(
+    a: dict[str, str],
+    rc: dict[str, Any],
+    states_cnt: int,
+    total_levels: int,
+    top_countries: list[dict[str, Any]],
+) -> str:
+    """生成与 01_overview_poster 同源的深炭黑英文优先顶底栏与直角色阶 HTML (1920x1080)。"""
+    ranges = band_ranges(rc["breaks"])
+    swatches_html = []
+    for bi, rng in enumerate(ranges):
+        rgb = rhm.interpolate_rgb(rc["low"], rc["high"], bi / 4.0)
+        bg_hex = f"#{rgb[0]:02x}{rgb[1]:02x}{rgb[2]:02x}"
+        fg_hex = "#142026" if rhm.relative_luminance(rgb) > 0.42 else "#f5f2e8"
+        swatches_html.append(
+            f'<div class="sw-box" style="background:{bg_hex};color:{fg_hex};">{rng}</div>'
+        )
+
+    c_items = []
+    for i, item in enumerate(top_countries[:5], 1):
+        cn = item["country"]
+        en = COUNTRY_EN_MAP.get(cn, cn)
+        lv = f"{int(item['levels']):,}"
+        c_items.append(
+            f'<span class="top-item"><span class="rank">#{i}</span>'
+            f'<span class="cname">{en}</span>'
+            f'<span class="cval">{lv}</span></span>'
+        )
+
+    is_water = rc["source"] == "freshwater"
+    val_cls = "new-val is-water" if is_water else "new-val"
+    res_meta = next(r for r in bt.RESOURCES if r["key"] == rc["asset_key"])
+    ml_html = bt.format_multilang_html(res_meta, compact=False)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  {bt.font_face_css(a)}
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  html, body {{
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #13171b;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }}
+  .page {{
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    display: flex;
+    flex-direction: column;
+  }}
+  .hdr {{
+    height: 160px;
+    padding: 0 38px;
+    background: linear-gradient(180deg, #13171b 0%, #181e24 100%);
+    border-bottom: 2.5px solid #bab086;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }}
+  .hdr-left {{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }}
+  .ic-box {{
+    width: 98px;
+    height: 98px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(24, 34, 42, 0.85);
+    border: 1.5px solid rgba(186, 176, 134, 0.45);
+    flex-shrink: 0;
+  }}
+  .ic-box img {{
+    max-width: 82px;
+    max-height: 82px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.55));
+  }}
+  .hdr-titles {{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }}
+  .t-en {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 1;
+    letter-spacing: 1.2px;
+    color: #f3ecda;
+  }}
+  .t-ml {{
+    font-size: 19px;
+    line-height: 1.1;
+    color: #a49d88;
+    white-space: nowrap;
+  }}
+  .meta-line {{
+    margin-top: 2px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-variant-numeric: lining-nums tabular-nums;
+  }}
+  .meta-lbl {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #8f9e98;
+  }}
+  .old-val {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 23px;
+    color: #9ba8a2;
+  }}
+  .arrow {{
+    font-family: 'SourceHanSerif', serif;
+    font-weight: 600;
+    font-size: 21px;
+    color: #bab086;
+  }}
+  .new-val {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 28px;
+    color: #f5e2a8;
+  }}
+  .new-val.is-water {{
+    color: #8fd2ff;
+  }}
+  .meta-sep {{
+    color: #6a7570;
+    font-size: 20px;
+    margin: 0 4px;
+  }}
+  .meta-states {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #c8d0c8;
+  }}
+  .hdr-right {{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+  }}
+  .legend-row {{
+    display: flex;
+    gap: 8px;
+  }}
+  .sw-box {{
+    width: 124px;
+    height: 38px;
+    border: 1.5px solid rgba(186, 176, 134, 0.58);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 18px;
+    font-variant-numeric: lining-nums;
+  }}
+  .url-row {{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }}
+  .ver-pill {{
+    padding: 2px 11px;
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #ebe0b6;
+    background: rgba(24, 38, 46, 0.9);
+    border: 1.5px solid #b5ab82;
+  }}
+  .url-txt {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+    color: #9fb0a8;
+  }}
+  .map-slot {{
+    height: 848px;
+    background: #13271d;
+  }}
+  .ftr {{
+    height: 72px;
+    padding: 0 38px;
+    background: linear-gradient(180deg, #161c21 0%, #13171b 100%);
+    border-top: 2px solid #bab086;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+  }}
+  .ftr-lbl {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 1.2px;
+    color: #e6d49b;
+    text-transform: uppercase;
+  }}
+  .top-list {{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }}
+  .top-item {{
+    display: inline-flex;
+    align-items: baseline;
+    gap: 7px;
+    white-space: nowrap;
+  }}
+  .rank {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #8f9c96;
+  }}
+  .cname {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 21px;
+    color: #efe8d6;
+  }}
+  .cval {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 21px;
+    color: #d8c78f;
+    font-variant-numeric: lining-nums tabular-nums;
+  }}
+  .top-sep {{
+    color: #66726c;
+    font-size: 20px;
+  }}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="ic-box"><img src="{a['ic_' + rc['asset_key']]}" alt="{rc['en']}" /></div>
+      <div class="hdr-titles">
+        <div class="t-en">{rc['en']}</div>
+        <div class="t-ml">{ml_html}</div>
+        <div class="meta-line">
+          <span class="meta-lbl">Tech &amp; Res</span>
+          <span class="old-val">{rc['tr_total']}</span>
+          <span class="arrow">→</span>
+          <span class="{val_cls}">{total_levels:,}</span>
+          <span class="meta-sep">·</span>
+          <span class="meta-states">{states_cnt} States</span>
+        </div>
+      </div>
+    </div>
+    <div class="hdr-right">
+      <div class="legend-row">{''.join(swatches_html)}</div>
+      <div class="url-row">
+        <span class="ver-pill">TRRR COMPAT · v2.4.1</span>
+        <span class="url-txt">vic3database.org/en/playset/tr-rr-compat</span>
+      </div>
+    </div>
+  </div>
+  <div class="map-slot"></div>
+  <div class="ftr">
+    <span class="ftr-lbl">Top 5</span>
+    <div class="top-list">{'<span class="top-sep">·</span>'.join(c_items)}</div>
+  </div>
+</div>
+</body>
+</html>
+"""
 
 
 def build_high_readability_map(
@@ -547,6 +753,9 @@ def build_high_readability_map(
     base_paper: Image.Image,
     border_img: Image.Image,
     anchors: dict[str, tuple[float, list[tuple[int, int]]]],
+    browser: str,
+    assets: dict[str, str],
+    tmp_dir: Path,
 ) -> tuple[Path, tuple[int, int], int, dict[str, Any]]:
     """渲染洁净热力底图 (1920x848) + 纯数字引线标注（海域/无资源优先）+ 零溢出顶底栏。"""
     W, H = 1920, 1080
@@ -786,81 +995,35 @@ def build_high_readability_map(
         draw.line([(ax_c, ay_c), (lx_c, ly_c)], fill=line_col, width=2)
         draw.ellipse((ax_c - 3, ay_c - 3, ax_c + 3, ay_c + 3), fill=dot_col, outline=(10, 18, 15, 255), width=1)
 
-    # 药丸层
+    # 药丸层（统一为极简直角深钢蓝框 + 香槟金细描边，对齐封面视觉）
     for p in placements:
         bx0, by0, bx1, by1 = p["box"]
         cbox = (bx0, by0 + HDR_H, bx1, by1 + HDR_H)
         is_major = (p["val"] >= major_threshold) or (p["sk"] in top_keys)
-        fill_col = (10, 20, 17, 238) if is_major else (13, 25, 21, 226)
-        outline_col = (242, 200, 106, 250) if is_major else (178, 202, 190, 220)
-        text_col = (255, 244, 204, 255) if is_major else (246, 252, 248, 255)
+        fill_col = (20, 31, 40, 240) if is_major else (19, 28, 35, 228)
+        outline_col = (224, 200, 138, 250) if is_major else (168, 182, 178, 215)
+        text_col = (247, 232, 182, 255) if is_major else (240, 245, 242, 255)
 
-        draw.rounded_rectangle(cbox, radius=6, fill=fill_col, outline=outline_col, width=2 if is_major else 1)
+        draw.rounded_rectangle(cbox, radius=2, fill=fill_col, outline=outline_col, width=2 if is_major else 1)
         cx_c = (cbox[0] + cbox[2]) // 2
         cy_c = (cbox[1] + cbox[3]) // 2
         draw.text((cx_c, cy_c - 1), p["label"], font=f_num, fill=text_col, anchor="mm")
 
-    # 6. 顶部大号信息栏 (160px) —— 带严格文本宽度收敛防溢出
-    draw.rectangle((0, 0, W, HDR_H), fill=(15, 28, 24, 255))
-    draw.line([(0, HDR_H - 3), (W, HDR_H - 3)], fill=(218, 192, 130, 245), width=3)
-
-    ic = load_trimmed_icon(rc["icon"], 108)
-    canvas.alpha_composite(ic, (28, (HDR_H - ic.height) // 2))
-
-    # 右侧超大 5 档色阶条固定占宽，左侧文本严格限制在 lx0 - 28 以内
-    ranges = band_ranges(rc["breaks"])
-    sw, sh = 122, 42
-    gap = 10
-    leg_total_w = 5 * sw + 4 * gap
-    lx0 = W - leg_total_w - 28
-    ly0 = 26
-
-    title_str = f"{rc['zh']}  ·  {rc['en']}"
-    med_int = int(round(median_val))
-    if rc["source"] != "freshwater":
-        sub_str = f"覆盖 {rc['states']} 州 · 总量 {rc['total']} 级  |  标注中位数 ≥{med_int:,} 全部 {len(placements)}/{len(targets)} 州"
-    else:
-        sub_str = f"覆盖 {rc['states']} 州 · 总量 {rc['total']} 级  |  中位数 {med_int:,} · 标注主要流域 {len(placements)} 州"
-
-    left_text_x = 156
-    left_max_w = lx0 - left_text_x - 28
-    f_hdr_title = fit_font(draw, title_str, FONT_MSYHBD, 46, 26, left_max_w)
-    f_hdr_sub = fit_font(draw, sub_str, FONT_MSYHBD, 25, 16, left_max_w)
-    f_leg = ImageFont.truetype(str(FONT_MSYHBD), 21)
-
-    draw.text((left_text_x, 26), title_str, font=f_hdr_title, fill=(250, 240, 208, 255))
-    draw.text((left_text_x, 96), sub_str, font=f_hdr_sub, fill=(196, 220, 208, 255))
-
-    for bi in range(5):
-        rgb = rhm.interpolate_rgb(rc["low"], rc["high"], bi / 4.0)
-        bx = lx0 + bi * (sw + gap)
-        draw.rounded_rectangle((bx, ly0, bx + sw, ly0 + sh), radius=7, fill=(*rgb, 255), outline=(224, 208, 168, 200), width=2)
-        t_col = (18, 36, 32, 255) if rhm.relative_luminance(rgb) > 0.42 else (255, 255, 255, 255)
-        draw.text((bx + sw // 2, ly0 + sh // 2), ranges[bi], font=f_leg, fill=t_col, anchor="mm")
-
-    url_txt = "Full 8K All-States Maps & Formula Excel  →  vic3database.org"
-    f_url = fit_font(draw, url_txt, FONT_MSYHBD, 20, 14, leg_total_w + 40)
-    draw.text((W - 28, 108), url_txt, font=f_url, fill=(222, 198, 138, 245), anchor="rm")
-
-    # 7. 底部 Top 5 国家汇总条 (72px) —— 防溢出收敛
-    fy0 = HDR_H + MAP_H
-    draw.rectangle((0, fy0, W, H), fill=(13, 24, 20, 255))
-    draw.line([(0, fy0), (W, fy0)], fill=(180, 158, 108, 180), width=2)
-
+    # 6. 使用 Chrome 2x 超采样渲染与 01_overview_poster 同源的深炭黑英文优先顶底栏，再无损合成地图层
+    states_cnt = int(res_block["state_count"])
+    total_levels = int(res_block["total_levels"])
     top_c = res_block["top_10_countries"][:5]
-    c_strs = []
-    for i, item in enumerate(top_c, 1):
-        cn = item["country"]
-        en = COUNTRY_EN_MAP.get(cn, cn)
-        lbl = "中国 China" if cn == "中华人民共和国" else f"{cn} {en}"
-        c_strs.append(f"#{i} {lbl} ({item['levels']:,})")
+    chrome_html = build_map_chrome_html(assets, rc, states_cnt, total_levels, top_c)
+    chrome_img = bt.render_html_to_image(
+        browser, chrome_html, W, H, tmp_dir, f"chrome_{rc['asset_key']}", scale=2
+    ).convert("RGBA")
 
-    ftr_txt = "Top 5 国家/地区：   " + "    ·    ".join(c_strs)
-    f_ftr = fit_font(draw, ftr_txt, FONT_MSYHBD, 22, 14, W - 56)
-    draw.text((W // 2, fy0 + FTR_H // 2), ftr_txt, font=f_ftr, fill=(238, 228, 196, 255), anchor="mm")
+    # 裁剪出带精准引线与药丸的 1920x848 地图主体无损贴入顶底栏之间
+    map_band = canvas.crop((0, HDR_H, W, HDR_H + MAP_H))
+    chrome_img.paste(map_band, (0, HDR_H))
 
     out_fp = OUT_DIR / rc["gallery_name"]
-    sz = save_jpeg_under_limit(canvas, out_fp)
+    sz = save_jpeg_under_limit(chrome_img, out_fp)
 
     zero_res_cnt = sum(1 for p in placements if p["res_px"] == 0)
     sea_only_cnt = sum(1 for p in placements if p["res_px"] == 0 and p["land_px"] == 0)
@@ -875,19 +1038,29 @@ def build_high_readability_map(
     return out_fp, (W, H), sz, stats
 
 
-def build_water_closeup_grid() -> tuple[Path, tuple[int, int], int]:
-    """制作近焦放大的 09_water_highlights_closeup.jpg (1920x1080)，所有标题做严格宽度自适应防溢出。"""
+def build_water_closeup_grid(
+    browser: str,
+    assets: dict[str, str],
+    tmp_dir: Path,
+) -> tuple[Path, tuple[int, int], int]:
+    """使用 MSL 英文优先风格 + 8K 近焦实拍生成 09_water_highlights_closeup.jpg (1920x1080)。"""
     W, H = 1920, 1080
-    HDR_H = 92
-    canvas = Image.new("RGBA", (W, H), (14, 26, 22, 255))
-    draw = ImageDraw.Draw(canvas)
 
     txt = MAP_DATA_JS.read_text(encoding="utf-8")
     md = json.loads(txt[txt.index("{") : txt.rindex("}") + 1])
     mw, mh = int(md["width"]), int(md["height"])
     sks = md["stateKeys"]
     runs = md["runs"]
-    targets = {"STATE_BURYATIA", "STATE_IRKUTSK", "STATE_MICHIGAN", "STATE_ONTARIO", "STATE_UPPER_EGYPT", "STATE_BLUE_NILE", "STATE_SICHUAN", "STATE_HUNAN"}
+    targets = {
+        "STATE_BURYATIA",
+        "STATE_IRKUTSK",
+        "STATE_MICHIGAN",
+        "STATE_ONTARIO",
+        "STATE_UPPER_EGYPT",
+        "STATE_BLUE_NILE",
+        "STATE_SICHUAN",
+        "STATE_HUNAN",
+    }
     sum_x = {k: 0.0 for k in targets}
     sum_y = {k: 0.0 for k in targets}
     cnt = {k: 0 for k in targets}
@@ -912,59 +1085,221 @@ def build_water_closeup_grid() -> tuple[Path, tuple[int, int], int]:
     def c_of(k: str) -> tuple[int, int]:
         return int(sum_x[k] / cnt[k]), int(sum_y[k] / cnt[k])
 
-    panel_w, panel_h = 924, 464
-    cw, ch = 760, 382
-    panels = [
+    cw, ch = 760, 344
+    specs = [
         (
-            "贝加尔湖：伊尔库茨克 98  vs  布里亚特 81",
+            "baikal",
+            "Lake Baikal",
+            "贝加尔湖",
+            "Irkutsk 98 · Buryatia 81",
             int((c_of("STATE_IRKUTSK")[0] + c_of("STATE_BURYATIA")[0]) / 2),
             int((c_of("STATE_IRKUTSK")[1] + c_of("STATE_BURYATIA")[1]) / 2),
-            (24, HDR_H + 16),
         ),
         (
-            "北美五大湖：安大略 103 · 密歇根 84 · 明尼苏达 83",
+            "great_lakes",
+            "Great Lakes",
+            "北美五大湖",
+            "Ontario 103 · Michigan 84 · Minnesota 83",
             int((c_of("STATE_MICHIGAN")[0] * 0.65 + c_of("STATE_ONTARIO")[0] * 0.35)),
-            int((c_of("STATE_MICHIGAN")[1] * 0.70 + c_of("STATE_ONTARIO")[1] * 0.30)),
-            (972, HDR_H + 16),
+            int((c_of("STATE_MICHIGAN")[1] * 0.70 + c_of("STATE_ONTARIO")[1] * 0.30)) - 28,
         ),
         (
-            "尼罗河穿越大漠：下 / 中 / 上埃及 52 · 52 · 52",
+            "nile",
+            "Nile Basin",
+            "尼罗河流域",
+            "Lower / Middle / Upper Egypt 52 · 52 · 52",
             int((c_of("STATE_UPPER_EGYPT")[0] + c_of("STATE_BLUE_NILE")[0]) / 2) - 40,
             int((c_of("STATE_UPPER_EGYPT")[1] * 0.75 + c_of("STATE_BLUE_NILE")[1] * 0.25)) - 30,
-            (24, HDR_H + 500),
         ),
         (
-            "东亚季风：四川 83 · 湖南 84 · 韩国两湖 38",
+            "monsoon",
+            "East Asian Monsoon",
+            "东亚季风",
+            "Hunan 84 · Sichuan 83 · Korea 38",
             int((c_of("STATE_SICHUAN")[0] * 0.35 + c_of("STATE_HUNAN")[0] * 0.65)) + 90,
             int((c_of("STATE_SICHUAN")[1] * 0.4 + c_of("STATE_HUNAN")[1] * 0.6)) - 45,
-            (972, HDR_H + 500),
         ),
     ]
 
-    hdr_title = "水厂 v2.3.0 物理水文局部对比（8K 近焦放大实拍）"
-    hdr_sub = "SHARED LAKES & TRANSBOUNDARY RIVERS"
-    f_hdr_sub = fit_font(draw, hdr_sub, FONT_PALAB, 20, 14, 560)
-    f_hdr = fit_font(draw, hdr_title, FONT_MSYHBD, 34, 22, W - 640)
-
-    draw.text((30, 24), hdr_title, font=f_hdr, fill=(248, 238, 206, 255))
-    draw.text((W - 30, 44), hdr_sub, font=f_hdr_sub, fill=(214, 190, 128, 240), anchor="rm")
-    draw.line([(24, HDR_H - 2), (W - 24, HDR_H - 2)], fill=(208, 184, 124, 210), width=2)
-
+    cards_html = []
     with Image.open(PNG_DIR / "全球水厂总上限_8K.png") as w8k:
-        for title, x0, y0, (dx, dy) in panels:
+        for slug, en_lbl, zh_lbl, stat_lbl, x0, y0 in specs:
             left = max(0, min(mw - cw, x0 - cw // 2))
             top = max(0, min(mh - ch, y0 - ch // 2))
-            crop = w8k.crop((left, top, left + cw, top + ch)).resize(
-                (panel_w, panel_h), Image.Resampling.LANCZOS
-            ).convert("RGBA")
-            canvas.alpha_composite(crop, (dx, dy))
-            draw.rectangle((dx, dy, dx + panel_w - 1, dy + panel_h - 1), outline=(212, 188, 128, 225), width=2)
-            draw.rectangle((dx + 2, dy + panel_h - 48, dx + panel_w - 3, dy + panel_h - 3), fill=(12, 24, 20, 232))
-            f_tag = fit_font(draw, title, FONT_MSYHBD, 24, 15, panel_w - 36)
-            draw.text((dx + 18, dy + panel_h - 25), title, font=f_tag, fill=(250, 240, 212, 255), anchor="lm")
+            crop_fp = tmp_dir / f"crop_{slug}.png"
+            w8k.crop((left, top, left + cw, top + ch)).save(crop_fp, format="PNG")
+            cards_html.append(
+                f"""
+      <div class="clip-card">
+        <div class="clip-img"><img src="{bt.file_uri(crop_fp)}" alt="{en_lbl}" /></div>
+        <div class="clip-bar">
+          <div class="clip-title"><span class="c-en">{en_lbl}</span><span class="c-zh">{zh_lbl}</span></div>
+          <div class="c-stat">{stat_lbl}</div>
+        </div>
+      </div>"""
+            )
 
+    html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  {bt.font_face_css(assets)}
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  html, body {{
+    width: {W}px;
+    height: {H}px;
+    overflow: hidden;
+    background: #13171b;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }}
+  .page {{
+    width: {W}px;
+    height: {H}px;
+    display: flex;
+    flex-direction: column;
+  }}
+  .hdr {{
+    height: 112px;
+    padding: 0 38px;
+    background: linear-gradient(180deg, #13171b 0%, #181e24 100%);
+    border-bottom: 2.5px solid #bab086;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }}
+  .hdr-left {{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }}
+  .hdr-ic {{
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.55));
+  }}
+  .h-en {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 40px;
+    letter-spacing: 1.5px;
+    color: #f3ecda;
+  }}
+  .h-zh {{
+    font-family: 'SourceHanSerif', serif;
+    font-weight: 600;
+    font-size: 23px;
+    letter-spacing: 1.5px;
+    color: #a49d88;
+    margin-left: 14px;
+  }}
+  .hdr-right {{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }}
+  .ver-pill {{
+    padding: 4px 13px;
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 1.2px;
+    color: #ebe0b6;
+    background: rgba(24, 38, 46, 0.9);
+    border: 1.5px solid #b5ab82;
+  }}
+  .url-txt {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 19px;
+    color: #9fb0a8;
+  }}
+  .stage {{
+    flex: 1;
+    padding: 24px 36px;
+    background: radial-gradient(ellipse 75% 88% at 50% 48%, #214031 0%, #193326 58%, #13271d 100%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 22px 26px;
+  }}
+  .clip-card {{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #bab086;
+    background: #1a2630;
+    box-shadow: 0 12px 26px rgba(6, 12, 10, 0.42);
+    overflow: hidden;
+  }}
+  .clip-img {{
+    flex: 1;
+    overflow: hidden;
+    background: #0f1b18;
+  }}
+  .clip-img img {{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }}
+  .clip-bar {{
+    height: 52px;
+    padding: 0 20px;
+    background: linear-gradient(180deg, #171f26 0%, #13181d 100%);
+    border-top: 1.5px solid rgba(186, 176, 134, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }}
+  .clip-title {{
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }}
+  .c-en {{
+    font-family: 'EdSerif', Georgia, serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #f3ecda;
+  }}
+  .c-zh {{
+    font-family: 'SourceHanSerif', serif;
+    font-weight: 600;
+    font-size: 16.5px;
+    color: #a49d88;
+  }}
+  .c-stat {{
+    font-family: 'EdSub', Georgia, serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #8fd2ff;
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hdr">
+    <div class="hdr-left">
+      <img class="hdr-ic" src="{assets['ic_water']}" alt="Water Plants" />
+      <div><span class="h-en">Physical Hydrology</span><span class="h-zh">物理水文 · 8K 近焦对比</span></div>
+    </div>
+    <div class="hdr-right">
+      <span class="ver-pill">TRRR COMPAT · v2.4.1</span>
+      <span class="url-txt">vic3database.org/en/playset/tr-rr-compat</span>
+    </div>
+  </div>
+  <div class="stage">{''.join(cards_html)}</div>
+</div>
+</body>
+</html>
+"""
+    img = bt.render_html_to_image(browser, html, W, H, tmp_dir, "09_water_closeup", scale=2)
     out_fp = OUT_DIR / "09_water_highlights_closeup.jpg"
-    sz = save_jpeg_under_limit(canvas, out_fp)
+    sz = save_jpeg_under_limit(img, out_fp)
     return out_fp, (W, H), sz
 
 
@@ -988,31 +1323,37 @@ def main() -> int:
     land_flags = [1 if v else 0 for v in is_land]
     land_integral = build_integral_table(grid_1920, land_flags, W_OUT, MAP_H_OUT)
 
+    browser = bt.find_browser()
+    assets = bt.prepare_assets()
+    tmp_dir = Path(tempfile.mkdtemp(prefix="trrr_gallery_"))
     outputs: list[tuple[Path, tuple[int, int], int, dict[str, Any] | None]] = []
-    p1, d1, s1 = build_overview_poster()
-    outputs.append((p1, d1, s1, None))
+    try:
+        p1, d1, s1 = build_overview_poster(browser, assets, tmp_dir)
+        outputs.append((p1, d1, s1, None))
 
-    for rc in RESOURCE_CARDS:
-        fp, dim, sz, stats = build_high_readability_map(
-            rc,
-            computed,
-            width,
-            height,
-            state_keys,
-            is_land,
-            row_runs,
-            grid_1920,
-            land_integral,
-            base_paper,
-            border_img,
-            anchors,
-        )
-        outputs.append((fp, dim, sz, stats))
+        for rc in RESOURCE_CARDS:
+            fp, dim, sz, stats = build_high_readability_map(
+                rc,
+                computed,
+                width,
+                height,
+                state_keys,
+                is_land,
+                row_runs,
+                grid_1920,
+                land_integral,
+                base_paper,
+                border_img,
+                anchors,
+                browser,
+                assets,
+                tmp_dir,
+            )
+            outputs.append((fp, dim, sz, stats))
+    finally:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
 
-    p9, d9, s9 = build_water_closeup_grid()
-    outputs.append((p9, d9, s9, None))
-
-    print("=== Steam 高可读性展示图集（海域/空白避让 + 纯数字引线 v2）生成完成 ===")
+    print("=== Steam 高可读性展示图集（1+7 完整 8 图，MSL 多语统一视觉）生成完成 ===")
     for fp, dim, sz, stats in outputs:
         assert sz < 2_000_000, f"{fp.name} 超过 2 MB: {sz}"
         base_line = f"  {fp.name:34s} | {dim[0]}x{dim[1]} | {sz:>9,} bytes ({sz/1024/1024:.2f} MB)"

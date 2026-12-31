@@ -1,0 +1,50 @@
+[h1][1.15] Tech & Res × Explorable Real-World Resources Compat (v2.4.1)[/h1]
+
+[quote]
+[b][Requirements & Design Note][/b]
+Subscribe to [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460][1.15] Tech & Res[/url][/b] and choose [b]ONE[/b] of [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359]Explorable Real-World Resources[/url][/b] or [b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3219394272]Victorian Century (VC)[/url][/b] (do NOT enable both; VC already includes Real-World Resources). Always load [b]this patch last[/b].
+Minerals follow real [b]USGS/IAEA/EI/FAO[/b] reserves (~3× base Tech & Res global totals, concentrated in real mining belts). Use the [b]3 v2.4.0 Game Rules[/b] to customize discovery, industrial floors, and enclave migration!
+[/quote]
+
+[h2]New in v2.4.0: 3 Game Rules & Balance Tuning[/h2]
+[list]
+[*][b]Rule 1 — Mineral Discovery & AI Supply[/b]: Defaults to [b]Global Tech Diffusion[/b] (zero 1836 spoilers; once any country unlocks the tech, deposits worldwide—including lagging AI—discover over several years so markets and foreign investment keep flowing). Also supports [b]Instant Global Discovery[/b] and [b]Strict Per-Country[/b].
+[*][b]Rule 2 — Balance & Industrial Floor[/b]: Defaults to [b]Realistic Geology - Tuned[/b] (gentler power-law compression + higher 1836 Common Ores discovery); optional [b]Industrial Core Floor[/b] adds bauxite, common ores, and rare earths to USA, Europe, and Japan.
+[*][b]Rule 3 — Mining Enclave Migration[/b]: Defaults to [b]Enabled[/b]—states under 1M pop with unlocked new minerals gain migration pull (auto-removed at 1.5M) to staff remote enclaves like Guyana and Western Australia.
+[/list]
+
+[h2]Core Features[/h2]
+[list]
+[*][b]Zero Drift on Base Resources[/b]: Synced with the latest [i]Explorable Real-World Resources[/i] state, arable land, and mountain/river traits; all vanilla extractables and 676-state arable land stay 100% intact (+ copper floor on 5 Tech & Res starting states).
+[*][b]Quantitative Formula[/b]: Bauxite, Uranium, Rare Earths, Natural Gas, Common/Advanced Ores, and Water Plants recalculated state-by-state from [b]USGS[/b], [b]IAEA[/b], [b]EI[/b], and [b]FAO[/b] data via the original nonlinear power-law model.
+[*][b]1.15 Tech-Gated Discovery[/b]: Common Ores keep 21 historical 1836 mines; Bauxite, Advanced Ores, Natural Gas, Uranium, and Rare Earths start hidden in 1836.
+[*][b]Physical Hydrology Water Plants (676 States)[/b]: Decouples terrain hydroelectric traits (all 116 preserved) from precipitation, modeling runoff, FAO calibration, major lakes (Baikal, Great Lakes, East African Lakes), and transboundary rivers (Nile, Amazon, Congo, Yangtze). Fixed-capped ([i]discoverable_resource = no[/i]).
+[*][b]Conflict Fixes & 11-Language Loc[/b]: Removes redundant mineral traits (fixing gas-on-oil bleed), merges [i]defines[/i], restores 33 renewable-energy traits, disables duplicate spawners, and adds full 11-language localization.
+[/list]
+
+[h2]Resource Overview (v2.4.1)[/h2]
+[table]
+[tr][th]Resource[/th][th]States[/th][th]Total[/th][th]Top States[/th][/tr]
+[tr][td]Bauxite[/td][td]112[/td][td]16,501[/td][td]Guinea (2,080), Jamaica (926), Queensland (890), Para (856)[/td][/tr]
+[tr][td]Uranium[/td][td]70[/td][td]6,000[/td][td]Syrdarya (378), Saskatchewan (377), South Australia (347)[/td][/tr]
+[tr][td]Rare Earths[/td][td]85[/td][td]20,003[/td][td]Inner Mongolia (2,373), Tonkin (1,292), Minas Gerais (1,202)[/td][/tr]
+[tr][td]Natural Gas[/td][td]153[/td][td]30,001[/td][td]Trucial Coast (2,436), Fars (1,287), Ob (1,265)[/td][/tr]
+[tr][td]Common Ores[/td][td]195[/td][td]29,994[/td][td]Celebes (1,154), Northern Cape (1,150), Katanga (1,131)[/td][/tr]
+[tr][td]Advanced Ores[/td][td]148[/td][td]38,001[/td][td]Western Australia (2,403), Antofagasta (2,350), Minas Gerais (1,857)[/td][/tr]
+[tr][td]Water Plants[/td][td]676[/td][td]32,009[/td][td]Amazonas (184); balanced Baikal (98/81) & Nile (52/52/52)[/td][/tr]
+[/table]
+
+[h2]Online Database & Datasets[/h2]
+Vic3Database Playset page (layer with [b]Tech & Res[/b] / [b]VC[/b], vanilla resource diffs, interactive map, traits & Excel/8K map downloads): [b][url=https://www.vic3database.org/en/playset/tr-rr-compat]https://www.vic3database.org/en/playset/tr-rr-compat[/url][/b]
+
+[h2]Load Order (Top to Bottom)[/h2]
+[olist]
+[*][b][1.15] Tech & Res[/b]
+[*][b]Explorable Real-World Resources[/b] OR [b]Victorian Century (VC)[/b] (one only)
+[*][i](Optional)[/i] Localization mods
+[*][b][1.15] Tech & Res - Real Resources Compat[/b] [i](Last)[/i]
+[/olist]
+
+[h2]AI Disclosure & Credits[/h2]
+AI assisted with data/validation scripts, gallery layouts, and multilingual translations; all values are verified against USGS/IAEA/EI/FAO data and tested in Victoria 3 (1.15). No core parent assets included. Thanks to the [b]Tech & Res[/b] team and the author of [b]Explorable Real-World Resources[/b]!
+[b]Localization Terminology Credits[/b]: Multilingual resource names in this patch and gallery align with the community [i]Tech & Res[/i] translation mods — thank you to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248]牛奶汉化[/url] (ZH, 牛奶大魔王), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142]Tech&Res 日本語化[/url] (JA, Eruruka), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473605275][korean] Tech & Res[/url] (KO, 시아츠), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729163251]Русская локализация[/url] (RU, Lasqa) & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824474208]Русификатор[/url] (274), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473534758]German[/url] (-TAT-Vibranium), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526893952]Français[/url] (luluddof), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3810114565]Español[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3496243816]PT-BR[/url] (Cross), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3699484660]Türkçe[/url] (musti.yng44), and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473138287]Italiano[/url] (mattia2110).

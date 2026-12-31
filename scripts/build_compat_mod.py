@@ -1160,13 +1160,13 @@ def build_localization(out_dir: Path) -> list[str]:
         "english": ("Bauxite", "Common Ores", "Advanced Ores", "Uranium", "Rare Earths", "Natural Gas"),
         "braz_por": ("Bauxita", "Minérios Comuns", "Minérios Avançados", "Urânio", "Terras Raras", "Gás Natural"),
         "french": ("Bauxite", "Minerais communs", "Minerais avancés", "Uranium", "Terres rares", "Gaz naturel"),
-        "german": ("Bauxit", "Gewöhnliche Erze", "Hochwertige Erze", "Uran", "Seltene Erden", "Erdgas"),
-        "japanese": ("ボーキサイト", "一般鉱石", "高級鉱石", "ウラン", "レアアース", "天然ガス"),
-        "korean": ("보크사이트", "일반 광석", "고급 광석", "우라늄", "희토류", "천연가스"),
+        "german": ("Bauxit", "Gewöhnliche Erze", "Fortgeschrittene Erze", "Uran", "Seltene Erden", "Erdgas"),
+        "japanese": ("ボーキサイト", "一般鉱石", "先端鉱石", "ウラン", "希土類", "天然ガス"),
+        "korean": ("보크사이트", "일반 광물", "고급 광물", "우라늄", "희토류", "천연 가스"),
         "polish": ("Boksyt", "Pospolite rudy", "Zaawansowane rudy", "Uran", "Metale ziem rzadkich", "Gaz ziemny"),
-        "russian": ("Бокситы", "Обычные руды", "Продвинутые руды", "Уран", "Редкоземельные элементы", "Природный газ"),
-        "spanish": ("Bauxita", "Menas comunes", "Menas avanzadas", "Uranio", "Tierras raras", "Gas natural"),
-        "turkish": ("Boksit", "Yaygın Cevherler", "Gelişmiş Cevherler", "Uranyum", "Nadir Toprak Elementleri", "Doğal Gaz"),
+        "russian": ("Бокситы", "Обычные руды", "Редкие руды", "Уран", "Редкоземельные элементы", "Природный газ"),
+        "spanish": ("Bauxita", "Minerales comunes", "Minerales avanzados", "Uranio", "Tierras raras", "Gas natural"),
+        "turkish": ("Boksit", "Yaygın Cevherler", "İleri Cevherler", "Uranyum", "Nadir Toprak Elementleri", "Doğal Gaz"),
     }
 
     rule_loc_zh: list[tuple[str, str]] = [

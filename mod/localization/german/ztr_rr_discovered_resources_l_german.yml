@@ -1,7 +1,7 @@
 ﻿l_german:
  building_bauxite_mine_discovered_resource:0 "Bauxit"
  building_commonores_mine_discovered_resource:0 "Gewöhnliche Erze"
- building_advancedores_mine_discovered_resource:0 "Hochwertige Erze"
+ building_advancedores_mine_discovered_resource:0 "Fortgeschrittene Erze"
  building_uranium_mine_discovered_resource:0 "Uran"
  building_rare_earths_mine_discovered_resource:0 "Seltene Erden"
  building_natural_gas_rig_discovered_resource:0 "Erdgas"

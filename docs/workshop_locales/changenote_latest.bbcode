@@ -1,0 +1,19 @@
+[h2]v2.4.1 深度排雷与机制修复 / Deep Audit & Bugfix Update[/h2]
+
+[b]中文更新说明：[/b]
+[list]
+[*][b]修复开局游戏规则生效时机[/b]：将规则初始化从 [i]on_game_started[/i]（选国大厅改规则前触发）迁移至 [i]on_game_started_after_lobby[/i]，确保在选国界面切换「工业区保底」或关闭「矿产飞地移民倾斜」时 100% 生效，并新增关闭飞地移民规则时的残留修正兜底清理。
+[*][b]修复「科技解锁即全图发现」模式下普通矿石开局未即时发现[/b]：1836 开局存在国家持有 [i]竖井采矿[/i] 时，现在会按所选规则立即触发普通矿石全图发现或首轮全球扩散，并补齐科技解锁钩子的普通矿石扩散分支。
+[*][b]修复州区资源与特质缺漏[/b]：清除阿根廷胡胡伊（STATE_JUJUY）总储量为 0 的无效金矿田空块；为直隶与山东补回原版「黄河」特质（修复 1.15.3 [i]on_river[/i] 沿河判定失效）；为南美巴西/巴拉圭/阿根廷 10 个州补回 16 条原版地形与农业风味特质；批量清理 49 处 [i]capped_resources[/i] 中的冗余零值项。
+[*][b]元数据与本地化完善[/b]：在 [i]metadata.json[/i] 中正式声明对 [i][1.15] Tech & Res[/i]（[i]tech.res[/i]）的前置依赖；为 11 语种本地化补齐 [i]bg_water_farms[/i]（水资源盆地）与 [i]bg_uranium_mining[/i]（铀矿）建筑组词条。
+[*][b]在线资料站同步升级（Vic3Database 2.3.002）[/b]：兼容包已正式整合为 Vic3Database Playset 专属组合（[url=https://www.vic3database.org/zh/playset/tr-rr-compat]vic3database.org/zh/playset/tr-rr-compat[/url]），支持首屏无闪烁直出、叠加 [i]Tech & Res[/i] / [i]VC[/i] 浏览、原版资源对比、17 份 Excel + 19 张 8K 图下载与多槽位自定义汉化导入（旧链接 [i]/tr-rr-compat/[/i] 自动单跳规范重定向）。
+[/list]
+
+[b]English Change Notes:[/b]
+[list]
+[*][b]Fixed Game Rule Initialization Timing[/b]: Moved startup rule hook from [i]on_game_started[/i] (fires before lobby rule edits) to [i]on_game_started_after_lobby[/i], ensuring lobby changes to Industrial Core Floor and Mining Enclave Migration take effect reliably, with an automatic cleanup fallback when enclave migration is disabled.
+[*][b]Fixed Common Ores Discovery in Instant Global Mode[/b]: When countries already start with [i]Shaft Mining[/i] in 1836, the selected discovery rule (Instant Global or initial Global Diffusion roll) now triggers immediately at campaign start, and the missing Global Diffusion branch on [i]on_acquired_technology[/i] has been restored.
+[*][b]State Region Resource & Trait Fixes[/b]: Removed the invalid 0/0 empty [i]building_gold_field[/i] block in Jujuy; restored vanilla [i]state_trait_yellow_river[/i] to Zhili and Shandong (fixing vanilla 1.15.3 [i]on_river[/i] trigger checks); restored 16 missing vanilla terrain/agricultural traits across 10 South American states; cleaned up 49 redundant [i]= 0[/i] entries in [i]capped_resources[/i].
+[*][b]Metadata & Localization Polish[/b]: Declared explicit [i]tech.res[/i] dependency in [i]metadata.json[/i]; added missing [i]bg_water_farms[/i] and [i]bg_uranium_mining[/i] building group localization keys across all 11 supported languages.
+[*][b]Online Database Sync (Vic3Database 2.3.002)[/b]: Migrated the online companion reference to Vic3Database's Playset-only compat pack route ([url=https://www.vic3database.org/en/playset/tr-rr-compat]vic3database.org/en/playset/tr-rr-compat[/url]), featuring zero-flash Playset SSR, layering with [i]Tech & Res[/i] or [i]VC[/i], vanilla resource diffs, combined Excel/8K map downloads, and multi-slot custom localization import (legacy [i]/tr-rr-compat/[/i] links redirect cleanly).
+[/list]

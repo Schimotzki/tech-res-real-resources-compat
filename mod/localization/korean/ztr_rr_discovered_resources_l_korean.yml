@@ -1,10 +1,10 @@
 ﻿l_korean:
  building_bauxite_mine_discovered_resource:0 "보크사이트"
- building_commonores_mine_discovered_resource:0 "일반 광석"
- building_advancedores_mine_discovered_resource:0 "고급 광석"
+ building_commonores_mine_discovered_resource:0 "일반 광물"
+ building_advancedores_mine_discovered_resource:0 "고급 광물"
  building_uranium_mine_discovered_resource:0 "우라늄"
  building_rare_earths_mine_discovered_resource:0 "희토류"
- building_natural_gas_rig_discovered_resource:0 "천연가스"
+ building_natural_gas_rig_discovered_resource:0 "천연 가스"
  rule_ztr_rr_discovery_mode:0 "[Tech&Res Real Resources] Mineral Discovery & AI Supply"
  setting_ztr_rr_discovery_global_diffusion:0 "Global Tech Diffusion (Recommended)"
  setting_ztr_rr_discovery_global_diffusion_desc:0 "Zero 1836 spoilers. Once any country researches the unlocking tech, mineral states worldwide—including technologically lagging AI—gradually discover deposits over several years, keeping world markets and foreign mining investment flowing."

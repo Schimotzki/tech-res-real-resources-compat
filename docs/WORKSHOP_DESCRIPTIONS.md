@@ -1,9 +1,9 @@
 # Tech&Res - 真实资源兼容包：Steam 创意工坊多语言发布文案（10 语种完整版）
 
-> 本文档整理了 **简体中文 / English / 繁體中文 / 日本語 / 한국어 / Русский / Deutsch / Français / Español / Português (Brasil)** 共 **10 种语言** 的 Steam 创意工坊发布标题、一句话简介以及可直接复制粘贴的 **Steam BBCode** 完整介绍（已同步至 **v2.4.1** 与已上线的 Vic3Database 兼容包子站 `https://www.vic3database.org/tr-rr-compat/`）。
+> 本文档整理了 **简体中文 / English / 繁體中文 / 日本語 / 한국어 / Русский / Deutsch / Français / Español / Português (Brasil)** 共 **10 种语言** 的 Steam 创意工坊发布标题、一句话简介以及可直接复制粘贴的 **Steam BBCode** 完整介绍（已同步至 **v2.4.1** 与 Vic3Database **站点 2.3.002** 的 Playset 专属兼容包规范入口 `https://www.vic3database.org/<lang>/playset/tr-rr-compat`）。
 >
 > **Steam 创意工坊 ID**：`3850637387` · **链接**：https://steamcommunity.com/sharedfiles/filedetails/?id=3850637387 （下次启动器更新 Mod 时请在 `Mod ID` 栏填写 `3850637387`）
-> **资料站直达**：https://www.vic3database.org/tr-rr-compat/ （含在线交互地图、地区特质科技修正速查，以及中/英双语合集包 17 份 Excel + 19 张 8K 图下载）
+> **资料站直达（Playset 专属兼容包）**：https://www.vic3database.org/zh/playset/tr-rr-compat （English: https://www.vic3database.org/en/playset/tr-rr-compat ；已于站点 `2.3.001`–`2.3.002` 收敛为 Playset 专属组合，支持首屏霜月蓝主题与专属图标直出、严格小写多语规范路径、叠加《Tech & Res》`/tr/` 或 VC `/vc/` 浏览、原版资源对比、在线交互地图、地区特质速查、17 份 Excel + 19 张 8K 图下载及多槽位自定义汉化导入；旧链 `/tr-rr-compat/` 自动 301/302 重定向）
 
 ---
 
@@ -52,7 +52,7 @@
 [/table]
 
 [h2]资料站与数据下载[/h2]
-交互地图、地区特质与 17 份 Excel + 19 张 8K 图下载：[b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database（Playset 专属兼容包，支持叠加 [b]Tech & Res[/b] / [b]VC[/b] 浏览、原版资源对比、交互地图、地区特质与 17 份 Excel + 19 张 8K 图下载）：[b][url=https://www.vic3database.org/zh/playset/tr-rr-compat]https://www.vic3database.org/zh/playset/tr-rr-compat[/url][/b]
 
 [h2]加载顺序（从上到下）[/h2]
 [olist]
@@ -64,6 +64,7 @@
 
 [h2]AI 说明与致谢[/h2]
 脚本校验、配图排版与多语翻译使用了 AI 辅助，数据均核校自 USGS/IAEA/EI/FAO 并在 1.15 实机验证。不含源模组资产，感谢 [b]Tech & Res[/b] 与 [b]真实资源储量&耕地[/b] 原作者！
+[b]多语术语参考与致谢[/b]：衷心感谢以下社区 [i]Tech & Res[/i] 本地化模组与作者（本补丁词条及画廊多语译名均与之对齐）：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248]牛奶汉化[/url] (牛奶大魔王) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142]日本語化[/url] (Eruruka) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473605275]한국어[/url] (시아츠) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729163251]Русский[/url] (Lasqa) & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824474208]RUS[/url] (274) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473534758]Deutsch[/url] (-TAT-Vibranium) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526893952]Français[/url] (luluddof) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3810114565]Español[/url] · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3496243816]PT-BR[/url] (Cross) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3699484660]Türkçe[/url] (musti.yng44) · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473138287]Italiano[/url] (mattia2110)。
 ```
 
 ---
@@ -113,7 +114,7 @@ Minerals follow real [b]USGS/IAEA/EI/FAO[/b] reserves (~3× base Tech & Res glob
 [/table]
 
 [h2]Online Database & Datasets[/h2]
-Interactive map, traits, and Excel/8K map downloads: [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database Playset page (layer with [b]Tech & Res[/b] / [b]VC[/b], vanilla resource diffs, interactive map, traits & Excel/8K map downloads): [b][url=https://www.vic3database.org/en/playset/tr-rr-compat]https://www.vic3database.org/en/playset/tr-rr-compat[/url][/b]
 
 [h2]Load Order (Top to Bottom)[/h2]
 [olist]
@@ -125,6 +126,7 @@ Interactive map, traits, and Excel/8K map downloads: [b][url=https://www.vic3dat
 
 [h2]AI Disclosure & Credits[/h2]
 AI assisted with data/validation scripts, gallery layouts, and multilingual translations; all values are verified against USGS/IAEA/EI/FAO data and tested in Victoria 3 (1.15). No core parent assets included. Thanks to the [b]Tech & Res[/b] team and the author of [b]Explorable Real-World Resources[/b]!
+[b]Localization Terminology Credits[/b]: Multilingual resource names in this patch and gallery align with the community [i]Tech & Res[/i] translation mods — thank you to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248]牛奶汉化[/url] (ZH, 牛奶大魔王), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142]Tech&Res 日本語化[/url] (JA, Eruruka), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473605275][korean] Tech & Res[/url] (KO, 시아츠), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729163251]Русская локализация[/url] (RU, Lasqa) & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824474208]Русификатор[/url] (274), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473534758]German[/url] (-TAT-Vibranium), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526893952]Français[/url] (luluddof), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3810114565]Español[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3496243816]PT-BR[/url] (Cross), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3699484660]Türkçe[/url] (musti.yng44), and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473138287]Italiano[/url] (mattia2110).
 ```
 
 ---
@@ -174,7 +176,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [/table]
 
 [h2]資料庫與下載[/h2]
-互動地圖與 17 份 Excel + 19 張 8K 圖下載：[b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database（Playset 專屬相容包，支援疊加 [b]Tech & Res[/b] / [b]VC[/b] 瀏覽、原版資源對比、互動地圖與 17 份 Excel + 19 張 8K 圖下載）：[b][url=https://www.vic3database.org/zh-hant/playset/tr-rr-compat]https://www.vic3database.org/zh-hant/playset/tr-rr-compat[/url][/b]
 
 [h2]載入順序（由上而下）[/h2]
 [olist]
@@ -185,7 +187,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [/olist]
 
 [h2]AI 說明與致謝[/h2]
-腳本校驗與多語翻譯使用 AI 輔助，數據皆核校自 USGS/IAEA/EI/FAO 並於 1.15 實機測試。感謝 [b]Tech & Res[/b] 與 [b]Explorable Real-World Resources[/b] 作者！
+腳本校驗與多語翻譯使用 AI 輔助，數據皆核校自 USGS/IAEA/EI/FAO 並於 1.15 實機測試。感謝 [b]Tech & Res[/b] 與 [b]Explorable Real-World Resources[/b] 作者，並致謝 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248]牛奶漢化[/url]（牛奶大魔王）及各語種社群 [i]Tech & Res[/i] 在地化模組作者（Eruruka、시아츠、Lasqa、274、-TAT-Vibranium、luluddof、Cross、musti.yng44、mattia2110 等）提供術語參考！
 ```
 
 ---
@@ -209,7 +211,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [h2]v2.4.0 新要素：3種のゲームルール＆バランス調整[/h2]
 [list]
 [*][b]ルール1：新鉱物探査とAI供給[/b]：既定[b]「世界技術拡散探査」[/b]（いずれかの国が技術解禁後、後進AI領を含む世界中の鉱床が数年で順次発見）。[b]「解禁即全世界発見」[/b]・[b]「厳格な国別探査」[/b]も選択可。
-[*][b]ルール2：資源配分と工業地帯保証[/b]：既定[b]「リアル地質・均衡調整」[/b]（1836年通常鉱石の初期発見率UP）。任意で[b]「工業地帯保証」[/b]を選ぶと欧米・日本へ最低保証を追加。
+[*][b]ルール2：資源配分と工業地帯保証[/b]：既定[b]「リアル地質・均衡調整」[/b]（1836年一般鉱石の初期発見率UP）。任意で[b]「工業地帯保証」[/b]を選ぶと欧米・日本へ最低保証を追加。
 [*][b]ルール3：鉱山飛び地移民補正[/b]：既定[b]有効[/b]。人口100万人未満の解禁済み鉱山州へ移民魅力ボーナス付与（150万人で自動解除）。
 [/list]
 
@@ -217,7 +219,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [list]
 [*][b]バニラ資源100%保持[/b]：元Mod最新版に同期し全676州の資源・農地を維持（初期銅5州を保護）。
 [*][b]公的統計＆非線形モデル[/b]：USGS・IAEA・EI・FAOとべき乗圧縮式で6種鉱物・淡水プラントを再算出。
-[*][b]1.15ネイティブ探査[/b]：通常鉱石は初期21州保持。他5鉱物は1836年時点で完全非表示。
+[*][b]1.15ネイティブ探査[/b]：一般鉱石は初期21州保持。他5鉱物は1836年時点で完全非表示。
 [*][b]物理水文モデル（676州）[/b]：水力特性（116州）と分離し、流出高・FAO・大湖・大河から固定上限を再計算。
 [*][b]競合修正＆11言語対応[/b]：冗長な鉱床特性撤廃、defines統合、33州特性修復、全11言語ローカライズ補完。
 [/list]
@@ -229,13 +231,13 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [tr][td]ウラン[/td][td]70[/td][td]6,000[/td][td]シルダリヤ (378), サスカチュワン (377), 南豪州 (347)[/td][/tr]
 [tr][td]希土類[/td][td]85[/td][td]20,003[/td][td]内モンゴル (2,373), トンキン (1,292), ミナスジェライス (1,202)[/td][/tr]
 [tr][td]天然ガス[/td][td]153[/td][td]30,001[/td][td]トルーシャル海岸 (2,436), ファールス (1,287), オビ (1,265)[/td][/tr]
-[tr][td]通常鉱石[/td][td]195[/td][td]29,994[/td][td]セレベス (1,154), 北ケープ (1,150), カタンガ (1,131)[/td][/tr]
-[tr][td]高度鉱石[/td][td]148[/td][td]38,001[/td][td]西豪州 (2,403), アントファガスタ (2,350), ミナスジェライス (1,857)[/td][/tr]
-[tr][td]淡水プラント[/td][td]676[/td][td]32,009[/td][td]アマゾナス (184)；バイカル (98/81)・ナイル (52/52/52)[/td][/tr]
+[tr][td]一般鉱石[/td][td]195[/td][td]29,994[/td][td]セレベス (1,154), 北ケープ (1,150), カタンガ (1,131)[/td][/tr]
+[tr][td]先端鉱石[/td][td]148[/td][td]38,001[/td][td]西豪州 (2,403), アントファガスタ (2,350), ミナスジェライス (1,857)[/td][/tr]
+[tr][td]浄水場[/td][td]676[/td][td]32,009[/td][td]アマゾナス (184)；バイカル (98/81)・ナイル (52/52/52)[/td][/tr]
 [/table]
 
 [h2]オンラインDB＆ダウンロード[/h2]
-インタラクティブ地図・Excel/8Kマップ：[b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database（Playset 専用互換パック：[b]Tech & Res[/b] / [b]VC[/b] 併用表示・バニラ差分・インタラクティブ地図・Excel/8Kマップ）：[b][url=https://www.vic3database.org/ja/playset/tr-rr-compat]https://www.vic3database.org/ja/playset/tr-rr-compat[/url][/b]
 
 [h2]ロード順（上から下）[/h2]
 [olist]
@@ -246,7 +248,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [/olist]
 
 [h2]AI利用注記・クレジット[/h2]
-スクリプト・画像レイアウト・翻訳にAIを補助利用。数値はUSGS/IAEA/EI/FAO基準で1.15実機検証済み。[b]Tech & Res[/b]・[b]Explorable Real-World Resources[/b]作者様に感謝します。
+スクリプト・画像レイアウト・翻訳にAIを補助利用。数値はUSGS/IAEA/EI/FAO基準で1.15実機検証済み。[b]Tech & Res[/b]・[b]Explorable Real-World Resources[/b]作者様、ならびに資源用語の参照元である [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142]Tech&Res 日本語化[/url]（Eruruka様）ほか各言語コミュニティ翻訳MOD作者の皆様に感謝します。
 ```
 
 ---
@@ -270,7 +272,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [h2]v2.4.0 신규: 3가지 게임 규칙 및 밸런스 조정[/h2]
 [list]
 [*][b]규칙 1 — 신규 광물 탐사 및 AI 공급[/b]: 기본 [b]글로벌 기술 확산[/b](임의 국가가 기술 해금 시 후진 AI 포함 전 세계 매장지가 수년 내 순차 발견). [b]즉시 전체 발견[/b] 및 [b]엄격한 국가별 탐사[/b] 선택 가능.
-[*][b]규칙 2 — 광물 분포 및 산업지 보정[/b]: 기본 [b]실제 지질·균형 조정[/b](1836년 일반 광석 초기 발견율 상향). 선택형 [b]산업 핵심지 보정[/b] 시 미국·유럽·일본 최소 매장량 추가.
+[*][b]규칙 2 — 광물 분포 및 산업지 보정[/b]: 기본 [b]실제 지질·균형 조정[/b](1836년 일반 광물 초기 발견율 상향). 선택형 [b]산업 핵심지 보정[/b] 시 미국·유럽·일본 최소 매장량 추가.
 [*][b]규칙 3 — 광산 월경지 이주 보너스[/b]: 기본 [b]활성화[/b]. 인구 100만 미만의 해금 광산 주에 이주 매력 보너스 부여(150만 도달 시 해제).
 [/list]
 
@@ -278,7 +280,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [list]
 [*][b]기존 자원 100% 보존[/b]: 최신 원본 동기화, 676개 주 바닐라 자원·경작지 유지(초기 구리 5개 주 보호).
 [*][b]공신력 통계 및 비선형 모델[/b]: USGS·IAEA·EI·FAO 데이터와 거듭제곱 공식으로 6종 광물과 담수 플랜트 재산출.
-[*][b]1.15 네이티브 탐사[/b]: 일반 광석 1836년 21개 주 유지; 나머지 5종은 초기 완전 숨김.
+[*][b]1.15 네이티브 탐사[/b]: 일반 광물 1836년 21개 주 유지; 나머지 5종은 초기 완전 숨김.
 [*][b]물리 수문 모델(676개 주)[/b]: 수력 특성(116개 주 유지) 분리, 유출고·FAO·대호수·대하천 반영 고정 한도.
 [*][b]충돌 수정 및 11개 언어[/b]: 중복 광물 특성 제거, defines 병합, 33개 재생에너지 특성 복구, 11개 언어 현지화.
 [/list]
@@ -289,14 +291,14 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [tr][td]보크사이트[/td][td]112[/td][td]16,501[/td][td]기니 (2,080), 자메이카 (926), 퀸즐랜드 (890)[/td][/tr]
 [tr][td]우라늄[/td][td]70[/td][td]6,000[/td][td]시르다리야 (378), 서스캐처원 (377), 남호주 (347)[/td][/tr]
 [tr][td]희토류[/td][td]85[/td][td]20,003[/td][td]내몽골 (2,373), 통킹 (1,292), 미나스제라이스 (1,202)[/td][/tr]
-[tr][td]천연가스[/td][td]153[/td][td]30,001[/td][td]트루셜 코스트 (2,436), 파르스 (1,287), 오비 (1,265)[/td][/tr]
-[tr][td]일반 광석[/td][td]195[/td][td]29,994[/td][td]술라웨시 (1,154), 북케이프 (1,150), 카탕가 (1,131)[/td][/tr]
-[tr][td]고급 광석[/td][td]148[/td][td]38,001[/td][td]서호주 (2,403), 안토파가스타 (2,350), 미나스제라이스 (1,857)[/td][/tr]
-[tr][td]담수 플랜트[/td][td]676[/td][td]32,009[/td][td]아마조나스 (184); 바이칼 (98/81) 및 나일 (52/52/52)[/td][/tr]
+[tr][td]천연 가스[/td][td]153[/td][td]30,001[/td][td]트루셜 코스트 (2,436), 파르스 (1,287), 오비 (1,265)[/td][/tr]
+[tr][td]일반 광물[/td][td]195[/td][td]29,994[/td][td]술라웨시 (1,154), 북케이프 (1,150), 카탕가 (1,131)[/td][/tr]
+[tr][td]고급 광물[/td][td]148[/td][td]38,001[/td][td]서호주 (2,403), 안토파가스타 (2,350), 미나스제라이스 (1,857)[/td][/tr]
+[tr][td]정수장[/td][td]676[/td][td]32,009[/td][td]아마조나스 (184); 바이칼 (98/81) 및 나일 (52/52/52)[/td][/tr]
 [/table]
 
 [h2]온라인 DB 및 다운로드[/h2]
-인터랙티브 지도 및 Excel/8K 팩: [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database(Playset 전용 호환 팩 — [b]Tech & Res[/b] / [b]VC[/b] 조합 조회, 바닐라 비교, 인터랙티브 지도 및 Excel/8K 팩): [b][url=https://www.vic3database.org/ko/playset/tr-rr-compat]https://www.vic3database.org/ko/playset/tr-rr-compat[/url][/b]
 
 [h2]로드 순서 (위에서 아래로)[/h2]
 [olist]
@@ -307,7 +309,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [/olist]
 
 [h2]AI 안내 및 감사[/h2]
-스크립트·이미지·번역에 AI 보조 사용; 모든 수치는 USGS·IAEA·EI·FAO 대조 및 1.15 인게임 검증 완료. [b]Tech & Res[/b] 및 [b]Explorable Real-World Resources[/b] 제작자께 감사드립니다.
+스크립트·이미지·번역에 AI 보조 사용; 모든 수치는 USGS·IAEA·EI·FAO 대조 및 1.15 인게임 검증 완료. [b]Tech & Res[/b], [b]Explorable Real-World Resources[/b] 제작자 및 자원 용어 기준을 제공해 주신 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473605275][korean] Tech & Res[/url](시아츠) 외 각 언어 커뮤니티 번역 제작자분들께 감사드립니다.
 ```
 
 ---
@@ -352,12 +354,12 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [tr][td]РЗЭ[/td][td]85[/td][td]20 003[/td][td]Внутр. Монголия (2 373), Тонкин (1 292), Минас-Жерайс (1 202)[/td][/tr]
 [tr][td]Газ[/td][td]153[/td][td]30 001[/td][td]Дог. Оман (2 436), Фарс (1 287), Обь (1 265)[/td][/tr]
 [tr][td]Обычн. руды[/td][td]195[/td][td]29 994[/td][td]Целебес (1 154), Сев. Кап (1 150), Катанга (1 131)[/td][/tr]
-[tr][td]Продв. руды[/td][td]148[/td][td]38 001[/td][td]Зап. Австралия (2 403), Антофагаста (2 350), Минас-Жерайс (1 857)[/td][/tr]
-[tr][td]Вода[/td][td]676[/td][td]32 009[/td][td]Амазонас (184); Байкал (98/81), Нил (52/52/52)[/td][/tr]
+[tr][td]Редкие руды[/td][td]148[/td][td]38 001[/td][td]Зап. Австралия (2 403), Антофагаста (2 350), Минас-Жерайс (1 857)[/td][/tr]
+[tr][td]Водоочистной завод[/td][td]676[/td][td]32 009[/td][td]Амазонас (184); Байкал (98/81), Нил (52/52/52)[/td][/tr]
 [/table]
 
 [h2]Онлайн-база и данные[/h2]
-Карта и пакеты Excel/8K: [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database (Playset-пак совместимости: связка с [b]Tech & Res[/b] / [b]VC[/b], сравнение с ваниллой, карта и пакеты Excel/8K): [b][url=https://www.vic3database.org/ru/playset/tr-rr-compat]https://www.vic3database.org/ru/playset/tr-rr-compat[/url][/b]
 
 [h2]Порядок загрузки[/h2]
 [olist]
@@ -368,7 +370,7 @@ AI assisted with data/validation scripts, gallery layouts, and multilingual tran
 [/olist]
 
 [h2]ИИ и благодарности[/h2]
-ИИ использовался для скриптов, превью и переводов; данные сверены с USGS/IAEA/EI/FAO и проверены в Victoria 3 (1.15). Спасибо авторам [b]Tech & Res[/b] и [b]Explorable Real-World Resources[/b]!
+ИИ использовался для скриптов, превью и переводов; данные сверены с USGS/IAEA/EI/FAO и проверены в Victoria 3 (1.15). Спасибо авторам [b]Tech & Res[/b] и [b]Explorable Real-World Resources[/b], а также авторам локализаций [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729163251]Русская локализация[/url] (Lasqa), [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824474208]Русификатор[/url] (274) и переводчикам других языков сообщества!
 ```
 
 ---
@@ -418,7 +420,7 @@ Mineralien folgen realen [b]USGS-/IAEA-/EI-/FAO[/b]-Reserven (~3× der Gesamtsum
 [/table]
 
 [h2]Online-Datenbank & Downloads[/h2]
-Interaktive Karte & Excel/8K-Pakete: [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database (Playset-Kompatibilitätspaket — kombinierbar mit [b]Tech & Res[/b] / [b]VC[/b], Basisspiel-Vergleich, interaktive Karte & Excel/8K-Pakete): [b][url=https://www.vic3database.org/de/playset/tr-rr-compat]https://www.vic3database.org/de/playset/tr-rr-compat[/url][/b]
 
 [h2]Ladereihenfolge (oben nach unten)[/h2]
 [olist]
@@ -429,7 +431,7 @@ Interaktive Karte & Excel/8K-Pakete: [b][url=https://www.vic3database.org/tr-rr-
 [/olist]
 
 [h2]KI-Hinweis & Dank[/h2]
-KI half bei Skripten, Vorschaubildern und Übersetzungen; alle Werte wurden anhand von USGS/IAEA/EI/FAO geprüft und in Victoria 3 (1.15) getestet. Danke an [b]Tech & Res[/b] und [b]Explorable Real-World Resources[/b]!
+KI half bei Skripten, Vorschaubildern und Übersetzungen; alle Werte wurden anhand von USGS/IAEA/EI/FAO geprüft und in Victoria 3 (1.15) getestet. Danke an [b]Tech & Res[/b], [b]Explorable Real-World Resources[/b] sowie [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3473534758]Tech & Res - german translation[/url] (-TAT-Vibranium) und alle Community-Übersetzer für die Terminologie-Referenz!
 ```
 
 ---
@@ -479,7 +481,7 @@ Les minerais suivent les réserves réelles [b]USGS/IAEA/EI/FAO[/b] (~3× les to
 [/table]
 
 [h2]Base de données & téléchargements[/h2]
-Carte interactive et packs Excel/8K : [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database (pack de compatibilité Playset — combinable avec [b]Tech & Res[/b] / [b]VC[/b], comparaison jeu de base, carte interactive et packs Excel/8K) : [b][url=https://www.vic3database.org/fr/playset/tr-rr-compat]https://www.vic3database.org/fr/playset/tr-rr-compat[/url][/b]
 
 [h2]Ordre de chargement[/h2]
 [olist]
@@ -490,7 +492,7 @@ Carte interactive et packs Excel/8K : [b][url=https://www.vic3database.org/tr-rr
 [/olist]
 
 [h2]IA & remerciements[/h2]
-L'IA a aidé pour les scripts, visuels et traductions ; toutes les données sont vérifiées (USGS/IAEA/EI/FAO) et testées sur Victoria 3 (1.15). Merci à [b]Tech & Res[/b] et [b]Explorable Real-World Resources[/b] !
+L'IA a aidé pour les scripts, visuels et traductions ; toutes les données sont vérifiées (USGS/IAEA/EI/FAO) et testées sur Victoria 3 (1.15). Merci à [b]Tech & Res[/b], [b]Explorable Real-World Resources[/b], ainsi qu'à [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526893952]Tech & Res - Français[/url] (luluddof) et aux traducteurs de la communauté pour la terminologie !
 ```
 
 ---
@@ -540,7 +542,7 @@ Los minerales siguen reservas reales [b]USGS/IAEA/EI/FAO[/b] (~3× los totales d
 [/table]
 
 [h2]Base de datos y descargas[/h2]
-Mapa interactivo y paquetes Excel/8K: [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database (paquete de compatibilidad Playset: combinable con [b]Tech & Res[/b] / [b]VC[/b], comparativa vanilla, mapa interactivo y paquetes Excel/8K): [b][url=https://www.vic3database.org/es/playset/tr-rr-compat]https://www.vic3database.org/es/playset/tr-rr-compat[/url][/b]
 
 [h2]Orden de carga[/h2]
 [olist]
@@ -551,7 +553,7 @@ Mapa interactivo y paquetes Excel/8K: [b][url=https://www.vic3database.org/tr-rr
 [/olist]
 
 [h2]IA y créditos[/h2]
-Se usó IA en scripts, galería y traducciones; todos los datos se contrastaron con USGS/IAEA/EI/FAO y se probaron en Victoria 3 (1.15). ¡Gracias a [b]Tech & Res[/b] y [b]Explorable Real-World Resources[/b]!
+Se usó IA en scripts, galería y traducciones; todos los datos se contrastaron con USGS/IAEA/EI/FAO y se probaron en Victoria 3 (1.15). ¡Gracias a [b]Tech & Res[/b], [b]Explorable Real-World Resources[/b], y a los mods de traducción comunitarios ([url=https://steamcommunity.com/sharedfiles/filedetails/?id=3810114565]Traduccion al Español[/url] / [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817610138]Milo[/url] y demás idiomas) por la referencia terminológica!
 ```
 
 ---
@@ -601,7 +603,7 @@ Os minerais seguem reservas reais [b]USGS/IAEA/EI/FAO[/b] (~3× os totais do Tec
 [/table]
 
 [h2]Banco de dados e downloads[/h2]
-Mapa interativo e pacotes Excel/8K: [b][url=https://www.vic3database.org/tr-rr-compat/]https://www.vic3database.org/tr-rr-compat/[/url][/b]
+Vic3Database (pacote de compatibilidade Playset: combinável com [b]Tech & Res[/b] / [b]VC[/b], comparativo vanilla, mapa interativo e pacotes Excel/8K): [b][url=https://www.vic3database.org/pt-br/playset/tr-rr-compat]https://www.vic3database.org/pt-br/playset/tr-rr-compat[/url][/b]
 
 [h2]Ordem de carregamento[/h2]
 [olist]
@@ -612,7 +614,7 @@ Mapa interativo e pacotes Excel/8K: [b][url=https://www.vic3database.org/tr-rr-c
 [/olist]
 
 [h2]IA e créditos[/h2]
-IA auxiliou nos scripts, imagens e traduções; todos os valores foram conferidos com USGS/IAEA/EI/FAO e testados no Victoria 3 (1.15). Obrigado a [b]Tech & Res[/b] e [b]Explorable Real-World Resources[/b]!
+IA auxiliou nos scripts, imagens e traduções; todos os valores foram conferidos com USGS/IAEA/EI/FAO e testados no Victoria 3 (1.15). Obrigado a [b]Tech & Res[/b], [b]Explorable Real-World Resources[/b] e aos tradutores da comunidade, em especial [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3496243816]Tech & Res - Tradução PT-BR[/url] (Cross), pela referência terminológica!
 ```
 
 ---
@@ -628,6 +630,7 @@ IA auxiliou nos scripts, imagens e traduções; todos os valores foram conferido
 [*][b]修复「科技解锁即全图发现」模式下普通矿石开局未即时发现[/b]：1836 开局存在国家持有 [i]竖井采矿[/i] 时，现在会按所选规则立即触发普通矿石全图发现或首轮全球扩散，并补齐科技解锁钩子的普通矿石扩散分支。
 [*][b]修复州区资源与特质缺漏[/b]：清除阿根廷胡胡伊（STATE_JUJUY）总储量为 0 的无效金矿田空块；为直隶与山东补回原版「黄河」特质（修复 1.15.3 [i]on_river[/i] 沿河判定失效）；为南美巴西/巴拉圭/阿根廷 10 个州补回 16 条原版地形与农业风味特质；批量清理 49 处 [i]capped_resources[/i] 中的冗余零值项。
 [*][b]元数据与本地化完善[/b]：在 [i]metadata.json[/i] 中正式声明对 [i][1.15] Tech & Res[/i]（[i]tech.res[/i]）的前置依赖；为 11 语种本地化补齐 [i]bg_water_farms[/i]（水资源盆地）与 [i]bg_uranium_mining[/i]（铀矿）建筑组词条。
+[*][b]在线资料站同步升级（Vic3Database 2.3.002）[/b]：兼容包已正式整合为 Vic3Database Playset 专属组合（[url=https://www.vic3database.org/zh/playset/tr-rr-compat]vic3database.org/zh/playset/tr-rr-compat[/url]），支持首屏无闪烁直出、叠加 [i]Tech & Res[/i] / [i]VC[/i] 浏览、原版资源对比、17 份 Excel + 19 张 8K 图下载与多槽位自定义汉化导入（旧链接 [i]/tr-rr-compat/[/i] 自动单跳规范重定向）。
 [/list]
 
 [b]English Change Notes:[/b]
@@ -636,5 +639,6 @@ IA auxiliou nos scripts, imagens e traduções; todos os valores foram conferido
 [*][b]Fixed Common Ores Discovery in Instant Global Mode[/b]: When countries already start with [i]Shaft Mining[/i] in 1836, the selected discovery rule (Instant Global or initial Global Diffusion roll) now triggers immediately at campaign start, and the missing Global Diffusion branch on [i]on_acquired_technology[/i] has been restored.
 [*][b]State Region Resource & Trait Fixes[/b]: Removed the invalid 0/0 empty [i]building_gold_field[/i] block in Jujuy; restored vanilla [i]state_trait_yellow_river[/i] to Zhili and Shandong (fixing vanilla 1.15.3 [i]on_river[/i] trigger checks); restored 16 missing vanilla terrain/agricultural traits across 10 South American states; cleaned up 49 redundant [i]= 0[/i] entries in [i]capped_resources[/i].
 [*][b]Metadata & Localization Polish[/b]: Declared explicit [i]tech.res[/i] dependency in [i]metadata.json[/i]; added missing [i]bg_water_farms[/i] and [i]bg_uranium_mining[/i] building group localization keys across all 11 supported languages.
+[*][b]Online Database Sync (Vic3Database 2.3.002)[/b]: Migrated the online companion reference to Vic3Database's Playset-only compat pack route ([url=https://www.vic3database.org/en/playset/tr-rr-compat]vic3database.org/en/playset/tr-rr-compat[/url]), featuring zero-flash Playset SSR, layering with [i]Tech & Res[/i] or [i]VC[/i], vanilla resource diffs, combined Excel/8K map downloads, and multi-slot custom localization import (legacy [i]/tr-rr-compat/[/i] links redirect cleanly).
 [/list]
 ```

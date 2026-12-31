@@ -4,7 +4,7 @@
   <a href="#english"><strong>English</strong></a> ·
   <a href="#简体中文"><strong>简体中文</strong></a> ·
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3850637387"><strong>Steam Workshop</strong></a> ·
-  <a href="https://www.vic3database.org/tr-rr-compat/"><strong>Interactive Atlas &amp; 8K Maps</strong></a>
+  <a href="https://www.vic3database.org/en/playset/tr-rr-compat"><strong>Interactive Atlas &amp; 8K Maps (Playset)</strong></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 It integrates the 6 new mineral & energy resources and freshwater plants introduced by **[`[1.15] Tech & Res`](https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460)** ([GitHub: `mattia2110/tech-and-res`](https://github.com/mattia2110/tech-and-res)) into **[`Explorable Real-World Resources`](https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359)** (or **[`Victorian Century`](https://steamcommunity.com/sharedfiles/filedetails/?id=3219394272)**, which bundles it), recalculating all **676 land states** from authoritative **USGS, IAEA, Energy Institute (EI), and FAO AQUASTAT** reserves using the original nonlinear power-law compression model and native 1.15 resource discovery mechanics.
 
 - **Steam Workshop**: https://steamcommunity.com/sharedfiles/filedetails/?id=3850637387
-- **Interactive Web Database & 8K Map Bundles**: https://www.vic3database.org/tr-rr-compat/
+- **Interactive Web Database & 8K Map Bundles (Vic3Database Playset)**: https://www.vic3database.org/en/playset/tr-rr-compat *(supports layering with Tech & Res / VC, vanilla resource diffs, combined Excel/8K bundles, and multi-slot custom localization import; legacy `/tr-rr-compat/` links redirect automatically)*
 
 ### Load Order (Top to Bottom)
 
@@ -78,7 +78,7 @@ It integrates the 6 new mineral & energy resources and freshwater plants introdu
 └── docs/                       # 10-language Steam Workshop BBCode release descriptions
 ```
 
-> **Note on Large 8K Maps**: To keep git clones fast (`~11 MB`), the uncompressed 8K (`8192×3616`) PNG distribution maps and `>160 MB` archive bundles are excluded from git history and hosted via **GitHub Releases** and **[vic3database.org/tr-rr-compat](https://www.vic3database.org/tr-rr-compat/)**.
+> **Note on Large 8K Maps**: To keep git clones fast (`~11 MB`), the uncompressed 8K (`8192×3616`) PNG distribution maps and `>160 MB` archive bundles are excluded from git history and hosted via **GitHub Releases** and **[vic3database.org/en/playset/tr-rr-compat](https://www.vic3database.org/en/playset/tr-rr-compat)**.
 
 #### Manual Installation (Non-Steam)
 
@@ -112,7 +112,7 @@ python scripts/verify_compat_mod.py
 本工程采用与《真实资源储量&耕地》一致的**非线性幂律压缩公式**，结合 **USGS（美国地质调查局）、IAEA（国际原子能机构《铀红皮书》）、EI（世界能源统计年鉴）与 FAO AQUASTAT（联合国粮农组织全球水资源库）** 权威统计数据，将 **[`[1.15] Tech & Res`](https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460)**（[GitHub: `mattia2110/tech-and-res`](https://github.com/mattia2110/tech-and-res)）新增的 **6 种现代矿产/天然气与 676 州水厂** 无缝融合进 **[`真实资源储量&耕地`](https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359)**（或已内置真实资源的 **[`Victorian Century (VC)`](https://steamcommunity.com/sharedfiles/filedetails/?id=3219394272)**），并全面接入 1.15 原生勘探发现体系。
 
 - **Steam 创意工坊**：https://steamcommunity.com/sharedfiles/filedetails/?id=3850637387
-- **在线交互地图与 17 份 Excel + 19 张 8K 分布图下载**：https://www.vic3database.org/tr-rr-compat/
+- **在线交互地图与 17 份 Excel + 19 张 8K 分布图下载（Vic3Database Playset 专属兼容包）**：https://www.vic3database.org/zh/playset/tr-rr-compat （支持与 Tech & Res / VC 叠加浏览、原版资源对比、复合包下载及多槽位自定义汉化导入；旧链 `/tr-rr-compat/` 自动重定向）
 
 ### 加载顺序（从上到下）
 
@@ -152,3 +152,14 @@ python scripts/verify_compat_mod.py
 
 - 本仓库原创兼容脚本、定量地质/水文模型代码与衍生数据表采用 **[MIT License](./LICENSE)** 开源。
 - 衷心感谢 **[Tech & Res](https://github.com/mattia2110/tech-and-res)** 作者 **Mattia (`mattia2110`)** 与 **[Explorable Real-World Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3459869359)** 原作者构建的杰出模组生态；本仓库不包含上游模组的核心美术与本体资产。
+- **多语种术语参考与致谢（Community Localization Credits）**：本补丁的 11 语种资源名称与画廊多语术语均对齐并参考自社区各语种 *Tech & Res* 本地化模组，谨致诚挚谢意：
+  - **简体中文**：[牛奶汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=2880069248)（牛奶大魔王）
+  - **日本語**：[Tech&Res 日本語化](https://steamcommunity.com/sharedfiles/filedetails/?id=3761674142)（Eruruka）
+  - **한국어**：[[korean] Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3473605275)（시아츠）
+  - **Русский**：[[1.15] Tech & Res: Русская локализация](https://steamcommunity.com/sharedfiles/filedetails/?id=3729163251)（Lasqa）& [[1.15] Русификатор [RUS] — Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3824474208)（274）
+  - **Deutsch**：[Tech & Res - german translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3473534758)（-TAT-Vibranium）
+  - **Français**：[Tech & Res - Français](https://steamcommunity.com/sharedfiles/filedetails/?id=3526893952)（luluddof）
+  - **Español**：[Tech & Res - Traduccion al Español](https://steamcommunity.com/sharedfiles/filedetails/?id=3810114565) & [Traducción al español [1.7]](https://steamcommunity.com/sharedfiles/filedetails/?id=3817610138)（Milo）
+  - **Português (Brasil)**：[Tech & Res - Tradução PT-BR](https://steamcommunity.com/sharedfiles/filedetails/?id=3496243816)（Cross）
+  - **Türkçe**：[Tech & Res Türkçe Çeviri](https://steamcommunity.com/sharedfiles/filedetails/?id=3699484660)（musti.yng44）
+  - **Italiano**：[[1.15] Tech & Res - Traduzione Italiana](https://steamcommunity.com/sharedfiles/filedetails/?id=3473138287)（mattia2110）

@@ -1,7 +1,7 @@
 ﻿l_russian:
  building_bauxite_mine_discovered_resource:0 "Бокситы"
  building_commonores_mine_discovered_resource:0 "Обычные руды"
- building_advancedores_mine_discovered_resource:0 "Продвинутые руды"
+ building_advancedores_mine_discovered_resource:0 "Редкие руды"
  building_uranium_mine_discovered_resource:0 "Уран"
  building_rare_earths_mine_discovered_resource:0 "Редкоземельные элементы"
  building_natural_gas_rig_discovered_resource:0 "Природный газ"
